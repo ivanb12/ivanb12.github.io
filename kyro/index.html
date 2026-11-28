@@ -20,18 +20,27 @@
   <body>
     <a class="skip" href="#contenido">Saltar al contenido</a>
     <header class="site-header">
-      <div class="shell nav">
-        <a class="brand" href="./" aria-label="Inicio de Kyro"
-          ><img src="assets/kyro-logotype.png" alt="" width="100" height="36"
-        /></a>
-        <button class="mobile-nav" type="button" aria-expanded="false" aria-controls="navigation">
-          Menú
+      <div class="shell site-nav">
+        <a class="site-brand" href="./" aria-label="Inicio de Kyro">
+          <img src="assets/kyro-icon.png" alt="" width="32" height="32" />
+          <span>Kyro</span>
+        </a>
+        <a class="nav-download" href="#descargar">
+          Descargar
+          <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M10 3v9m-3-3 3 3 3-3M4 14v3h12v-3" />
+          </svg>
+        </a>
+        <button class="mobile-nav" type="button" aria-label="Menú" aria-expanded="false" aria-controls="navigation">
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
         </button>
-        <nav id="navigation" aria-label="Navegación">
-          <a href="#explorar">Explorar</a><a href="#modelos">Modelos</a><a href="#guias">Guías</a
-          ><a href="#versiones">Versiones</a>
+        <nav class="nav-links" id="navigation" aria-label="Navegación">
+          <a href="#explorar">Explorar</a>
+          <a href="#modelos">Modelos</a>
+          <a href="#guias">Guías</a>
+          <a class="nav-mobile-link" href="#versiones">Versiones</a>
         </nav>
-        <a class="button nav-cta" href="#descargar">Descargar <span aria-hidden="true">↓</span></a>
       </div>
     </header>
 
@@ -400,7 +409,7 @@
         <article class="latest-release">
           <div class="release-version">
             <strong>0.4.28</strong
-            ><time id="release-date" datetime="2026-11-27">27 nov 2026</time>
+            ><time id="release-date" datetime="2026-11-28">28 nov 2026</time>
           </div>
           <div>
             <h3>Vídeos locales, recuperación de rutinas y mejoras en proyectos</h3>

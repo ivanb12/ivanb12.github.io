@@ -2,7 +2,7 @@
 
 Estado de las 100 ideas originales en Kyro 0.4.28. **Disponible** indica que el flujo principal ya existe, **parcial** que queda trabajo o validación del criterio, y **pendiente** que todavía no se entrega.
 
-98 disponibles · 2 parciales · 0 pendientes.
+99 disponibles · 1 parcial · 0 pendientes.
 
 ## Tareas y trabajo en segundo plano
 
@@ -131,7 +131,7 @@ Estado de las 100 ideas originales en Kyro 0.4.28. **Disponible** indica que el 
 - **#96 Copias de seguridad configurables** · Disponible · Selección de contenido y vista previa para restaurar perfiles portátiles. Los proyectos se vinculan a sus carpetas desde Ajustes. También se puede guardar una copia SQLite del perfil.
 - **#97 Protección del historial local** · Disponible · Cifrado opcional de chats guardados y puntos de control con la cuenta de Windows. La búsqueda del historial protegido se hace en memoria.
 - **#98 Aislamiento real para ejecutar pruebas** · Disponible · En equipos con Windows Sandbox, las pruebas integradas de Node se ejecutan con una copia del proyecto y sin red. La salida aparece en la ventana aislada.
-- **#99 Instalación probada en equipos limpios** · Parcial · Probada con perfiles aislados limpios y migración Gema/Kyro → SQLite en el Windows x64 de pruebas. Queda pendiente probar en otro Windows limpio, incluida una instalación sin WebView2.
+- **#99 Instalación probada en equipos limpios** · Disponible · El instalador público 0.4.28 pasó una instalación desde cero en una máquina virtual Windows Server 2022 x64 sin WebView2. En máquinas nuevas Windows Server 2022 y 2025 también pasó la actualización desde 0.4.24 conservando la conversación, SQLite y la copia del ejecutable anterior. [Pruebas de instalación en GitHub Actions](https://github.com/ivanb12/ivanb12.github.io/actions/runs/46080545407).
 - **#100 Asistente de primer arranque** · Disponible · Comprueba equipo y motor, permite descargar o reutilizar modelos, ajusta tema y movimiento y abre chat, proyectos o imágenes. Se puede recuperar desde Ajustes.
 
 ## Mejoras del historial en 0.4.20

@@ -79,20 +79,46 @@ for (const button of filters) {
 
 const menu = document.querySelector('.mobile-nav');
 const navigation = document.querySelector('#navigation');
+const header = document.querySelector('.site-header');
+const mobileHeader = matchMedia('(max-width: 760px)');
 function setMenu(open) {
   menu.setAttribute('aria-expanded', String(open));
   navigation.toggleAttribute('data-open', open);
 }
 menu.addEventListener('click', () => setMenu(menu.getAttribute('aria-expanded') !== 'true'));
 navigation.addEventListener('click', (event) => {
-  if (event.target.closest('a')) setMenu(false);
+  const link = event.target.closest('a');
+  if (!link) return;
+  const wasOpen = navigation.hasAttribute('data-open');
+  setMenu(false);
+  if (wasOpen) {
+    const destination = document.getElementById(link.hash.slice(1));
+    destination?.setAttribute('tabindex', '-1');
+    destination?.focus({ preventScroll: true });
+  }
 });
-document.querySelector('.site-header').addEventListener('keydown', (event) => {
+header.addEventListener('keydown', (event) => {
   if (event.key === 'Escape' && navigation.hasAttribute('data-open')) {
+    event.preventDefault();
     setMenu(false);
     menu.focus();
   }
 });
+document.addEventListener('pointerdown', (event) => {
+  if (!header.contains(event.target) && navigation.hasAttribute('data-open')) setMenu(false);
+});
+document.addEventListener('focusin', (event) => {
+  if (!header.contains(event.target) && navigation.hasAttribute('data-open')) setMenu(false);
+});
+mobileHeader.addEventListener('change', () => setMenu(false));
+function markSection() {
+  for (const link of navigation.querySelectorAll('a')) {
+    if (location.hash === link.hash) link.setAttribute('aria-current', 'location');
+    else link.removeAttribute('aria-current');
+  }
+}
+window.addEventListener('hashchange', markSection);
+markSection();
 
 if (!matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
   const revealTargets = document.querySelectorAll(
