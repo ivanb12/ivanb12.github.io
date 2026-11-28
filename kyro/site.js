@@ -86,8 +86,8 @@ function setMenu(open) {
   navigation.toggleAttribute('data-open', open);
 }
 menu.addEventListener('click', () => setMenu(menu.getAttribute('aria-expanded') !== 'true'));
-navigation.addEventListener('click', (event) => {
-  const link = event.target.closest('a');
+header.addEventListener('click', (event) => {
+  const link = event.target.closest('.nav-links a, .nav-download');
   if (!link) return;
   const wasOpen = navigation.hasAttribute('data-open');
   setMenu(false);
