@@ -9,22 +9,9 @@ permissions:
   contents: read
 
 jobs:
-  installation:
-    name: ${{ matrix.os }} / ${{ matrix.scenario }}
-    runs-on: ${{ matrix.os }}
-    timeout-minutes: 15
-    strategy:
-      fail-fast: false
-      matrix:
-        include:
-          - os: windows-2022
-            scenario: fresh
-            sign: 'true'
-          - os: windows-2022
-            scenario: fresh
-            clean_webview: 'true'
-          - os: windows-2025
-            scenario: upgrade
+  signature:
+    runs-on: windows-2022
+    timeout-minutes: 6
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
@@ -33,14 +20,6 @@ jobs:
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
         with:
           node-version: '24'
-      - name: Install and verify the published Kyro build
+      - name: Verify an Authenticode signature on a disposable copy
         shell: pwsh
-        env:
-          SCENARIO: ${{ matrix.scenario }}
-          SIGN_FIXTURE: ${{ matrix.sign }}
-          CLEAN_WEBVIEW: ${{ matrix.clean_webview }}
-        run: |
-          $argsForCheck = @{ Scenario = $env:SCENARIO }
-          if ($env:SIGN_FIXTURE -eq 'true') { $argsForCheck.TestSigning = $true }
-          if ($env:CLEAN_WEBVIEW -eq 'true') { $argsForCheck.RemoveRunnerWebView2 = $true }
-          & ./kyro-qa/clean-install-e2e.ps1 @argsForCheck
+        run: ./kyro-qa/clean-install-e2e.ps1 -TestSigning

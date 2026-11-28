@@ -212,7 +212,7 @@ function New-DevSignedCopy([string]$Installer) {
   $certificate = New-SelfSignedCertificate -Type CodeSigningCert -Subject 'CN=Kyro prueba desechable' -CertStoreLocation 'Cert:\CurrentUser\My' -NotAfter (Get-Date).AddDays(1)
   $publicKey = Join-Path $root.FullName 'qa.cer'
   Export-Certificate -Cert $certificate -FilePath $publicKey | Out-Null
-  Import-Certificate -FilePath $publicKey -CertStoreLocation 'Cert:\CurrentUser\Root' | Out-Null
+  Import-Certificate -FilePath $publicKey -CertStoreLocation 'Cert:\LocalMachine\Root' | Out-Null
   $signed = Join-Path $root.FullName 'signed-test.exe'
   Copy-Item -LiteralPath $Installer -Destination $signed
   & $signTool.FullName sign /fd SHA256 /sha1 $certificate.Thumbprint $signed | Out-Host
