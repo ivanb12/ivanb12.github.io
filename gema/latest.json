@@ -1,27 +1,27 @@
 {
-  "version": "0.4.36",
-  "title": "Cabecera y ajustes de Kyro",
+  "version": "0.4.37",
+  "title": "Navegación en la cabecera",
   "notes": [
-    "Los controles de Windows se integran en la cabecera. El botón para plegar la barra lateral queda junto a Buscar.",
-    "Modelos y Carpetas se gestionan desde Ajustes. Los nombres de los modelos aparecen sin recuadro ni candado."
+    "Atrás y Adelante recorren las conversaciones, carpetas y espacios visitados durante la sesión.",
+    "La cabecera muestra el proyecto junto al modelo y el título del chat, con acceso a los archivos y al panel del proyecto."
   ],
   "translations": {
     "en": {
-      "title": "Kyro header and settings",
+      "title": "Workspace header navigation",
       "notes": [
-        "Windows controls are integrated into the header. The sidebar collapse button is next to Search.",
-        "Manage Models and Folders from Settings. Model names appear without a badge or lock icon."
+        "Back and Forward revisit conversations, folders and workspaces visited during the session.",
+        "The header shows the project alongside the model and chat title, with shortcuts to project files and the project panel."
       ]
     }
   },
-  "pub_date": "2026-11-29T22:39:24.880Z",
+  "pub_date": "2026-11-29T22:45:13.498Z",
   "platform": "windows-x86_64",
-  "bytes": 7151655,
-  "sha256": "21fb70daa9c174fe52f3b4a5c55d6b12f5919b4dc1aac21c2ffae1021c8c4996",
+  "bytes": 7149441,
+  "sha256": "52c7ac77fd650c74e48aa11deeab959639c4ecd591d02a1a9ce1ff6c40b51a15",
   "authenticode": {
     "required": false,
     "publisher": "Kyro",
     "pending": true
   },
-  "url": "https://ivanb12.github.io/gema/downloads/Gema_0.4.36_x64-setup.exe"
+  "url": "https://ivanb12.github.io/gema/downloads/Gema_0.4.37_x64-setup.exe"
 }
