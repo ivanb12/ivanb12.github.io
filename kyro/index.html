@@ -39,10 +39,11 @@
           <span aria-hidden="true"></span>
         </button>
         <nav class="nav-links" id="navigation" aria-label="Navegación">
-          <a href="#explorar">Explorar</a>
+          <a href="#explorar">Producto</a>
           <a href="#modelos">Modelos</a>
           <a href="#guias">Guías</a>
           <a href="#versiones">Versiones</a>
+          <a href="#discord">Discord</a>
           <div class="nav-preferences">
             <a class="language-link" href="en.html" hreflang="en" lang="en" aria-label="Read in English" data-language="en">EN</a>
             <select class="theme-select" aria-label="Tema de la web">
@@ -58,23 +59,20 @@
     <main id="contenido">
       <section class="shell hero" aria-labelledby="hero-title">
         <div class="hero-copy">
-          <a class="hero-update" href="#versiones">
-            <span>0.4.32</span> Más control en imágenes y vídeos <span aria-hidden="true">↗</span>
-          </a>
-          <h1 id="hero-title">Chat, código e imágenes.<br /><em>En tu ordenador.</em></h1>
+          <p class="hero-platform">IA local para Windows</p>
+          <h1 id="hero-title">De una pregunta a <em>un proyecto.</em></h1>
           <p>
-            Habla con modelos locales, trabaja desde tus carpetas y crea imágenes y vídeos desde
-            una sola app para Windows.
+            Conversa con modelos locales, trabaja en tus carpetas y genera imágenes y vídeos desde tu PC.
           </p>
           <div class="hero-actions">
-            <a class="button primary" href="downloads/Kyro_0.4.32_x64-setup.exe" download data-download
+            <a class="button primary" href="downloads/Kyro_0.4.33_x64-setup.exe" download data-download
               >Descargar para Windows <span aria-hidden="true">↓</span></a
             >
             <a class="button hero-secondary" href="#explorar"
-              >Explorar Kyro <span aria-hidden="true">↘</span></a
+              >Ver la app <span aria-hidden="true">↘</span></a
             >
           </div>
-          <p class="hero-meta">Windows 10 y 11 · x64 · 7,1 MB</p>
+          <p class="hero-meta">Windows 10 y 11 · x64 · 7,1 MB <a href="#versiones">v0.4.33</a></p>
         </div>
         <div class="hero-visual">
           <img class="hero-mark" src="assets/kyro-glow.png" alt="" width="640" height="640" />
@@ -83,19 +81,24 @@
               src="assets/chat.png"
               alt="Ventana real de Kyro con el compositor centrado y el selector de modelo"
               width="1700"
-              height="1093"
+              height="1125"
               fetchpriority="high"
             />
-            <figcaption>Chat en Kyro</figcaption>
+            <figcaption>Kyro para Windows <span aria-hidden="true">↳</span></figcaption>
           </figure>
         </div>
       </section>
 
+      <div class="shell shortcuts-strip" aria-label="Accesos al producto">
+        <a href="#explorar" data-tour-target="tab-chat">Chat local <span aria-hidden="true">↗</span></a>
+        <a href="#explorar" data-tour-target="tab-project">Proyectos <span aria-hidden="true">↗</span></a>
+        <a href="#explorar" data-tour-target="tab-image">Imágenes <span aria-hidden="true">↗</span></a>
+        <a href="#explorar" data-tour-target="tab-video">Vídeos <span aria-hidden="true">↗</span></a>
+      </div>
       <section class="section shell" id="explorar" aria-labelledby="explore-title">
         <div class="section-heading">
           <div>
-            <span class="eyebrow">Recorrido</span>
-            <h2 id="explore-title">Por dentro de Kyro</h2>
+            <h2 id="explore-title">Elige qué quieres hacer</h2>
           </div>
         </div>
         <div class="tour">
@@ -162,7 +165,7 @@
               src="assets/chat.png"
               alt="Chat local de Kyro"
               width="1700"
-              height="1093"
+              height="1125"
               loading="lazy"
             />
           </div>
@@ -187,7 +190,7 @@
               src="assets/proyecto.png"
               alt="Panel de proyecto al lado de una conversación en Kyro"
               width="1700"
-              height="1093"
+              height="1125"
               loading="lazy"
             />
           </div>
@@ -403,8 +406,8 @@
             <img src="assets/kyro-icon.png" alt="" width="58" height="58" />
             <h2 id="download-title">Descarga Kyro</h2>
             <p>Instalador para Windows 10 y 11 x64</p>
-            <a class="button primary" href="downloads/Kyro_0.4.32_x64-setup.exe" download data-download
-              >Descargar 0.4.32 <span aria-hidden="true">↓</span></a
+            <a class="button primary" href="downloads/Kyro_0.4.33_x64-setup.exe" download data-download
+              >Descargar 0.4.33 <span aria-hidden="true">↓</span></a
             >
             <div class="download-meta">
               <span>7,1 MB</span><span>·</span
@@ -457,18 +460,18 @@
         </div>
         <article class="latest-release">
           <div class="release-version">
-            <strong>0.4.32</strong
+            <strong>0.4.33</strong
             ><time id="release-date" datetime="2026-11-29">29 nov 2026</time>
           </div>
           <div>
-            <h3>Más control en imágenes y vídeos</h3>
+            <h3>Rediseño de Kyro y su web</h3>
             <ul id="release-notes">
-              <li>En Vídeos puedes elegir de 1 a 8 segundos, de 8 a 30 FPS y configurar la resolución, los pasos y la compresión. La combinación puede usar hasta 193 fotogramas.</li>
+              <li>Kyro tiene una interfaz más sobria. La lista de conversaciones indica a qué proyecto pertenece cada chat y se puede filtrar desde la barra lateral.</li>
             </ul>
           </div>
           <a
             class="text-link"
-            href="downloads/Kyro_0.4.32_x64-setup.exe"
+            href="downloads/Kyro_0.4.33_x64-setup.exe"
             download
             data-download
             aria-label="Descargar la última versión"
@@ -515,6 +518,15 @@
           </details>
         </div>
       </section>
+      <section class="section shell" id="discord" aria-labelledby="discord-title">
+        <div class="community">
+          <div>
+            <h2 id="discord-title">Kyro en Discord</h2>
+            <p>Un lugar para pedir ayuda, proponer mejoras y compartir lo que haces con Kyro.</p>
+          </div>
+          <p class="community-status">Invitación próximamente</p>
+        </div>
+      </section>
     </main>
 
     <footer class="shell footer">
@@ -522,7 +534,7 @@
         ><img src="assets/kyro-logotype.png" width="90" height="32" alt=""
       /></a>
       <nav aria-label="Enlaces del pie">
-        <a href="#guias">Guías</a><a href="#ayuda">Ayuda</a><a href="#versiones">Versiones</a
+        <a href="#guias">Guías</a><a href="#ayuda">Ayuda</a><a href="#versiones">Versiones</a><a href="#discord">Discord</a
         ><a href="https://github.com/ivanb12/ivanb12.github.io/tree/main/kyro">GitHub</a>
       </nav>
     </footer>

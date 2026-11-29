@@ -1,27 +1,27 @@
 {
-  "version": "0.4.32",
-  "title": "Más control en imágenes y vídeos",
+  "version": "0.4.33",
+  "title": "Rediseño de Kyro y su web",
   "notes": [
-    "En Vídeos puedes elegir de 1 a 8 segundos, de 8 a 30 FPS y configurar la resolución, los pasos y la compresión. La combinación puede usar hasta 193 fotogramas.",
-    "En Imágenes puedes elegir calidad y pasos. Los modelos compatibles también permiten indicar ancho y alto, fijar una semilla y describir qué evitar."
+    "Kyro tiene una interfaz más sobria. La lista de conversaciones indica a qué proyecto pertenece cada chat y se puede filtrar desde la barra lateral.",
+    "La web presenta los cuatro espacios de Kyro con capturas reales y acceso directo al instalador. Ya hay una sección para la próxima comunidad de Discord."
   ],
   "translations": {
     "en": {
-      "title": "More control over images and videos",
+      "title": "A new look for Kyro and its website",
       "notes": [
-        "Videos supports 1–8 seconds, 8–30 FPS, custom resolution, generation steps and compression. The combination can use up to 193 frames.",
-        "Images adds quality and step controls. Compatible models also support custom dimensions, a fixed seed and a negative prompt."
+        "Kyro has a cleaner interface. Conversations show their project and can be filtered from the sidebar.",
+        "The site presents Kyro’s four workspaces with real screenshots and a direct download. There is a section for the upcoming Discord community."
       ]
     }
   },
-  "pub_date": "2026-11-29T17:48:35.279Z",
+  "pub_date": "2026-11-29T21:41:06.944Z",
   "platform": "windows-x86_64",
-  "bytes": 7145138,
-  "sha256": "b7b5f9ebee035f09352daaea65746d355f9e20d922be9975ab6beab00cee4d33",
+  "bytes": 7147719,
+  "sha256": "dfc85e5923cd94d99e3f3d13f45c753f2f23024d7616a654409797700eea9911",
   "authenticode": {
     "required": false,
     "publisher": "Kyro",
     "pending": true
   },
-  "url": "https://ivanb12.github.io/gema/downloads/Gema_0.4.32_x64-setup.exe"
+  "url": "https://ivanb12.github.io/gema/downloads/Gema_0.4.33_x64-setup.exe"
 }

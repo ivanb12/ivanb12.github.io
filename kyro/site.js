@@ -68,6 +68,15 @@ tabs.forEach((tab, index) => {
     tabs[next].focus();
   });
 });
+for (const link of document.querySelectorAll('[data-tour-target]')) {
+  link.addEventListener('click', () => {
+    const target = tabs.find((tab) => tab.id === link.dataset.tourTarget);
+    if (target) {
+      activateTab(target);
+      target.focus({ preventScroll: true });
+    }
+  });
+}
 
 const filterGroup = document.querySelector('.model-filters');
 const filters = Array.from(filterGroup.querySelectorAll('[data-filter]'));
@@ -128,7 +137,7 @@ markSection();
 
 if (!matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
   const revealTargets = document.querySelectorAll(
-    '.section-heading, .tour, .model-grid article, .latest-release, .download-card, .requirements',
+    '.section-heading, .latest-release',
   );
   for (const target of revealTargets) target.classList.add('reveal');
   const observer = new IntersectionObserver(
