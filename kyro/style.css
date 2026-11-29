@@ -16,13 +16,13 @@
 }
 html[data-color-scheme='dark'] {
   color-scheme: dark;
-  --paper: #17181b;
+  --paper: #171819;
   --ink: #f2eff7;
   --muted: #bbb5c6;
   --line: #44424a;
-  --surface: #202125;
-  --stage: #2b2834;
-  --download-surface: #1d1d22;
+  --surface: #202122;
+  --stage: #29282b;
+  --download-surface: #1d1d1e;
   --action: var(--highlight);
   --action-ink: #261d36;
 }
