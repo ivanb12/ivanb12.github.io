@@ -3,10 +3,10 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <meta name="theme-color" content="#121118" />
+    <meta name="theme-color" content="#fcfbfe" />
     <meta
       name="description"
-      content="Kyro es una aplicación de IA local para Windows. Conversa, trabaja sobre tus proyectos y crea imágenes en tu ordenador."
+      content="Kyro es una aplicación de IA local para Windows. Conversa, trabaja sobre tus proyectos y crea imágenes y vídeos en tu ordenador."
     />
     <link rel="canonical" href="https://ivanb12.github.io/kyro/" />
     <link rel="icon" href="assets/kyro-icon.png" />
@@ -39,7 +39,7 @@
           <a href="#explorar">Explorar</a>
           <a href="#modelos">Modelos</a>
           <a href="#guias">Guías</a>
-          <a class="nav-mobile-link" href="#versiones">Versiones</a>
+          <a href="#versiones">Versiones</a>
         </nav>
       </div>
     </header>
@@ -47,21 +47,23 @@
     <main id="contenido">
       <section class="shell hero" aria-labelledby="hero-title">
         <div class="hero-copy">
-          <span class="hero-badge"><span class="pulse" aria-hidden="true"></span>Novedad · Imágenes y vídeos locales</span>
-          <h1 id="hero-title">IA en tu<br /><em>ordenador.</em></h1>
+          <a class="hero-update" href="#versiones">
+            <span>0.4.29</span> Imágenes y vídeos como en el chat <span aria-hidden="true">↗</span>
+          </a>
+          <h1 id="hero-title">Chat, código e imágenes.<br /><em>En tu ordenador.</em></h1>
           <p>
-            Conversa, trabaja sobre tus carpetas y crea imágenes con modelos que se ejecutan en tu
-            PC.
+            Habla con modelos locales, trabaja desde tus carpetas y crea imágenes y vídeos desde
+            una sola app para Windows.
           </p>
           <div class="hero-actions">
-            <a class="button primary" href="downloads/Kyro_0.4.28_x64-setup.exe" download data-download
+            <a class="button primary" href="downloads/Kyro_0.4.29_x64-setup.exe" download data-download
               >Descargar para Windows <span aria-hidden="true">↓</span></a
             >
-            <a class="text-link" href="#explorar"
-              >Ver cómo funciona <span aria-hidden="true">↘</span></a
+            <a class="button hero-secondary" href="#explorar"
+              >Explorar Kyro <span aria-hidden="true">↘</span></a
             >
           </div>
-          <p class="hero-meta">Windows 10 y 11 · 64 bits <span>·</span> Kyro 0.4.28</p>
+          <p class="hero-meta">Windows 10 y 11 · x64 · 7,1 MB</p>
         </div>
         <div class="hero-visual">
           <img class="hero-mark" src="assets/kyro-glow.png" alt="" width="640" height="640" />
@@ -73,7 +75,7 @@
               height="1093"
               fetchpriority="high"
             />
-            <figcaption>Chat en Kyro <span>Captura de la aplicación</span></figcaption>
+            <figcaption>Chat en Kyro</figcaption>
           </figure>
         </div>
       </section>
@@ -115,6 +117,16 @@
               tabindex="-1"
             >
               Imágenes
+            </button>
+            <button
+              type="button"
+              role="tab"
+              id="tab-video"
+              aria-controls="panel-video"
+              aria-selected="false"
+              tabindex="-1"
+            >
+              Vídeos
             </button>
           </div>
           <div
@@ -190,7 +202,33 @@
               src="assets/imagenes.png"
               alt="Estudio de imágenes con selección de modelo y formato"
               width="1700"
-              height="1093"
+              height="1125"
+              loading="lazy"
+            />
+          </div>
+          <div
+            class="tour-panel"
+            id="panel-video"
+            role="tabpanel"
+            aria-labelledby="tab-video"
+            tabindex="0"
+            hidden
+          >
+            <div>
+              <h3>De una idea a un vídeo</h3>
+              <p>
+                Describe una escena o anima una imagen de partida. Elige el formato, la duración y
+                un modelo Wan desde el mismo cuadro de mensaje.
+              </p>
+              <a class="text-link" href="#descargar"
+                >Descargar Kyro <span aria-hidden="true">↘</span></a
+              >
+            </div>
+            <img
+              src="assets/videos.png"
+              alt="Espacio de vídeo de Kyro con el compositor centrado"
+              width="1700"
+              height="1125"
               loading="lazy"
             />
           </div>
@@ -354,8 +392,8 @@
             <img src="assets/kyro-icon.png" alt="" width="58" height="58" />
             <h2 id="download-title">Descarga Kyro</h2>
             <p>Instalador para Windows 10 y 11 x64</p>
-            <a class="button primary" href="downloads/Kyro_0.4.28_x64-setup.exe" download data-download
-              >Descargar 0.4.28 <span aria-hidden="true">↓</span></a
+            <a class="button primary" href="downloads/Kyro_0.4.29_x64-setup.exe" download data-download
+              >Descargar 0.4.29 <span aria-hidden="true">↓</span></a
             >
             <div class="download-meta">
               <span>7,1 MB</span><span>·</span
@@ -408,18 +446,18 @@
         </div>
         <article class="latest-release">
           <div class="release-version">
-            <strong>0.4.28</strong
-            ><time id="release-date" datetime="2026-11-28">28 nov 2026</time>
+            <strong>0.4.29</strong
+            ><time id="release-date" datetime="2026-11-29">29 nov 2026</time>
           </div>
           <div>
-            <h3>Vídeos locales, recuperación de rutinas y mejoras en proyectos</h3>
+            <h3>Imágenes y vídeos como en el chat</h3>
             <ul id="release-notes">
-              <li>Imágenes y Vídeos tienen sus propios espacios. Elige FLUX.1 Schnell, SDXL Turbo, Stable Diffusion o Wan y descarga solo el modelo que vayas a usar.</li>
+              <li>Imágenes y Vídeos comparten el diseño del chat. Junto a cada resultado puedes ver la petición y el modelo que se usó.</li>
             </ul>
           </div>
           <a
             class="text-link"
-            href="downloads/Kyro_0.4.28_x64-setup.exe"
+            href="downloads/Kyro_0.4.29_x64-setup.exe"
             download
             data-download
             aria-label="Descargar la última versión"

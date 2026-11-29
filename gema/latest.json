@@ -1,21 +1,18 @@
 {
-  "version": "0.4.28",
-  "title": "Vídeos locales, recuperación de rutinas y mejoras en proyectos",
+  "version": "0.4.29",
+  "title": "Imágenes y vídeos como en el chat",
   "notes": [
-    "Imágenes y Vídeos tienen sus propios espacios. Elige FLUX.1 Schnell, SDXL Turbo, Stable Diffusion o Wan y descarga solo el modelo que vayas a usar.",
-    "Programa rutinas por proyecto y vuelve a encontrar su conversación si Kyro se cierra durante la preparación.",
-    "Traslada modelos de Ollama con verificación de archivos y conserva los originales si el motor no reconoce todos los modelos en el destino.",
-    "Continúa pasos interrumpidos, recupera tandas de cambios, consulta referencias de JavaScript y TypeScript y revisa cambios con un agente de solo lectura.",
-    "Ajustes incorpora el tema Cobalto. Kyro puede permanecer activo en la bandeja de Windows después de cerrar la ventana."
+    "Imágenes y Vídeos comparten el diseño del chat. Junto a cada resultado puedes ver la petición y el modelo que se usó.",
+    "El menú de tres puntos de cada proyecto permite añadirlo a favoritos, cambiar su nombre, configurar sus permisos y copiar la ruta de la carpeta."
   ],
-  "pub_date": "2026-11-27T22:47:38.735Z",
+  "pub_date": "2026-11-29T16:18:52.380Z",
   "platform": "windows-x86_64",
-  "bytes": 7133659,
-  "sha256": "4327df0e236133444c87133a2d16906eb8a89739ca024ca4eb121d5b304c5991",
+  "bytes": 7138171,
+  "sha256": "22cff8ee8f3810a501fb9c7b306aa35ed5109a49589d955fab48582a4c073fb6",
   "authenticode": {
     "required": false,
     "publisher": "Kyro",
     "pending": true
   },
-  "url": "https://ivanb12.github.io/gema/downloads/Gema_0.4.28_x64-setup.exe"
+  "url": "https://ivanb12.github.io/gema/downloads/Gema_0.4.29_x64-setup.exe"
 }

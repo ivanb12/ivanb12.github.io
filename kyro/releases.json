@@ -2,6 +2,24 @@
   "schema_version": 1,
   "releases": [
     {
+      "version": "0.4.29",
+      "title": "Imágenes y vídeos como en el chat",
+      "notes": [
+        "Imágenes y Vídeos comparten el diseño del chat. Junto a cada resultado puedes ver la petición y el modelo que se usó.",
+        "El menú de tres puntos de cada proyecto permite añadirlo a favoritos, cambiar su nombre, configurar sus permisos y copiar la ruta de la carpeta."
+      ],
+      "pub_date": "2026-11-29T16:18:52.380Z",
+      "platform": "windows-x86_64",
+      "bytes": 7138171,
+      "sha256": "22cff8ee8f3810a501fb9c7b306aa35ed5109a49589d955fab48582a4c073fb6",
+      "authenticode": {
+        "required": false,
+        "publisher": "Kyro",
+        "pending": true
+      },
+      "url": "https://ivanb12.github.io/kyro/downloads/Kyro_0.4.29_x64-setup.exe"
+    },
+    {
       "version": "0.4.28",
       "title": "Vídeos locales, recuperación de rutinas y mejoras en proyectos",
       "notes": [
