@@ -1,27 +1,27 @@
 {
-  "version": "0.4.39",
-  "title": "Icono de búsqueda centrado",
+  "version": "0.4.40",
+  "title": "Un inicio más sencillo",
   "notes": [
-    "La lupa queda centrada dentro del botón Buscar de la barra lateral.",
-    "La captura de la portada se muestra completa y centrada en su marco."
+    "La pantalla de nuevo chat centra la esfera, el cuadro de mensaje y los accesos a los agentes.",
+    "El cuadro de mensaje inicial se adapta al ancho de la ventana."
   ],
   "translations": {
     "en": {
-      "title": "Centered search icon",
+      "title": "A simpler home screen",
       "notes": [
-        "The magnifying glass is centered inside the sidebar Search button.",
-        "The homepage screenshot is fully visible and centered in its frame."
+        "The new chat screen centers the orb, message box and agent shortcuts.",
+        "The initial message box adapts to the window width."
       ]
     }
   },
-  "pub_date": "2026-11-29T23:47:00.233Z",
+  "pub_date": "2026-11-29T23:56:47.469Z",
   "platform": "windows-x86_64",
-  "bytes": 7155039,
-  "sha256": "8d41484b21e8491b9ac23b36b4fc0e67c56809f475bb20fd28a390ccf9e0ad3f",
+  "bytes": 7150194,
+  "sha256": "2a6435d32661e2c5b729ee3f9f407e723377242527c9fa02ef7a57987cd494a3",
   "authenticode": {
     "required": false,
     "publisher": "Kyro",
     "pending": true
   },
-  "url": "https://ivanb12.github.io/kyro/downloads/Kyro_0.4.39_x64-setup.exe"
+  "url": "https://ivanb12.github.io/kyro/downloads/Kyro_0.4.40_x64-setup.exe"
 }
