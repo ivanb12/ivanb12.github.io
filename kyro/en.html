@@ -1,0 +1,500 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#fcfbfe" />
+    <meta
+      name="description"
+      content="Kyro is a local AI app for Windows. Chat, work on projects and create images and videos on your computer."
+    />
+    <link rel="canonical" href="https://ivanb12.github.io/kyro/en.html" />
+    <link rel="alternate" hreflang="es" href="https://ivanb12.github.io/kyro/" />
+    <link rel="alternate" hreflang="en" href="https://ivanb12.github.io/kyro/en.html" />
+    <link rel="icon" href="assets/kyro-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <script src="site-preferences.js"></script>
+    <link rel="stylesheet" href="style.css" />
+    <title>Kyro — Local AI for Windows</title>
+    <script src="release-data.js" defer></script>
+    <script src="site.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#contenido">Skip to content</a>
+    <header class="site-header">
+      <div class="shell site-nav">
+        <a class="site-brand" href="en.html" aria-label="Kyro home">
+          <img src="assets/kyro-icon.png" alt="" width="32" height="32" />
+          <span>Kyro</span>
+        </a>
+        <a class="nav-download" href="#descargar">
+          Download
+          <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M10 3v9m-3-3 3 3 3-3M4 14v3h12v-3" />
+          </svg>
+        </a>
+        <button class="mobile-nav" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navigation">
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </button>
+        <nav class="nav-links" id="navigation" aria-label="Navigation">
+          <a href="#explorar">Explore</a>
+          <a href="#modelos">Models</a>
+          <a href="#guias">Guides</a>
+          <a href="#versiones">Releases</a>
+          <div class="nav-preferences">
+            <a class="language-link" href="./" hreflang="es" lang="es" aria-label="Leer en español" data-language="es">ES</a>
+            <select class="theme-select" aria-label="Website theme">
+              <option value="system">System</option>
+              <option value="light">Light</option>
+              <option value="dark">Dark</option>
+            </select>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido">
+      <section class="shell hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <a class="hero-update" href="#versiones">
+            <span>0.4.30</span> Project settings, languages and themes <span aria-hidden="true">↗</span>
+          </a>
+          <h1 id="hero-title">Chat, code and images.<br /><em>On your computer.</em></h1>
+          <p>
+            Chat with local models, work in your folders and create images and videos from one app for Windows.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="downloads/Kyro_0.4.30_x64-setup.exe" download data-download
+              >Download for Windows <span aria-hidden="true">↓</span></a
+            >
+            <a class="button hero-secondary" href="#explorar"
+              >Explore Kyro <span aria-hidden="true">↘</span></a
+            >
+          </div>
+          <p class="hero-meta">Windows 10 and 11 · x64 · 7.1 MB</p>
+        </div>
+        <div class="hero-visual">
+          <img class="hero-mark" src="assets/kyro-glow.png" alt="" width="640" height="640" />
+          <figure>
+            <img
+              src="assets/chat.png"
+              alt="Kyro’s window with its centered composer and model picker"
+              width="1700"
+              height="1093"
+              fetchpriority="high"
+            />
+            <figcaption>Chat in Kyro</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section shell" id="explorar" aria-labelledby="explore-title">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">Tour</span>
+            <h2 id="explore-title">Inside Kyro</h2>
+          </div>
+        </div>
+        <div class="tour">
+          <div class="tour-tabs" role="tablist" aria-label="Kyro workspaces">
+            <button
+              type="button"
+              role="tab"
+              id="tab-chat"
+              aria-controls="panel-chat"
+              aria-selected="false"
+              tabindex="-1"
+            >
+              Chat
+            </button>
+            <button
+              type="button"
+              role="tab"
+              id="tab-project"
+              aria-controls="panel-project"
+              aria-selected="true"
+            >
+              Projects
+            </button>
+            <button
+              type="button"
+              role="tab"
+              id="tab-image"
+              aria-controls="panel-image"
+              aria-selected="false"
+              tabindex="-1"
+            >
+              Images
+            </button>
+            <button
+              type="button"
+              role="tab"
+              id="tab-video"
+              aria-controls="panel-video"
+              aria-selected="false"
+              tabindex="-1"
+            >
+              Videos
+            </button>
+          </div>
+          <div
+            class="tour-panel"
+            id="panel-chat"
+            role="tabpanel"
+            aria-labelledby="tab-chat"
+            tabindex="0"
+            hidden
+          >
+            <div>
+              <h3>Start a local chat</h3>
+              <p>
+                Pick a model in the composer. Use Chat to ask a question, Plan to organize a task or Review to examine a project.
+              </p>
+              <a class="text-link" href="#guia-chat"
+                >Start a chat <span aria-hidden="true">↘</span></a
+              >
+            </div>
+            <img
+              src="assets/chat.png"
+              alt="Kyro local chat"
+              width="1700"
+              height="1093"
+              loading="lazy"
+            />
+          </div>
+          <div
+            class="tour-panel"
+            id="panel-project"
+            role="tabpanel"
+            aria-labelledby="tab-project"
+            tabindex="0"
+          >
+            <div>
+              <h3>Work in a folder</h3>
+              <p>
+                Browse files and references next to the chat. Code mode saves changes in authorized folders with configurable confirmation and undo.
+              </p>
+              <a class="text-link" href="#guia-proyecto"
+                >Open a project <span aria-hidden="true">↘</span></a
+              >
+            </div>
+            <img
+              src="assets/proyecto.png"
+              alt="Kyro’s project pane next to a conversation"
+              width="1700"
+              height="1093"
+              loading="lazy"
+            />
+          </div>
+          <div
+            class="tour-panel"
+            id="panel-image"
+            role="tabpanel"
+            aria-labelledby="tab-image"
+            tabindex="0"
+            hidden
+          >
+            <div>
+              <h3>Create or edit an image</h3>
+              <p>
+                Describe the image you want, use a reference image in Edit mode and switch models in the composer. Save the result as a PNG.
+              </p>
+              <a class="text-link" href="#guia-imagenes"
+                >Choose an engine <span aria-hidden="true">↘</span></a
+              >
+            </div>
+            <img
+              src="assets/imagenes.png"
+              alt="Image studio with model and format controls"
+              width="1700"
+              height="1125"
+              loading="lazy"
+            />
+          </div>
+          <div
+            class="tour-panel"
+            id="panel-video"
+            role="tabpanel"
+            aria-labelledby="tab-video"
+            tabindex="0"
+            hidden
+          >
+            <div>
+              <h3>Turn an idea into a video</h3>
+              <p>
+                Describe a scene or animate a source image. Choose the format, duration and a Wan model from the composer.
+              </p>
+              <a class="text-link" href="#descargar"
+                >Download Kyro <span aria-hidden="true">↘</span></a
+              >
+            </div>
+            <img
+              src="assets/videos.png"
+              alt="Kyro’s video workspace with its centered composer"
+              width="1700"
+              height="1125"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section id="modelos" class="section shell" aria-labelledby="models-title">
+        <div class="section-heading split-heading">
+          <div>
+            <span class="eyebrow">Library</span>
+            <h2 id="models-title">Choose your model</h2>
+          </div>
+          <p>
+            Kyro detects your CPU, RAM, GPU and disk space. The library recommends models for your hardware and lets you benchmark them once installed.
+          </p>
+        </div>
+        <div class="model-filters" role="group" aria-label="Filter models" hidden>
+          <button type="button" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" data-filter="chat" aria-pressed="false">Chat</button>
+          <button type="button" data-filter="code" aria-pressed="false">Code</button>
+          <button type="button" data-filter="image" aria-pressed="false">Image</button>
+        </div>
+        <div class="model-grid">
+          <article data-model="chat code">
+            <span>Ollama</span>
+            <h3>Qwen3.5</h3>
+            <p>For chat, writing and coding. Available in several sizes.</p>
+          </article>
+          <article data-model="code">
+            <span>Ollama</span>
+            <h3>Qwen3-Coder</h3>
+            <p>
+              Built for coding. The 30B version requires more memory than smaller models in the library.
+            </p>
+          </article>
+          <article data-model="code">
+            <span>Ollama</span>
+            <h3>Devstral Small 2</h3>
+            <p>A Mistral model for coding and exploring projects.</p>
+          </article>
+          <article data-model="chat code">
+            <span>Ollama</span>
+            <h3>GPT-OSS</h3>
+            <p>Available in the library for general work, reasoning and planning.</p>
+          </article>
+          <article data-model="image">
+            <span>Local Qwen or ComfyUI</span>
+            <h3>Qwen Image</h3>
+            <p>
+              Use 2512 to generate from text and Qwen Image Edit 2511 to edit an image.
+            </p>
+          </article>
+          <article data-model="image">
+            <span>ComfyUI</span>
+            <h3>Stable Diffusion</h3>
+            <p>
+              Kyro detects base checkpoints installed in ComfyUI for creating and editing images.
+            </p>
+          </article>
+          <article data-model="image">
+            <span>Intel NPU · OpenVINO</span>
+            <h3>Stable Diffusion 1.5 INT8</h3>
+            <p>Generate 512 × 512 images with Intel AI Boost. Install the engine and model together from Kyro.</p>
+          </article>
+        </div>
+        <p class="section-note">
+          See Kyro’s catalog for the full selection, variant sizes and estimated requirements.
+        </p>
+      </section>
+
+      <section class="guide-band" id="guias" aria-labelledby="guides-title">
+        <div class="shell section">
+          <div class="section-heading">
+            <div>
+              <span class="eyebrow">Guides</span>
+              <h2 id="guides-title">Get started with Kyro</h2>
+            </div>
+            <a class="text-link" href="#descargar"
+              >View requirements <span aria-hidden="true">↓</span></a
+            >
+          </div>
+          <div class="guide-list">
+            <details id="guia-chat" open>
+              <summary>Set up local chat</summary>
+              <ol>
+                <li>
+                  Install Kyro and open <strong>Models</strong>. If Ollama is not ready, choose <strong>Set up engine</strong>.
+                </li>
+                <li>
+                  Select and download a model from the library. For your first chat, choose one that fits your device’s memory.
+                </li>
+                <li>
+                  Open <strong>Chat</strong>, pick the model in the composer and send your first message.
+                </li>
+              </ol>
+            </details>
+            <details id="guia-proyecto">
+              <summary>Review or edit a project</summary>
+              <ol>
+                <li>
+                  Choose <strong>Folders</strong> in the sidebar and pick the directory you want Kyro to access.
+                </li>
+                <li>
+                  Open the project, select <strong>Code</strong> or <strong>Review</strong>, then describe the task. Use <kbd>@</kbd> to attach file references.
+                </li>
+                <li>
+                  Review proposed changes before applying them. If a folder moves, update its location in the project settings.
+                </li>
+              </ol>
+            </details>
+            <details id="guia-imagenes">
+              <summary>What do I need to create images?</summary>
+              <ol>
+                <li>
+                  Open <strong>Images</strong> and select <strong>Local Qwen</strong> to install a model from Kyro. Qwen Image 2512 creates images from text, and Qwen Image Edit 2511 edits a source image.
+                </li>
+                <li>
+                  To use ComfyUI, select it and choose <strong>Install ComfyUI</strong> if needed. Kyro detects common ports and remembers the connection.
+                </li>
+                <li>
+                  Choose <strong>Download model</strong> or select an existing one. For <strong>Edit</strong> mode, attach a PNG, JPG or WebP image.
+                </li>
+                <li>
+                  If your PC has Intel AI Boost, select <strong>Intel NPU</strong> and choose <strong>Install engine and model</strong>. Start with <strong>NPU + CPU</strong>. <strong>NPU-only</strong> mode requires a compatible Intel driver.
+                </li>
+              </ol>
+              <a class="text-link" href="https://docs.comfy.org/installation/desktop/windows"
+                >ComfyUI guide for Windows <span aria-hidden="true">↗</span></a
+              >
+            </details>
+            <details id="guia-datos">
+              <summary>Update and keep your profile</summary>
+              <p>
+                Open <strong>Settings → About → Check for updates</strong>. Kyro verifies the installer and lets you choose when to run it. Export chats or save a database backup under <strong>Settings → Data and privacy</strong>.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="section shell" id="descargar" aria-labelledby="download-title">
+        <div class="download-grid">
+          <div class="download-card">
+            <img src="assets/kyro-icon.png" alt="" width="58" height="58" />
+            <h2 id="download-title">Download Kyro</h2>
+            <p>Installer for Windows 10 and 11 x64</p>
+            <a class="button primary" href="downloads/Kyro_0.4.30_x64-setup.exe" download data-download
+              >Download 0.4.30 <span aria-hidden="true">↓</span></a
+            >
+            <div class="download-meta">
+              <span>7.1 MB</span><span>·</span
+              ><a href="downloads/SHA256SUMS.txt">Verify SHA-256</a>
+            </div>
+            <p><a href="downloads/kyro-selection.vsix" download>Kyro extension for VS Code (.vsix)</a></p>
+          </div>
+          <div class="requirements">
+            <h3>Before installing</h3>
+            <dl>
+              <div>
+                <dt>System</dt>
+                <dd>
+                  64-bit Windows 10 or 11. The installer sets up WebView2 if needed.
+                </dd>
+              </div>
+              <div>
+                <dt>Memory</dt>
+                <dd>
+                  As a guide, allow 8 GB for small models and 16 GB for 7–8B models. Large and image models have their own requirements.
+                </dd>
+              </div>
+              <div>
+                <dt>Storage</dt>
+                <dd>
+                  The installer is 7.1 MB. Model downloads are separate and can use several GB.
+                </dd>
+              </div>
+              <div>
+                <dt>Internet</dt>
+                <dd>
+                  Required to set up engines, download models and update Kyro. Local models work offline after setup.
+                </dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <section class="section shell" id="versiones" aria-labelledby="versions-title">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">What’s new</span>
+            <h2 id="versions-title">Release history</h2>
+          </div>
+          <a class="text-link" href="ROADMAP.md">Roadmap (Spanish) <span aria-hidden="true">↗</span></a>
+        </div>
+        <article class="latest-release">
+          <div class="release-version">
+            <strong>0.4.30</strong
+            ><time id="release-date" datetime="2026-11-29">Nov 29, 2026</time>
+          </div>
+          <div>
+            <h3>Project settings, languages and themes</h3>
+            <ul id="release-notes">
+              <li>The project menu has aligned actions, while project settings organizes folders, permissions, rules and checks.</li>
+            </ul>
+          </div>
+          <a
+            class="text-link"
+            href="downloads/Kyro_0.4.30_x64-setup.exe"
+            download
+            data-download
+            aria-label="Download the latest release"
+            >Download <span aria-hidden="true">↓</span></a
+          >
+        </article>
+        <details class="older-releases">
+          <summary>Earlier releases</summary>
+          <ol id="older-releases"></ol>
+        </details>
+      </section>
+
+      <section class="section shell faq" id="ayuda" aria-labelledby="faq-title">
+        <h2 id="faq-title">Frequently asked questions</h2>
+        <div class="guide-list">
+          <details>
+            <summary>What data leaves my PC?</summary>
+            <p>
+              Messages and files used with local models are processed on this computer by Ollama, local Qwen, ComfyUI or OpenVINO. Downloads, updates and enabled GitHub features use the internet.
+            </p>
+          </details>
+          <details>
+            <summary>Will my conversations carry over from Gema?</summary>
+            <p>
+              Yes. The installer updates your existing installation in place and keeps your conversations, folders, settings and models.
+            </p>
+          </details>
+          <details>
+            <summary>Can I change where model downloads are stored?</summary>
+            <p>
+              For Ollama, go to <strong>Settings → Local engine → Model folder</strong>. ComfyUI manages its own models and image folders.
+            </p>
+          </details>
+          <details>
+            <summary>How do I free memory used by a model?</summary>
+            <p>
+              Choose <strong>Free memory</strong> in the library when the model is idle. Downloaded files are kept.
+            </p>
+          </details>
+        </div>
+      </section>
+    </main>
+
+    <footer class="shell footer">
+      <a href="en.html" aria-label="Kyro home"
+        ><img src="assets/kyro-logotype.png" width="90" height="32" alt=""
+      /></a>
+      <nav aria-label="Footer links">
+        <a href="#guias">Guides</a><a href="#ayuda">Help</a><a href="#versiones">Releases</a
+        ><a href="https://github.com/ivanb12/ivanb12.github.io/tree/main/kyro">GitHub</a>
+      </nav>
+    </footer>
+  </body>
+</html>

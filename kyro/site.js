@@ -1,6 +1,7 @@
 const releases = window.KYRO_RELEASES?.releases ?? [];
 const [latest, ...older] = releases;
-const dateFormatter = new Intl.DateTimeFormat('es-ES', {
+const language = document.documentElement.lang;
+const dateFormatter = new Intl.DateTimeFormat(language, {
   dateStyle: 'medium',
   timeZone: 'Europe/Madrid',
 });
@@ -18,7 +19,7 @@ if (latest) {
   const time = document.querySelector('#release-date');
   time.dateTime = latest.pub_date;
   time.textContent = dateFormatter.format(new Date(latest.pub_date));
-  writeNotes(document.querySelector('#release-notes'), latest.notes);
+  writeNotes(document.querySelector('#release-notes'), (latest.translations?.[language] ?? latest).notes);
 }
 
 const earlier = document.querySelector('#older-releases');
@@ -28,11 +29,16 @@ for (const release of older) {
   const summary = document.createElement('summary');
   const notes = document.createElement('ul');
   const link = document.createElement('a');
-  summary.textContent = `${release.version} · ${release.title}`;
-  writeNotes(notes, release.notes);
+  const copy = release.translations?.[language] ?? release;
+  if (!release.translations?.[language]) {
+    summary.lang = 'es';
+    notes.lang = 'es';
+  }
+  summary.textContent = `${release.version} · ${copy.title}`;
+  writeNotes(notes, copy.notes);
   link.href = release.url;
   link.className = 'text-link';
-  link.textContent = 'Descargar ' + release.version;
+  link.textContent = (language === 'en' ? 'Download ' : 'Descargar ') + release.version;
   details.append(summary, notes, link);
   row.append(details);
   earlier.append(row);
@@ -112,7 +118,7 @@ document.addEventListener('focusin', (event) => {
 });
 mobileHeader.addEventListener('change', () => setMenu(false));
 function markSection() {
-  for (const link of navigation.querySelectorAll('a')) {
+  for (const link of navigation.querySelectorAll('a[href^="#"]')) {
     if (location.hash === link.hash) link.setAttribute('aria-current', 'location');
     else link.removeAttribute('aria-current');
   }

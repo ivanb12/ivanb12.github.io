@@ -2,6 +2,33 @@
   "schema_version": 1,
   "releases": [
     {
+      "version": "0.4.30",
+      "title": "Ajustes de proyecto, idiomas y temas",
+      "notes": [
+        "El menú de proyectos tiene opciones alineadas y el panel de configuración organiza carpetas, permisos, reglas y comprobaciones.",
+        "Kyro permite cambiar entre español e inglés en Ajustes. La web también ofrece ambos idiomas y temas claro, oscuro y del sistema."
+      ],
+      "translations": {
+        "en": {
+          "title": "Project settings, languages and themes",
+          "notes": [
+            "The project menu has aligned actions, while project settings organizes folders, permissions, rules and checks.",
+            "Kyro lets you switch between Spanish and English in Settings. The website also offers both languages and light, dark and system themes."
+          ]
+        }
+      },
+      "pub_date": "2026-11-29T16:47:06.945Z",
+      "platform": "windows-x86_64",
+      "bytes": 7142168,
+      "sha256": "7837e57b2da311b020fab473e8074e04ec5369d421aaa1f6c99110efa94cda29",
+      "authenticode": {
+        "required": false,
+        "publisher": "Kyro",
+        "pending": true
+      },
+      "url": "https://ivanb12.github.io/kyro/downloads/Kyro_0.4.30_x64-setup.exe"
+    },
+    {
       "version": "0.4.29",
       "title": "Imágenes y vídeos como en el chat",
       "notes": [

@@ -1,18 +1,27 @@
 {
-  "version": "0.4.29",
-  "title": "Imágenes y vídeos como en el chat",
+  "version": "0.4.30",
+  "title": "Ajustes de proyecto, idiomas y temas",
   "notes": [
-    "Imágenes y Vídeos comparten el diseño del chat. Junto a cada resultado puedes ver la petición y el modelo que se usó.",
-    "El menú de tres puntos de cada proyecto permite añadirlo a favoritos, cambiar su nombre, configurar sus permisos y copiar la ruta de la carpeta."
+    "El menú de proyectos tiene opciones alineadas y el panel de configuración organiza carpetas, permisos, reglas y comprobaciones.",
+    "Kyro permite cambiar entre español e inglés en Ajustes. La web también ofrece ambos idiomas y temas claro, oscuro y del sistema."
   ],
-  "pub_date": "2026-11-29T16:18:52.380Z",
+  "translations": {
+    "en": {
+      "title": "Project settings, languages and themes",
+      "notes": [
+        "The project menu has aligned actions, while project settings organizes folders, permissions, rules and checks.",
+        "Kyro lets you switch between Spanish and English in Settings. The website also offers both languages and light, dark and system themes."
+      ]
+    }
+  },
+  "pub_date": "2026-11-29T16:47:06.945Z",
   "platform": "windows-x86_64",
-  "bytes": 7138171,
-  "sha256": "22cff8ee8f3810a501fb9c7b306aa35ed5109a49589d955fab48582a4c073fb6",
+  "bytes": 7142168,
+  "sha256": "7837e57b2da311b020fab473e8074e04ec5369d421aaa1f6c99110efa94cda29",
   "authenticode": {
     "required": false,
     "publisher": "Kyro",
     "pending": true
   },
-  "url": "https://ivanb12.github.io/gema/downloads/Gema_0.4.29_x64-setup.exe"
+  "url": "https://ivanb12.github.io/gema/downloads/Gema_0.4.30_x64-setup.exe"
 }

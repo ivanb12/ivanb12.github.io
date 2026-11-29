@@ -9,9 +9,12 @@
       content="Kyro es una aplicación de IA local para Windows. Conversa, trabaja sobre tus proyectos y crea imágenes y vídeos en tu ordenador."
     />
     <link rel="canonical" href="https://ivanb12.github.io/kyro/" />
+    <link rel="alternate" hreflang="es" href="https://ivanb12.github.io/kyro/" />
+    <link rel="alternate" hreflang="en" href="https://ivanb12.github.io/kyro/en.html" />
     <link rel="icon" href="assets/kyro-icon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <script src="site-preferences.js"></script>
     <link rel="stylesheet" href="style.css" />
     <title>Kyro — IA local para Windows</title>
     <script src="release-data.js" defer></script>
@@ -40,6 +43,14 @@
           <a href="#modelos">Modelos</a>
           <a href="#guias">Guías</a>
           <a href="#versiones">Versiones</a>
+          <div class="nav-preferences">
+            <a class="language-link" href="en.html" hreflang="en" lang="en" aria-label="Read in English" data-language="en">EN</a>
+            <select class="theme-select" aria-label="Tema de la web">
+              <option value="system">Sistema</option>
+              <option value="light">Claro</option>
+              <option value="dark">Oscuro</option>
+            </select>
+          </div>
         </nav>
       </div>
     </header>
@@ -48,7 +59,7 @@
       <section class="shell hero" aria-labelledby="hero-title">
         <div class="hero-copy">
           <a class="hero-update" href="#versiones">
-            <span>0.4.29</span> Imágenes y vídeos como en el chat <span aria-hidden="true">↗</span>
+            <span>0.4.30</span> Ajustes de proyecto, idiomas y temas <span aria-hidden="true">↗</span>
           </a>
           <h1 id="hero-title">Chat, código e imágenes.<br /><em>En tu ordenador.</em></h1>
           <p>
@@ -56,7 +67,7 @@
             una sola app para Windows.
           </p>
           <div class="hero-actions">
-            <a class="button primary" href="downloads/Kyro_0.4.29_x64-setup.exe" download data-download
+            <a class="button primary" href="downloads/Kyro_0.4.30_x64-setup.exe" download data-download
               >Descargar para Windows <span aria-hidden="true">↓</span></a
             >
             <a class="button hero-secondary" href="#explorar"
@@ -392,8 +403,8 @@
             <img src="assets/kyro-icon.png" alt="" width="58" height="58" />
             <h2 id="download-title">Descarga Kyro</h2>
             <p>Instalador para Windows 10 y 11 x64</p>
-            <a class="button primary" href="downloads/Kyro_0.4.29_x64-setup.exe" download data-download
-              >Descargar 0.4.29 <span aria-hidden="true">↓</span></a
+            <a class="button primary" href="downloads/Kyro_0.4.30_x64-setup.exe" download data-download
+              >Descargar 0.4.30 <span aria-hidden="true">↓</span></a
             >
             <div class="download-meta">
               <span>7,1 MB</span><span>·</span
@@ -446,18 +457,18 @@
         </div>
         <article class="latest-release">
           <div class="release-version">
-            <strong>0.4.29</strong
+            <strong>0.4.30</strong
             ><time id="release-date" datetime="2026-11-29">29 nov 2026</time>
           </div>
           <div>
-            <h3>Imágenes y vídeos como en el chat</h3>
+            <h3>Ajustes de proyecto, idiomas y temas</h3>
             <ul id="release-notes">
-              <li>Imágenes y Vídeos comparten el diseño del chat. Junto a cada resultado puedes ver la petición y el modelo que se usó.</li>
+              <li>El menú de proyectos tiene opciones alineadas y el panel de configuración organiza carpetas, permisos, reglas y comprobaciones.</li>
             </ul>
           </div>
           <a
             class="text-link"
-            href="downloads/Kyro_0.4.29_x64-setup.exe"
+            href="downloads/Kyro_0.4.30_x64-setup.exe"
             download
             data-download
             aria-label="Descargar la última versión"
