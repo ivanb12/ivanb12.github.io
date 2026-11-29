@@ -2,6 +2,33 @@
   "schema_version": 1,
   "releases": [
     {
+      "version": "0.4.32",
+      "title": "Más control en imágenes y vídeos",
+      "notes": [
+        "En Vídeos puedes elegir de 1 a 8 segundos, de 8 a 30 FPS y configurar la resolución, los pasos y la compresión. La combinación puede usar hasta 193 fotogramas.",
+        "En Imágenes puedes elegir calidad y pasos. Los modelos compatibles también permiten indicar ancho y alto, fijar una semilla y describir qué evitar."
+      ],
+      "translations": {
+        "en": {
+          "title": "More control over images and videos",
+          "notes": [
+            "Videos supports 1–8 seconds, 8–30 FPS, custom resolution, generation steps and compression. The combination can use up to 193 frames.",
+            "Images adds quality and step controls. Compatible models also support custom dimensions, a fixed seed and a negative prompt."
+          ]
+        }
+      },
+      "pub_date": "2026-11-29T17:48:35.279Z",
+      "platform": "windows-x86_64",
+      "bytes": 7145138,
+      "sha256": "b7b5f9ebee035f09352daaea65746d355f9e20d922be9975ab6beab00cee4d33",
+      "authenticode": {
+        "required": false,
+        "publisher": "Kyro",
+        "pending": true
+      },
+      "url": "https://ivanb12.github.io/gema/downloads/Gema_0.4.32_x64-setup.exe"
+    },
+    {
       "version": "0.4.31",
       "title": "Barra lateral más compacta",
       "notes": [
