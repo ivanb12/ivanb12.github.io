@@ -2,6 +2,33 @@
   "schema_version": 1,
   "releases": [
     {
+      "version": "0.4.38",
+      "title": "Barra lateral más limpia",
+      "notes": [
+        "Los botones de la cabecera están centrados. El nombre de Kyro abre Inicio y conserva su color al pasar el cursor.",
+        "La barra de desplazamiento de chats es más fina y queda al borde derecho."
+      ],
+      "translations": {
+        "en": {
+          "title": "A cleaner sidebar",
+          "notes": [
+            "Header buttons are centered. The Kyro name opens Home and keeps its color on hover.",
+            "The chat scrollbar is thinner and sits at the right edge."
+          ]
+        }
+      },
+      "pub_date": "2026-11-29T22:54:03.132Z",
+      "platform": "windows-x86_64",
+      "bytes": 7154390,
+      "sha256": "e441ef3ed21df9529ff98f761e41883827ee70e8d5758be8dadc27c84cbae26a",
+      "authenticode": {
+        "required": false,
+        "publisher": "Kyro",
+        "pending": true
+      },
+      "url": "https://ivanb12.github.io/gema/downloads/Gema_0.4.38_x64-setup.exe"
+    },
+    {
       "version": "0.4.37",
       "title": "Navegación en la cabecera",
       "notes": [

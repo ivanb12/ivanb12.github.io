@@ -1,27 +1,27 @@
 {
-  "version": "0.4.37",
-  "title": "Navegación en la cabecera",
+  "version": "0.4.38",
+  "title": "Barra lateral más limpia",
   "notes": [
-    "Atrás y Adelante recorren las conversaciones, carpetas y espacios visitados durante la sesión.",
-    "La cabecera muestra el proyecto junto al modelo y el título del chat, con acceso a los archivos y al panel del proyecto."
+    "Los botones de la cabecera están centrados. El nombre de Kyro abre Inicio y conserva su color al pasar el cursor.",
+    "La barra de desplazamiento de chats es más fina y queda al borde derecho."
   ],
   "translations": {
     "en": {
-      "title": "Workspace header navigation",
+      "title": "A cleaner sidebar",
       "notes": [
-        "Back and Forward revisit conversations, folders and workspaces visited during the session.",
-        "The header shows the project alongside the model and chat title, with shortcuts to project files and the project panel."
+        "Header buttons are centered. The Kyro name opens Home and keeps its color on hover.",
+        "The chat scrollbar is thinner and sits at the right edge."
       ]
     }
   },
-  "pub_date": "2026-11-29T22:45:13.498Z",
+  "pub_date": "2026-11-29T22:54:03.132Z",
   "platform": "windows-x86_64",
-  "bytes": 7149441,
-  "sha256": "52c7ac77fd650c74e48aa11deeab959639c4ecd591d02a1a9ce1ff6c40b51a15",
+  "bytes": 7154390,
+  "sha256": "e441ef3ed21df9529ff98f761e41883827ee70e8d5758be8dadc27c84cbae26a",
   "authenticode": {
     "required": false,
     "publisher": "Kyro",
     "pending": true
   },
-  "url": "https://ivanb12.github.io/kyro/downloads/Kyro_0.4.37_x64-setup.exe"
+  "url": "https://ivanb12.github.io/kyro/downloads/Kyro_0.4.38_x64-setup.exe"
 }
