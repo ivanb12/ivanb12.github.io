@@ -2,6 +2,35 @@
   "schema_version": 1,
   "releases": [
     {
+      "version": "0.4.34",
+      "title": "Un espacio de trabajo nuevo",
+      "notes": [
+        "Kyro organiza Chat, Desarrollo, Imágenes, Vídeos, herramientas y proyectos en una barra lateral compacta. El chat permanece integrado en el centro.",
+        "Al empezar una conversación se fija su modelo en la cabecera. Personaliza el icono con el logo del modelo, una imagen, un emoji o un símbolo con color propio.",
+        "La web se ha rehecho con un recorrido por la app, ejemplos, requisitos y acceso a Discord cuando esté lista la invitación."
+      ],
+      "translations": {
+        "en": {
+          "title": "A new workspace",
+          "notes": [
+            "Kyro brings Chat, Development, Images, Video, tools and projects into a compact sidebar. Chat stays integrated in the center.",
+            "Conversations lock their model at the first message and display it in the header. Choose the model logo, an image, an emoji or an icon with a custom color.",
+            "The rebuilt website includes an app tour, examples, requirements and a Discord section ready for the invite."
+          ]
+        }
+      },
+      "pub_date": "2026-11-29T22:18:35.529Z",
+      "platform": "windows-x86_64",
+      "bytes": 7149001,
+      "sha256": "771d36f1c726d84716ffb4b2cc55e1b45ace7e52e86de09a34216204aaa6dd77",
+      "authenticode": {
+        "required": false,
+        "publisher": "Kyro",
+        "pending": true
+      },
+      "url": "https://ivanb12.github.io/gema/downloads/Gema_0.4.34_x64-setup.exe"
+    },
+    {
       "version": "0.4.33",
       "title": "Rediseño de Kyro y su web",
       "notes": [

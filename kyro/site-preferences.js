@@ -23,7 +23,7 @@
     root.dataset.colorScheme = mode;
     document.querySelector('meta[name="theme-color"]')?.setAttribute(
       'content',
-      mode === 'dark' ? '#14111c' : '#fcfbfe',
+      mode === 'dark' ? '#17181b' : '#f6f5f8',
     );
   }
   applyTheme();

@@ -68,16 +68,6 @@ tabs.forEach((tab, index) => {
     tabs[next].focus();
   });
 });
-for (const link of document.querySelectorAll('[data-tour-target]')) {
-  link.addEventListener('click', () => {
-    const target = tabs.find((tab) => tab.id === link.dataset.tourTarget);
-    if (target) {
-      activateTab(target);
-      target.focus({ preventScroll: true });
-    }
-  });
-}
-
 const filterGroup = document.querySelector('.model-filters');
 const filters = Array.from(filterGroup.querySelectorAll('[data-filter]'));
 const models = Array.from(document.querySelectorAll('[data-model]'));
@@ -95,7 +85,7 @@ for (const button of filters) {
 const menu = document.querySelector('.mobile-nav');
 const navigation = document.querySelector('#navigation');
 const header = document.querySelector('.site-header');
-const mobileHeader = matchMedia('(max-width: 760px)');
+const mobileHeader = matchMedia('(max-width: 860px)');
 function setMenu(open) {
   menu.setAttribute('aria-expanded', String(open));
   navigation.toggleAttribute('data-open', open);
@@ -134,25 +124,6 @@ function markSection() {
 }
 window.addEventListener('hashchange', markSection);
 markSection();
-
-if (!matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
-  const revealTargets = document.querySelectorAll(
-    '.section-heading, .latest-release',
-  );
-  for (const target of revealTargets) target.classList.add('reveal');
-  const observer = new IntersectionObserver(
-    (entries) => {
-      for (const entry of entries) {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
-          observer.unobserve(entry.target);
-        }
-      }
-    },
-    { rootMargin: '0px 0px -8% 0px', threshold: 0.08 },
-  );
-  for (const target of revealTargets) observer.observe(target);
-}
 
 function openGuide(hash) {
   if (!hash.startsWith('#guia-')) return;

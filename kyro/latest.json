@@ -1,27 +1,29 @@
 {
-  "version": "0.4.33",
-  "title": "Rediseño de Kyro y su web",
+  "version": "0.4.34",
+  "title": "Un espacio de trabajo nuevo",
   "notes": [
-    "Kyro tiene una interfaz más sobria. La lista de conversaciones indica a qué proyecto pertenece cada chat y se puede filtrar desde la barra lateral.",
-    "La web presenta los cuatro espacios de Kyro con capturas reales y acceso directo al instalador. Ya hay una sección para la próxima comunidad de Discord."
+    "Kyro organiza Chat, Desarrollo, Imágenes, Vídeos, herramientas y proyectos en una barra lateral compacta. El chat permanece integrado en el centro.",
+    "Al empezar una conversación se fija su modelo en la cabecera. Personaliza el icono con el logo del modelo, una imagen, un emoji o un símbolo con color propio.",
+    "La web se ha rehecho con un recorrido por la app, ejemplos, requisitos y acceso a Discord cuando esté lista la invitación."
   ],
   "translations": {
     "en": {
-      "title": "A new look for Kyro and its website",
+      "title": "A new workspace",
       "notes": [
-        "Kyro has a cleaner interface. Conversations show their project and can be filtered from the sidebar.",
-        "The site presents Kyro’s four workspaces with real screenshots and a direct download. There is a section for the upcoming Discord community."
+        "Kyro brings Chat, Development, Images, Video, tools and projects into a compact sidebar. Chat stays integrated in the center.",
+        "Conversations lock their model at the first message and display it in the header. Choose the model logo, an image, an emoji or an icon with a custom color.",
+        "The rebuilt website includes an app tour, examples, requirements and a Discord section ready for the invite."
       ]
     }
   },
-  "pub_date": "2026-11-29T21:41:06.944Z",
+  "pub_date": "2026-11-29T22:18:35.529Z",
   "platform": "windows-x86_64",
-  "bytes": 7147719,
-  "sha256": "dfc85e5923cd94d99e3f3d13f45c753f2f23024d7616a654409797700eea9911",
+  "bytes": 7149001,
+  "sha256": "771d36f1c726d84716ffb4b2cc55e1b45ace7e52e86de09a34216204aaa6dd77",
   "authenticode": {
     "required": false,
     "publisher": "Kyro",
     "pending": true
   },
-  "url": "https://ivanb12.github.io/kyro/downloads/Kyro_0.4.33_x64-setup.exe"
+  "url": "https://ivanb12.github.io/kyro/downloads/Kyro_0.4.34_x64-setup.exe"
 }
