@@ -1,29 +1,27 @@
 {
-  "version": "0.4.35",
-  "title": "Barra lateral de Kyro reorganizada",
+  "version": "0.4.36",
+  "title": "Cabecera y ajustes de Kyro",
   "notes": [
-    "La cabecera reúne el nombre de Kyro y los botones de crear y buscar, en ese orden.",
-    "Nuevo chat, Desarrollo, Imágenes y Vídeos preceden a Favoritos y Chats. Los favoritos aparecen cuando marcas un proyecto.",
-    "Grafito usa grises neutros y pequeños acentos amarillos en la navegación."
+    "Los controles de Windows se integran en la cabecera. El botón para plegar la barra lateral queda junto a Buscar.",
+    "Modelos y Carpetas se gestionan desde Ajustes. Los nombres de los modelos aparecen sin recuadro ni candado."
   ],
   "translations": {
     "en": {
-      "title": "A reorganized Kyro sidebar",
+      "title": "Kyro header and settings",
       "notes": [
-        "The header shows the Kyro name followed by the create and search buttons, in that order.",
-        "New chat, Development, Images and Video come before Favorites and Chats. Favorites appear when you star a project.",
-        "Graphite uses neutral shades of gray and small yellow navigation accents."
+        "Windows controls are integrated into the header. The sidebar collapse button is next to Search.",
+        "Manage Models and Folders from Settings. Model names appear without a badge or lock icon."
       ]
     }
   },
-  "pub_date": "2026-11-29T22:25:51.318Z",
+  "pub_date": "2026-11-29T22:39:24.880Z",
   "platform": "windows-x86_64",
-  "bytes": 7153524,
-  "sha256": "d1636be9e1744ab59e425fe2285150d275429dea145664d003567c712dbdf6c5",
+  "bytes": 7151655,
+  "sha256": "21fb70daa9c174fe52f3b4a5c55d6b12f5919b4dc1aac21c2ffae1021c8c4996",
   "authenticode": {
     "required": false,
     "publisher": "Kyro",
     "pending": true
   },
-  "url": "https://ivanb12.github.io/gema/downloads/Gema_0.4.35_x64-setup.exe"
+  "url": "https://ivanb12.github.io/gema/downloads/Gema_0.4.36_x64-setup.exe"
 }
