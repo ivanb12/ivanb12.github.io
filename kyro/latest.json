@@ -1,27 +1,27 @@
 {
-  "version": "0.4.30",
-  "title": "Ajustes de proyecto, idiomas y temas",
+  "version": "0.4.31",
+  "title": "Barra lateral más compacta",
   "notes": [
-    "El menú de proyectos tiene opciones alineadas y el panel de configuración organiza carpetas, permisos, reglas y comprobaciones.",
-    "Kyro permite cambiar entre español e inglés en Ajustes. La web también ofrece ambos idiomas y temas claro, oscuro y del sistema."
+    "Nuevo chat y Buscar quedan arriba. Los cuatro espacios se agrupan en dos filas para dejar más sitio a proyectos y conversaciones.",
+    "Las listas destacan mejor la selección y muestran el título completo al pasar el cursor por una conversación."
   ],
   "translations": {
     "en": {
-      "title": "Project settings, languages and themes",
+      "title": "A more compact sidebar",
       "notes": [
-        "The project menu has aligned actions, while project settings organizes folders, permissions, rules and checks.",
-        "Kyro lets you switch between Spanish and English in Settings. The website also offers both languages and light, dark and system themes."
+        "New chat and Search sit at the top. The four workspaces are arranged in two rows to make room for projects and conversations.",
+        "The selected project or chat is easier to see, and hovering over a conversation reveals its full title."
       ]
     }
   },
-  "pub_date": "2026-11-29T16:47:06.945Z",
+  "pub_date": "2026-11-29T17:05:23.606Z",
   "platform": "windows-x86_64",
-  "bytes": 7142168,
-  "sha256": "7837e57b2da311b020fab473e8074e04ec5369d421aaa1f6c99110efa94cda29",
+  "bytes": 7142890,
+  "sha256": "a54f6218fa49c1d8f691bff0439682f44ad5f0980d022d6903dcf13ec6f15246",
   "authenticode": {
     "required": false,
     "publisher": "Kyro",
     "pending": true
   },
-  "url": "https://ivanb12.github.io/kyro/downloads/Kyro_0.4.30_x64-setup.exe"
+  "url": "https://ivanb12.github.io/kyro/downloads/Kyro_0.4.31_x64-setup.exe"
 }

@@ -2,6 +2,33 @@
   "schema_version": 1,
   "releases": [
     {
+      "version": "0.4.31",
+      "title": "Barra lateral más compacta",
+      "notes": [
+        "Nuevo chat y Buscar quedan arriba. Los cuatro espacios se agrupan en dos filas para dejar más sitio a proyectos y conversaciones.",
+        "Las listas destacan mejor la selección y muestran el título completo al pasar el cursor por una conversación."
+      ],
+      "translations": {
+        "en": {
+          "title": "A more compact sidebar",
+          "notes": [
+            "New chat and Search sit at the top. The four workspaces are arranged in two rows to make room for projects and conversations.",
+            "The selected project or chat is easier to see, and hovering over a conversation reveals its full title."
+          ]
+        }
+      },
+      "pub_date": "2026-11-29T17:05:23.606Z",
+      "platform": "windows-x86_64",
+      "bytes": 7142890,
+      "sha256": "a54f6218fa49c1d8f691bff0439682f44ad5f0980d022d6903dcf13ec6f15246",
+      "authenticode": {
+        "required": false,
+        "publisher": "Kyro",
+        "pending": true
+      },
+      "url": "https://ivanb12.github.io/kyro/downloads/Kyro_0.4.31_x64-setup.exe"
+    },
+    {
       "version": "0.4.30",
       "title": "Ajustes de proyecto, idiomas y temas",
       "notes": [
