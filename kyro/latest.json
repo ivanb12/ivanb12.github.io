@@ -1,25 +1,27 @@
 {
-  "version": "0.4.50",
-  "title": "Títulos de chat sin recuadro emergente",
+  "version": "0.4.51",
+  "title": "Conversaciones centradas y respuestas más directas",
   "notes": [
-    "Al pasar el ratón sobre un chat de la barra lateral, el título largo se desliza dentro de su fila y vuelve al inicio."
+    "El historial se alinea con el cuadro de escritura al abrir o plegar la barra lateral.",
+    "Programar puede responder a mensajes normales y compartir ejemplos de código sin una carpeta vinculada. Pensar ya no aparece como un paso del proyecto."
   ],
   "translations": {
     "en": {
-      "title": "Chat titles without popup tooltips",
+      "title": "Centered conversations and more direct replies",
       "notes": [
-        "Hover over a chat in the sidebar to see its long title scroll within the row and then return to the start."
+        "The conversation stays aligned with the composer when the sidebar opens or closes.",
+        "Code mode can answer everyday messages and share code examples without a linked folder. Thinking is no longer counted as a project step."
       ]
     }
   },
-  "pub_date": "2026-11-30T16:04:15.317Z",
+  "pub_date": "2026-11-30T21:32:58.662Z",
   "platform": "windows-x86_64",
-  "bytes": 7185923,
-  "sha256": "02ff9ccffb4966d5910918487d90c8e708fe13955ffcc6b055cb085d31afc101",
+  "bytes": 7184346,
+  "sha256": "b35f65d82d87692948d7b920c27dd87de7e631fe4c55b62123c7e5c8eaa33d28",
   "authenticode": {
     "required": false,
     "publisher": "Kyro",
     "pending": true
   },
-  "url": "https://ivanb12.github.io/kyro/downloads/Kyro_0.4.50_x64-setup.exe"
+  "url": "https://ivanb12.github.io/kyro/downloads/Kyro_0.4.51_x64-setup.exe"
 }
