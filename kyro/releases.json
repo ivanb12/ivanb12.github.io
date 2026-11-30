@@ -2,6 +2,33 @@
   "schema_version": 1,
   "releases": [
     {
+      "version": "0.4.42",
+      "title": "Nuevos Ajustes y selector de modelos",
+      "notes": [
+        "Ajustes tiene un nuevo resumen del equipo, accesos rápidos y una navegación reorganizada.",
+        "El selector de modelos se adapta al espacio disponible y mantiene a la vista los filtros y el acceso a la biblioteca."
+      ],
+      "translations": {
+        "en": {
+          "title": "New Settings and model picker",
+          "notes": [
+            "Settings has a new system overview, shortcuts and reorganized navigation.",
+            "The model picker adapts to available space and keeps filters and the model library link visible."
+          ]
+        }
+      },
+      "pub_date": "2026-11-30T07:12:26.513Z",
+      "platform": "windows-x86_64",
+      "bytes": 7151512,
+      "sha256": "2015f51871d14e5558e30af1ff7e55e70805d6a5bcae08aeef0ab7a84b465587",
+      "authenticode": {
+        "required": false,
+        "publisher": "Kyro",
+        "pending": true
+      },
+      "url": "https://ivanb12.github.io/kyro/downloads/Kyro_0.4.42_x64-setup.exe"
+    },
+    {
       "version": "0.4.41",
       "title": "Acciones de chat y estado del modelo",
       "notes": [
