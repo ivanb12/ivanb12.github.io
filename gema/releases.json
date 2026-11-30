@@ -2,6 +2,31 @@
   "schema_version": 1,
   "releases": [
     {
+      "version": "0.4.50",
+      "title": "Títulos de chat sin recuadro emergente",
+      "notes": [
+        "Al pasar el ratón sobre un chat de la barra lateral, el título largo se desliza dentro de su fila y vuelve al inicio."
+      ],
+      "translations": {
+        "en": {
+          "title": "Chat titles without popup tooltips",
+          "notes": [
+            "Hover over a chat in the sidebar to see its long title scroll within the row and then return to the start."
+          ]
+        }
+      },
+      "pub_date": "2026-11-30T16:04:15.317Z",
+      "platform": "windows-x86_64",
+      "bytes": 7185923,
+      "sha256": "02ff9ccffb4966d5910918487d90c8e708fe13955ffcc6b055cb085d31afc101",
+      "authenticode": {
+        "required": false,
+        "publisher": "Kyro",
+        "pending": true
+      },
+      "url": "https://ivanb12.github.io/gema/downloads/Gema_0.4.50_x64-setup.exe"
+    },
+    {
       "version": "0.4.49",
       "title": "Títulos largos y barra lateral animada",
       "notes": [
