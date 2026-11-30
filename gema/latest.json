@@ -1,27 +1,27 @@
 {
-  "version": "0.4.47",
-  "title": "Iconos y colores para cada chat",
+  "version": "0.4.48",
+  "title": "Varios chats por carpeta",
   "notes": [
-    "Cada conversación puede tener su propio icono, con 36 diseños de Remix Icon en contorno y relleno.",
-    "El editor muestra una vista previa del color del icono y del fondo, con paletas y códigos hexadecimales."
+    "Cada carpeta muestra sus conversaciones en una lista desplegable en la barra lateral.",
+    "El botón + de cada carpeta abre un chat nuevo vinculado a ese proyecto."
   ],
   "translations": {
     "en": {
-      "title": "Icons and colors for each chat",
+      "title": "Multiple chats per folder",
       "notes": [
-        "Each conversation can have its own icon, with 36 Remix Icon designs in outline and filled styles.",
-        "Preview icon and background colors using presets or hex codes."
+        "Each folder shows its conversations in a collapsible list in the sidebar.",
+        "The + button on each folder opens a new chat linked to that project."
       ]
     }
   },
-  "pub_date": "2026-11-30T12:22:19.541Z",
+  "pub_date": "2026-11-30T15:28:28.775Z",
   "platform": "windows-x86_64",
-  "bytes": 7187308,
-  "sha256": "81d96cff2e142ebf0eb9cf574b69e9999a0475dadc6a6601d782289bf7971415",
+  "bytes": 7186671,
+  "sha256": "78d36716e8534617a9489d199b989cce9d2429397a5a2149c28f793a21949c8d",
   "authenticode": {
     "required": false,
     "publisher": "Kyro",
     "pending": true
   },
-  "url": "https://ivanb12.github.io/gema/downloads/Gema_0.4.47_x64-setup.exe"
+  "url": "https://ivanb12.github.io/gema/downloads/Gema_0.4.48_x64-setup.exe"
 }

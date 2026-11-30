@@ -2,6 +2,33 @@
   "schema_version": 1,
   "releases": [
     {
+      "version": "0.4.48",
+      "title": "Varios chats por carpeta",
+      "notes": [
+        "Cada carpeta muestra sus conversaciones en una lista desplegable en la barra lateral.",
+        "El botón + de cada carpeta abre un chat nuevo vinculado a ese proyecto."
+      ],
+      "translations": {
+        "en": {
+          "title": "Multiple chats per folder",
+          "notes": [
+            "Each folder shows its conversations in a collapsible list in the sidebar.",
+            "The + button on each folder opens a new chat linked to that project."
+          ]
+        }
+      },
+      "pub_date": "2026-11-30T15:28:28.775Z",
+      "platform": "windows-x86_64",
+      "bytes": 7186671,
+      "sha256": "78d36716e8534617a9489d199b989cce9d2429397a5a2149c28f793a21949c8d",
+      "authenticode": {
+        "required": false,
+        "publisher": "Kyro",
+        "pending": true
+      },
+      "url": "https://ivanb12.github.io/gema/downloads/Gema_0.4.48_x64-setup.exe"
+    },
+    {
       "version": "0.4.47",
       "title": "Iconos y colores para cada chat",
       "notes": [
