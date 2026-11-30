@@ -1,27 +1,25 @@
 {
-  "version": "0.4.51",
-  "title": "Conversaciones centradas y respuestas más directas",
+  "version": "0.4.52",
+  "title": "Respuestas breves y directas con Qwen3 0.6B",
   "notes": [
-    "El historial se alinea con el cuadro de escritura al abrir o plegar la barra lateral.",
-    "Programar puede responder a mensajes normales y compartir ejemplos de código sin una carpeta vinculada. Pensar ya no aparece como un paso del proyecto."
+    "Si un chat personal con Qwen3 0.6B empieza con un comentario sencillo sobre un gusto, Kyro lo reconoce con una respuesta directa. Las preguntas y peticiones siguen usando el modelo elegido."
   ],
   "translations": {
     "en": {
-      "title": "Centered conversations and more direct replies",
+      "title": "Brief, direct replies with Qwen3 0.6B",
       "notes": [
-        "The conversation stays aligned with the composer when the sidebar opens or closes.",
-        "Code mode can answer everyday messages and share code examples without a linked folder. Thinking is no longer counted as a project step."
+        "When a personal chat with Qwen3 0.6B starts with a simple preference, Kyro acknowledges it directly. Questions and requests still use the selected model."
       ]
     }
   },
-  "pub_date": "2026-11-30T21:32:58.662Z",
+  "pub_date": "2026-11-30T21:47:17.409Z",
   "platform": "windows-x86_64",
-  "bytes": 7184346,
-  "sha256": "b35f65d82d87692948d7b920c27dd87de7e631fe4c55b62123c7e5c8eaa33d28",
+  "bytes": 7186145,
+  "sha256": "70b4fa4c530b3cbc5a0e4380c9f12908b5ce2e0e8eb5e2b50975d845597636a1",
   "authenticode": {
     "required": false,
     "publisher": "Kyro",
     "pending": true
   },
-  "url": "https://ivanb12.github.io/kyro/downloads/Kyro_0.4.51_x64-setup.exe"
+  "url": "https://ivanb12.github.io/kyro/downloads/Kyro_0.4.52_x64-setup.exe"
 }
