@@ -2,6 +2,33 @@
   "schema_version": 1,
   "releases": [
     {
+      "version": "0.4.49",
+      "title": "Títulos largos y barra lateral animada",
+      "notes": [
+        "Los títulos largos se difuminan al final. Al pasar el ratón por encima, se deslizan para mostrar el resto del texto y vuelven al principio.",
+        "La barra lateral se desliza al abrirse y cerrarse. Ambos efectos respetan la preferencia de reducir el movimiento."
+      ],
+      "translations": {
+        "en": {
+          "title": "Long chat titles and an animated sidebar",
+          "notes": [
+            "Long titles fade at the end. Hover over a title to reveal the rest of the text before it returns to the start.",
+            "The sidebar slides open and closed. Both effects respect the reduced motion preference."
+          ]
+        }
+      },
+      "pub_date": "2026-11-30T15:45:03.903Z",
+      "platform": "windows-x86_64",
+      "bytes": 7185450,
+      "sha256": "50fcc36029edc588abe66a21079e27894dadba5df2bdee3f76fea42cfa1e19a6",
+      "authenticode": {
+        "required": false,
+        "publisher": "Kyro",
+        "pending": true
+      },
+      "url": "https://ivanb12.github.io/gema/downloads/Gema_0.4.49_x64-setup.exe"
+    },
+    {
       "version": "0.4.48",
       "title": "Varios chats por carpeta",
       "notes": [
