@@ -1,25 +1,25 @@
 {
-  "version": "0.4.52",
-  "title": "Respuestas breves y directas con Qwen3 0.6B",
+  "version": "0.4.53",
+  "title": "Cabecera de respuesta simplificada",
   "notes": [
-    "Si un chat personal con Qwen3 0.6B empieza con un comentario sencillo sobre un gusto, Kyro lo reconoce con una respuesta directa. Las preguntas y peticiones siguen usando el modelo elegido."
+    "Las respuestas breves de Kyro aparecen sin una etiqueta adicional en la cabecera."
   ],
   "translations": {
     "en": {
-      "title": "Brief, direct replies with Qwen3 0.6B",
+      "title": "Simpler reply headers",
       "notes": [
-        "When a personal chat with Qwen3 0.6B starts with a simple preference, Kyro acknowledges it directly. Questions and requests still use the selected model."
+        "Kyro’s brief replies appear without an extra label in the header."
       ]
     }
   },
-  "pub_date": "2026-11-30T21:47:17.409Z",
+  "pub_date": "2026-11-30T22:03:19.411Z",
   "platform": "windows-x86_64",
-  "bytes": 7186145,
-  "sha256": "70b4fa4c530b3cbc5a0e4380c9f12908b5ce2e0e8eb5e2b50975d845597636a1",
+  "bytes": 7196706,
+  "sha256": "331773843795792846bec57bc1740c34cef9667a18f938dc97528237d2b878b2",
   "authenticode": {
     "required": false,
     "publisher": "Kyro",
     "pending": true
   },
-  "url": "https://ivanb12.github.io/kyro/downloads/Kyro_0.4.52_x64-setup.exe"
+  "url": "https://ivanb12.github.io/kyro/downloads/Kyro_0.4.53_x64-setup.exe"
 }
