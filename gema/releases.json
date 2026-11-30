@@ -2,6 +2,33 @@
   "schema_version": 1,
   "releases": [
     {
+      "version": "0.4.45",
+      "title": "Banderas y selección neutra en Ajustes",
+      "notes": [
+        "Los selectores de idioma muestran la bandera correspondiente junto al nombre.",
+        "La sección activa de Ajustes utiliza un fondo neutro y un icono blanco en los temas oscuros."
+      ],
+      "translations": {
+        "en": {
+          "title": "Language flags and neutral selection in Settings",
+          "notes": [
+            "Language pickers show a flag next to each language name.",
+            "The active Settings section uses a neutral background and a white icon in dark themes."
+          ]
+        }
+      },
+      "pub_date": "2026-11-30T09:04:28.722Z",
+      "platform": "windows-x86_64",
+      "bytes": 7159056,
+      "sha256": "5bab75bdb6978ba4fd22cea19c067dccfee90d80a8e1aa995776015987988494",
+      "authenticode": {
+        "required": false,
+        "publisher": "Kyro",
+        "pending": true
+      },
+      "url": "https://ivanb12.github.io/gema/downloads/Gema_0.4.45_x64-setup.exe"
+    },
+    {
       "version": "0.4.44",
       "title": "Pie del chat más limpio",
       "notes": [

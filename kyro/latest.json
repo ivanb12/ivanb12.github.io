@@ -1,27 +1,27 @@
 {
-  "version": "0.4.44",
-  "title": "Pie del chat más limpio",
+  "version": "0.4.45",
+  "title": "Banderas y selección neutra en Ajustes",
   "notes": [
-    "El aviso de privacidad y el acceso a Estimar uso quedan centrados debajo del cuadro de mensaje.",
-    "Se elimina el recordatorio visual de los atajos de envío."
+    "Los selectores de idioma muestran la bandera correspondiente junto al nombre.",
+    "La sección activa de Ajustes utiliza un fondo neutro y un icono blanco en los temas oscuros."
   ],
   "translations": {
     "en": {
-      "title": "A cleaner chat footer",
+      "title": "Language flags and neutral selection in Settings",
       "notes": [
-        "The privacy notice and usage estimate shortcut are centered below the message box.",
-        "The visual reminder for send shortcuts has been removed."
+        "Language pickers show a flag next to each language name.",
+        "The active Settings section uses a neutral background and a white icon in dark themes."
       ]
     }
   },
-  "pub_date": "2026-11-30T08:54:15.978Z",
+  "pub_date": "2026-11-30T09:04:28.722Z",
   "platform": "windows-x86_64",
-  "bytes": 7150631,
-  "sha256": "1524f17e12a231258008eec53b5700e6d6a79665658c67d0008074db95885e63",
+  "bytes": 7159056,
+  "sha256": "5bab75bdb6978ba4fd22cea19c067dccfee90d80a8e1aa995776015987988494",
   "authenticode": {
     "required": false,
     "publisher": "Kyro",
     "pending": true
   },
-  "url": "https://ivanb12.github.io/kyro/downloads/Kyro_0.4.44_x64-setup.exe"
+  "url": "https://ivanb12.github.io/kyro/downloads/Kyro_0.4.45_x64-setup.exe"
 }
