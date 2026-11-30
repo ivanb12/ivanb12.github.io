@@ -1,27 +1,27 @@
 {
-  "version": "0.4.40",
-  "title": "Un inicio más sencillo",
+  "version": "0.4.41",
+  "title": "Acciones de chat y estado del modelo",
   "notes": [
-    "La pantalla de nuevo chat centra la esfera, el cuadro de mensaje y los accesos a los agentes.",
-    "El cuadro de mensaje inicial se adapta al ancho de la ventana."
+    "Cada chat tiene un menú para fijarlo, cambiar su nombre, personalizarlo, archivarlo o eliminarlo.",
+    "El estado del motor se consulta en Ajustes y el cuadro de mensaje indica si el modelo está listo."
   ],
   "translations": {
     "en": {
-      "title": "A simpler home screen",
+      "title": "Chat actions and model status",
       "notes": [
-        "The new chat screen centers the orb, message box and agent shortcuts.",
-        "The initial message box adapts to the window width."
+        "Each chat has a menu to pin, rename, customize, archive or delete it.",
+        "Settings shows the local engine status and the message box indicates whether the model is ready."
       ]
     }
   },
-  "pub_date": "2026-11-29T23:56:47.469Z",
+  "pub_date": "2026-11-30T00:06:00.739Z",
   "platform": "windows-x86_64",
-  "bytes": 7150194,
-  "sha256": "2a6435d32661e2c5b729ee3f9f407e723377242527c9fa02ef7a57987cd494a3",
+  "bytes": 7150222,
+  "sha256": "34abdf9b6c8c6050612c92182c957a2e1757f6014f75bd01f421d118717816ed",
   "authenticode": {
     "required": false,
     "publisher": "Kyro",
     "pending": true
   },
-  "url": "https://ivanb12.github.io/kyro/downloads/Kyro_0.4.40_x64-setup.exe"
+  "url": "https://ivanb12.github.io/kyro/downloads/Kyro_0.4.41_x64-setup.exe"
 }
