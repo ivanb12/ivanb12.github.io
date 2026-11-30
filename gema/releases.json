@@ -2,6 +2,33 @@
   "schema_version": 1,
   "releases": [
     {
+      "version": "0.4.43",
+      "title": "Ajustes integrados y navegación más clara",
+      "notes": [
+        "Ajustes se abre en la ventana principal, con buscador lateral y espacio para las opciones.",
+        "Los iconos principales de navegación son blancos en los temas oscuros y se adaptan en los claros."
+      ],
+      "translations": {
+        "en": {
+          "title": "Integrated Settings and clearer navigation",
+          "notes": [
+            "Settings opens in the main window with sidebar search and more room for preferences.",
+            "Main navigation icons are white in dark themes and adapt to light themes."
+          ]
+        }
+      },
+      "pub_date": "2026-11-30T08:09:12.119Z",
+      "platform": "windows-x86_64",
+      "bytes": 7150890,
+      "sha256": "31b83b5b64cfa0d79be6081bd0bb69f9a2451ac1a31cd01a499b58b4efed981c",
+      "authenticode": {
+        "required": false,
+        "publisher": "Kyro",
+        "pending": true
+      },
+      "url": "https://ivanb12.github.io/gema/downloads/Gema_0.4.43_x64-setup.exe"
+    },
+    {
       "version": "0.4.42",
       "title": "Nuevos Ajustes y selector de modelos",
       "notes": [
