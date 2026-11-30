@@ -1,27 +1,27 @@
 {
-  "version": "0.4.43",
-  "title": "Ajustes integrados y navegación más clara",
+  "version": "0.4.44",
+  "title": "Pie del chat más limpio",
   "notes": [
-    "Ajustes se abre en la ventana principal, con buscador lateral y espacio para las opciones.",
-    "Los iconos principales de navegación son blancos en los temas oscuros y se adaptan en los claros."
+    "El aviso de privacidad y el acceso a Estimar uso quedan centrados debajo del cuadro de mensaje.",
+    "Se elimina el recordatorio visual de los atajos de envío."
   ],
   "translations": {
     "en": {
-      "title": "Integrated Settings and clearer navigation",
+      "title": "A cleaner chat footer",
       "notes": [
-        "Settings opens in the main window with sidebar search and more room for preferences.",
-        "Main navigation icons are white in dark themes and adapt to light themes."
+        "The privacy notice and usage estimate shortcut are centered below the message box.",
+        "The visual reminder for send shortcuts has been removed."
       ]
     }
   },
-  "pub_date": "2026-11-30T08:09:12.119Z",
+  "pub_date": "2026-11-30T08:54:15.978Z",
   "platform": "windows-x86_64",
-  "bytes": 7150890,
-  "sha256": "31b83b5b64cfa0d79be6081bd0bb69f9a2451ac1a31cd01a499b58b4efed981c",
+  "bytes": 7150631,
+  "sha256": "1524f17e12a231258008eec53b5700e6d6a79665658c67d0008074db95885e63",
   "authenticode": {
     "required": false,
     "publisher": "Kyro",
     "pending": true
   },
-  "url": "https://ivanb12.github.io/gema/downloads/Gema_0.4.43_x64-setup.exe"
+  "url": "https://ivanb12.github.io/gema/downloads/Gema_0.4.44_x64-setup.exe"
 }

@@ -2,6 +2,33 @@
   "schema_version": 1,
   "releases": [
     {
+      "version": "0.4.44",
+      "title": "Pie del chat más limpio",
+      "notes": [
+        "El aviso de privacidad y el acceso a Estimar uso quedan centrados debajo del cuadro de mensaje.",
+        "Se elimina el recordatorio visual de los atajos de envío."
+      ],
+      "translations": {
+        "en": {
+          "title": "A cleaner chat footer",
+          "notes": [
+            "The privacy notice and usage estimate shortcut are centered below the message box.",
+            "The visual reminder for send shortcuts has been removed."
+          ]
+        }
+      },
+      "pub_date": "2026-11-30T08:54:15.978Z",
+      "platform": "windows-x86_64",
+      "bytes": 7150631,
+      "sha256": "1524f17e12a231258008eec53b5700e6d6a79665658c67d0008074db95885e63",
+      "authenticode": {
+        "required": false,
+        "publisher": "Kyro",
+        "pending": true
+      },
+      "url": "https://ivanb12.github.io/kyro/downloads/Kyro_0.4.44_x64-setup.exe"
+    },
+    {
       "version": "0.4.43",
       "title": "Ajustes integrados y navegación más clara",
       "notes": [
