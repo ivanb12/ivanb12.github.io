@@ -1,27 +1,27 @@
 {
-  "version": "0.4.45",
-  "title": "Banderas y selección neutra en Ajustes",
+  "version": "0.4.46",
+  "title": "Biblioteca de skills y tema Kyro Violeta",
   "notes": [
-    "Los selectores de idioma muestran la bandera correspondiente junto al nombre.",
-    "La sección activa de Ajustes utiliza un fondo neutro y un icono blanco en los temas oscuros."
+    "La biblioteca incluye ocho skills con búsqueda, categorías, vista previa y editor de skills propias.",
+    "El tema Kyro Violeta combina superficies oscuras con controles y esfera morados."
   ],
   "translations": {
     "en": {
-      "title": "Language flags and neutral selection in Settings",
+      "title": "Skill library and Kyro Violet theme",
       "notes": [
-        "Language pickers show a flag next to each language name.",
-        "The active Settings section uses a neutral background and a white icon in dark themes."
+        "The library includes eight skills with search, categories, previews and a custom skill editor.",
+        "The Kyro Violet theme pairs dark surfaces with purple controls and orb."
       ]
     }
   },
-  "pub_date": "2026-11-30T09:04:28.722Z",
+  "pub_date": "2026-11-30T09:25:29.263Z",
   "platform": "windows-x86_64",
-  "bytes": 7159056,
-  "sha256": "5bab75bdb6978ba4fd22cea19c067dccfee90d80a8e1aa995776015987988494",
+  "bytes": 7169553,
+  "sha256": "9c7bcc86da66bb74aa2673c135cc3f4a2e551e6d5ff7dd9b25104e733b770f7d",
   "authenticode": {
     "required": false,
     "publisher": "Kyro",
     "pending": true
   },
-  "url": "https://ivanb12.github.io/kyro/downloads/Kyro_0.4.45_x64-setup.exe"
+  "url": "https://ivanb12.github.io/kyro/downloads/Kyro_0.4.46_x64-setup.exe"
 }
