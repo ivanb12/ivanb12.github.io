@@ -1,27 +1,27 @@
 {
-  "version": "0.4.57",
-  "title": "Biblioteca de modelos con búsqueda y comparación",
+  "version": "0.4.58",
+  "title": "Nuevo asistente de instalación y actualización",
   "notes": [
-    "Catálogo en dos columnas, con familias a la izquierda y modelos en una lista compacta. Busca por nombre, familia o capacidad y filtra por ajuste de hardware.",
-    "Compara hasta tres modelos de distintas familias. Consulta su tamaño, memoria estimada, capacidades y estado de instalación antes de descargar."
+    "Nuevo asistente de Windows. Al instalar puedes elegir carpeta y acceso directo en la misma pantalla. Al actualizar, Kyro muestra ambas versiones y conserva tu instalación y tus datos.",
+    "El apartado de actualizaciones muestra el tamaño del instalador antes de descargarlo. La biblioteca ahora tiene una pestaña Todos y más espacio en los controles."
   ],
   "translations": {
     "en": {
-      "title": "Search and compare in the model library",
+      "title": "New Windows installer and updater",
       "notes": [
-        "The two-column library puts families on the left and models in a compact list. Search by name, family or capability and filter by hardware fit.",
-        "Compare up to three models across families by download size, estimated memory, capabilities, and installation status."
+        "The Windows wizard combines location and shortcut settings. Updates show both versions and retain the existing installation and user data.",
+        "The updates page shows the download size before you start. The model library now has an All tab and more room around its controls."
       ]
     }
   },
-  "pub_date": "2026-12-01T16:29:08.466Z",
+  "pub_date": "2026-12-01T16:53:50.309Z",
   "platform": "windows-x86_64",
-  "bytes": 7200320,
-  "sha256": "6f0fdb2ba3d923e513af70fe11be72467ad58e7bc764ab5e4fbc028292d2e048",
+  "bytes": 7181637,
+  "sha256": "79762ec336cf37b5f096ee3c956ec1587ecb540dd904f903169855f8ea35ad1c",
   "authenticode": {
     "required": false,
     "publisher": "Kyro",
     "pending": true
   },
-  "url": "https://ivanb12.github.io/gema/downloads/Gema_0.4.57_x64-setup.exe"
+  "url": "https://ivanb12.github.io/gema/downloads/Gema_0.4.58_x64-setup.exe"
 }
