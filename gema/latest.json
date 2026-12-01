@@ -1,25 +1,27 @@
 {
-  "version": "0.4.53",
-  "title": "Cabecera de respuesta simplificada",
+  "version": "0.4.54",
+  "title": "Modelos DeepSeek locales",
   "notes": [
-    "Las respuestas breves de Kyro aparecen sin una etiqueta adicional en la cabecera."
+    "Nueve modelos DeepSeek disponibles para descarga opcional desde la biblioteca de Kyro.",
+    "DeepSeek-R1 para razonamiento y DeepSeek Coder para generar y revisar código en el chat."
   ],
   "translations": {
     "en": {
-      "title": "Simpler reply headers",
+      "title": "Local DeepSeek models",
       "notes": [
-        "Kyro’s brief replies appear without an extra label in the header."
+        "Nine DeepSeek models are available as optional downloads from the Kyro library.",
+        "DeepSeek-R1 for reasoning and DeepSeek Coder to generate and review code in chat."
       ]
     }
   },
-  "pub_date": "2026-11-30T22:03:19.411Z",
+  "pub_date": "2026-12-01T15:31:28.327Z",
   "platform": "windows-x86_64",
-  "bytes": 7196706,
-  "sha256": "331773843795792846bec57bc1740c34cef9667a18f938dc97528237d2b878b2",
+  "bytes": 7186902,
+  "sha256": "75c6cdf142d3a2dcff4768cb4092c1fadd62cec612843d73c24f7be62a3728e7",
   "authenticode": {
     "required": false,
     "publisher": "Kyro",
     "pending": true
   },
-  "url": "https://ivanb12.github.io/gema/downloads/Gema_0.4.53_x64-setup.exe"
+  "url": "https://ivanb12.github.io/gema/downloads/Gema_0.4.54_x64-setup.exe"
 }

@@ -2,6 +2,33 @@
   "schema_version": 1,
   "releases": [
     {
+      "version": "0.4.54",
+      "title": "Modelos DeepSeek locales",
+      "notes": [
+        "Nueve modelos DeepSeek disponibles para descarga opcional desde la biblioteca de Kyro.",
+        "DeepSeek-R1 para razonamiento y DeepSeek Coder para generar y revisar código en el chat."
+      ],
+      "translations": {
+        "en": {
+          "title": "Local DeepSeek models",
+          "notes": [
+            "Nine DeepSeek models are available as optional downloads from the Kyro library.",
+            "DeepSeek-R1 for reasoning and DeepSeek Coder to generate and review code in chat."
+          ]
+        }
+      },
+      "pub_date": "2026-12-01T15:31:28.327Z",
+      "platform": "windows-x86_64",
+      "bytes": 7186902,
+      "sha256": "75c6cdf142d3a2dcff4768cb4092c1fadd62cec612843d73c24f7be62a3728e7",
+      "authenticode": {
+        "required": false,
+        "publisher": "Kyro",
+        "pending": true
+      },
+      "url": "https://ivanb12.github.io/kyro/downloads/Kyro_0.4.54_x64-setup.exe"
+    },
+    {
       "version": "0.4.53",
       "title": "Cabecera de respuesta simplificada",
       "notes": [
