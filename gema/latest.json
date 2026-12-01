@@ -1,27 +1,27 @@
 {
-  "version": "0.4.54",
-  "title": "Modelos DeepSeek locales",
+  "version": "0.4.55",
+  "title": "Catálogo ampliado de modelos locales",
   "notes": [
-    "Nueve modelos DeepSeek disponibles para descarga opcional desde la biblioteca de Kyro.",
-    "DeepSeek-R1 para razonamiento y DeepSeek Coder para generar y revisar código en el chat."
+    "28 modelos nuevos para conversar, razonar, programar y analizar imágenes. El catálogo incluye 53 modelos de descarga individual.",
+    "Filtra por familia o por visión. Escribe @ en un chat de proyecto para adjuntar una imagen a un modelo compatible."
   ],
   "translations": {
     "en": {
-      "title": "Local DeepSeek models",
+      "title": "Expanded local model catalog",
       "notes": [
-        "Nine DeepSeek models are available as optional downloads from the Kyro library.",
-        "DeepSeek-R1 for reasoning and DeepSeek Coder to generate and review code in chat."
+        "28 new models for chat, reasoning, coding and image analysis. The catalog offers 53 individually downloadable models.",
+        "Filter by family or vision. Type @ in a project chat to attach an image to a compatible model."
       ]
     }
   },
-  "pub_date": "2026-12-01T15:31:28.327Z",
+  "pub_date": "2026-12-01T15:50:48.506Z",
   "platform": "windows-x86_64",
-  "bytes": 7186902,
-  "sha256": "75c6cdf142d3a2dcff4768cb4092c1fadd62cec612843d73c24f7be62a3728e7",
+  "bytes": 7196935,
+  "sha256": "571fd4fdc87e80a7942e50bcfa5ba55592e46ceb4e4c604dddf3988b9508b335",
   "authenticode": {
     "required": false,
     "publisher": "Kyro",
     "pending": true
   },
-  "url": "https://ivanb12.github.io/gema/downloads/Gema_0.4.54_x64-setup.exe"
+  "url": "https://ivanb12.github.io/gema/downloads/Gema_0.4.55_x64-setup.exe"
 }
