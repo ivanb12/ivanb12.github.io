@@ -11,7 +11,7 @@
   <link rel="alternate" hreflang="en" href="https://ivanb12.github.io/kyro/en.html">
   <link rel="icon" href="assets/kyro-icon.png">
   <script src="site-preferences.js"></script>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style-1a603105138fbe07.css">
   <script src="release-data.js" defer></script>
   <script src="site.js" defer></script>
 </head>
@@ -107,25 +107,27 @@
       </div>
     </section>
 
-    <section class="container split-section" id="modelos" aria-labelledby="models-title">
+    <section class="container split-section models-section" id="modelos" aria-labelledby="models-title">
       <div class="section-heading">
-        <h2 id="models-title">Un modelo según tu tarea</h2>
-        <p>Kyro usa <a class="plain-link" href="https://ollama.com/">Ollama</a> para ejecutar los modelos de chat, código y análisis de imágenes en tu ordenador.</p>
-        <p>Kyro detecta los componentes de tu PC y estima qué modelos encajan. Descarga los que quieras probar desde la biblioteca.</p>
-        <ul class="model-families" aria-label="Familias de modelos disponibles en Kyro">
-          <li><img src="assets/qwen.svg" alt="" width="20" height="20">Qwen</li>
-          <li><img src="assets/deepseek.svg" alt="" width="20" height="20">DeepSeek</li>
-          <li><img class="mono-model-logo" src="assets/openai.svg" alt="" width="20" height="20">OpenAI</li>
-          <li><img src="assets/gemma-color.svg" alt="" width="20" height="20">Google</li>
-          <li><img src="assets/mistral.svg" alt="" width="20" height="20">Mistral</li>
-          <li><img src="assets/meta-color.svg" alt="" width="20" height="20">Meta</li>
-          <li><img src="assets/microsoft-color.svg" alt="" width="20" height="20">Microsoft</li>
-          <li><img class="mono-model-logo" src="assets/ibm.svg" alt="" width="20" height="20">IBM</li>
-          <li><img src="assets/nvidia-color.svg" alt="" width="20" height="20">NVIDIA</li>
-          <li><img class="mono-model-logo" src="assets/xiaomi.svg" alt="" width="20" height="20">Xiaomi</li>
-        </ul>
+        <h2 id="models-title">Modelos locales</h2>
+        <p>Kyro usa <a href="https://ollama.com/">Ollama</a> para chat, código y análisis de imágenes. La biblioteca de Kyro estima qué modelos encajan con tu PC antes de descargarlos.</p>
+        <div class="model-family-index">
+          <h3 id="model-families-title">Familias disponibles</h3>
+          <ul class="model-families" aria-labelledby="model-families-title">
+            <li><img src="assets/qwen.svg" alt="" width="20" height="20">Qwen</li>
+            <li><img src="assets/deepseek.svg" alt="" width="20" height="20">DeepSeek</li>
+            <li><img class="mono-model-logo" src="assets/openai.svg" alt="" width="20" height="20">OpenAI</li>
+            <li><img src="assets/gemma-color.svg" alt="" width="20" height="20">Google</li>
+            <li><img src="assets/mistral.svg" alt="" width="20" height="20">Mistral</li>
+            <li><img src="assets/meta-color.svg" alt="" width="20" height="20">Meta</li>
+            <li><img src="assets/microsoft-color.svg" alt="" width="20" height="20">Microsoft</li>
+            <li><img class="mono-model-logo" src="assets/ibm.svg" alt="" width="20" height="20">IBM</li>
+            <li><img src="assets/nvidia-color.svg" alt="" width="20" height="20">NVIDIA</li>
+            <li><img class="mono-model-logo" src="assets/xiaomi.svg" alt="" width="20" height="20">Xiaomi</li>
+          </ul>
+        </div>
       </div>
-      <div>
+      <div class="model-directory">
         <div class="model-filters" role="group" aria-label="Filtrar modelos" hidden>
           <button type="button" data-filter="all" aria-pressed="true">Todos</button>
           <button type="button" data-filter="chat" aria-pressed="false">Chat</button>
@@ -140,9 +142,9 @@
           <article data-model="code"><h3><img src="assets/mistral.svg" alt="" width="20" height="20">Devstral Small 2</h3><p>Modelo de Mistral para explorar y editar código.</p></article>
           <article data-model="chat code"><h3><img class="mono-model-logo" src="assets/openai.svg" alt="" width="20" height="20">GPT-OSS</h3><p>Razonamiento, planificación y conversación.</p></article>
           <article data-model="image"><h3><img src="assets/qwen.svg" alt="" width="20" height="20">Qwen Image</h3><p>Generación y edición con modelos especializados.</p></article>
-          <article data-model="image"><h3>Stable Diffusion</h3><p>Uso con checkpoints compatibles de ComfyUI.</p></article>
-          <article data-model="image"><h3>Stable Diffusion 1.5 INT8</h3><p>Generación de imágenes con NPU Intel compatible.</p></article>
-          <article data-model="video"><h3>Wan 2.2</h3><p>Vídeo local a partir de texto o imagen.</p></article>
+          <article data-model="image"><h3 class="model-without-logo">Stable Diffusion</h3><p>Uso con checkpoints compatibles de ComfyUI.</p></article>
+          <article data-model="image"><h3 class="model-without-logo">Stable Diffusion 1.5 INT8</h3><p>Generación de imágenes con NPU Intel compatible.</p></article>
+          <article data-model="video"><h3 class="model-without-logo">Wan 2.2</h3><p>Vídeo local a partir de texto o imagen.</p></article>
         </div>
       </div>
     </section>
