@@ -2,6 +2,33 @@
   "schema_version": 1,
   "releases": [
     {
+      "version": "0.4.56",
+      "title": "Biblioteca por familias y nuevo panel de actualizaciones",
+      "notes": [
+        "Abre Qwen, DeepSeek y las demás familias desde su logo para ver sus modelos, filtrar por uso y descargar la variante que elijas.",
+        "El nuevo panel de actualizaciones muestra la versión instalada, las novedades y el progreso de descarga. El canal y la recuperación se gestionan desde el mismo apartado."
+      ],
+      "translations": {
+        "en": {
+          "title": "Model families and redesigned updates panel",
+          "notes": [
+            "Open Qwen, DeepSeek, or another family from its logo to browse models, filter by use, and download the variant you choose.",
+            "The redesigned updates panel shows the installed version, release notes, and download progress, with channel and recovery controls in one place."
+          ]
+        }
+      },
+      "pub_date": "2026-12-01T16:08:27.623Z",
+      "platform": "windows-x86_64",
+      "bytes": 7197862,
+      "sha256": "6ee62462bd368a1c2f6c5de4e4986200ab39f74580f95900e981671748411129",
+      "authenticode": {
+        "required": false,
+        "publisher": "Kyro",
+        "pending": true
+      },
+      "url": "https://ivanb12.github.io/kyro/downloads/Kyro_0.4.56_x64-setup.exe"
+    },
+    {
       "version": "0.4.55",
       "title": "Catálogo ampliado de modelos locales",
       "notes": [
