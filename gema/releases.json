@@ -2,6 +2,35 @@
   "schema_version": 1,
   "releases": [
     {
+      "version": "0.4.59",
+      "title": "56 temas para Kyro",
+      "notes": [
+        "40 paletas nuevas para Kyro, con temas claros, oscuros y cuatro opciones de alto contraste.",
+        "Encuentra temas por nombre o color en Ajustes → Apariencia y guarda tus preferidos con la estrella.",
+        "La web identifica Ollama como motor local de chat y muestra los logos de las familias de modelos."
+      ],
+      "translations": {
+        "en": {
+          "title": "56 themes for Kyro",
+          "notes": [
+            "40 new palettes for Kyro, with light themes, dark themes, and four high-contrast options.",
+            "Find themes by name or color in Settings → Appearance and save your favorites with the star.",
+            "The website identifies Ollama as the local chat engine and shows the model family logos."
+          ]
+        }
+      },
+      "pub_date": "2026-12-01T17:08:36.154Z",
+      "platform": "windows-x86_64",
+      "bytes": 7191779,
+      "sha256": "1e9a068e491c158af31d8a0d596b097ae63d100615d3127a713948d47afd1f4b",
+      "authenticode": {
+        "required": false,
+        "publisher": "Kyro",
+        "pending": true
+      },
+      "url": "https://ivanb12.github.io/gema/downloads/Gema_0.4.59_x64-setup.exe"
+    },
+    {
       "version": "0.4.58",
       "title": "Nuevo asistente de instalación y actualización",
       "notes": [

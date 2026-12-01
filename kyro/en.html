@@ -45,10 +45,10 @@
         <h1 id="hero-title">AI on your<br>computer.</h1>
         <p>Chat, work with your folders and make images or video. You choose which model runs on your computer.</p>
         <div class="hero-actions">
-          <a class="button solid" href="downloads/Kyro_0.4.58_x64-setup.exe" download data-download>Download for Windows <span aria-hidden="true">↓</span></a>
+          <a class="button solid" href="downloads/Kyro_0.4.59_x64-setup.exe" download data-download>Download for Windows <span aria-hidden="true">↓</span></a>
           <a class="plain-link" href="#explorar">See the app <span aria-hidden="true">↘</span></a>
         </div>
-        <p class="release-meta">Windows 10 / 11 · x64 · 7.2 MB · <a href="#versiones">v0.4.58</a></p>
+        <p class="release-meta">Windows 10 / 11 · x64 · 7.2 MB · <a href="#versiones">v0.4.59</a></p>
       </div>
       <figure class="hero-product">
         <div class="product-mat">
@@ -110,7 +110,20 @@
     <section class="container split-section" id="modelos" aria-labelledby="models-title">
       <div class="section-heading">
         <h2 id="models-title">A model for the task</h2>
+        <p>Kyro uses <a class="plain-link" href="https://ollama.com/">Ollama</a> to run chat, coding, and image analysis models on your computer.</p>
         <p>Kyro detects your hardware and estimates which models fit. Download the ones you want to try from the library.</p>
+        <ul class="model-families" aria-label="Model families available in Kyro">
+          <li><img src="assets/qwen.svg" alt="" width="20" height="20">Qwen</li>
+          <li><img src="assets/deepseek.svg" alt="" width="20" height="20">DeepSeek</li>
+          <li><img class="mono-model-logo" src="assets/openai.svg" alt="" width="20" height="20">OpenAI</li>
+          <li><img src="assets/gemma-color.svg" alt="" width="20" height="20">Google</li>
+          <li><img src="assets/mistral.svg" alt="" width="20" height="20">Mistral</li>
+          <li><img src="assets/meta-color.svg" alt="" width="20" height="20">Meta</li>
+          <li><img src="assets/microsoft-color.svg" alt="" width="20" height="20">Microsoft</li>
+          <li><img class="mono-model-logo" src="assets/ibm.svg" alt="" width="20" height="20">IBM</li>
+          <li><img src="assets/nvidia-color.svg" alt="" width="20" height="20">NVIDIA</li>
+          <li><img class="mono-model-logo" src="assets/xiaomi.svg" alt="" width="20" height="20">Xiaomi</li>
+        </ul>
       </div>
       <div>
         <div class="model-filters" role="group" aria-label="Filter models" hidden>
@@ -121,11 +134,12 @@
           <button type="button" data-filter="video" aria-pressed="false">Video</button>
         </div>
         <div class="model-list">
-          <article data-model="chat code"><h3>Qwen3.5</h3><p>Chat and coding in several sizes.</p></article>
-          <article data-model="code"><h3>Qwen3-Coder</h3><p>Coding for demanding projects.</p></article>
-          <article data-model="code"><h3>Devstral Small 2</h3><p>A Mistral model for exploring and editing code.</p></article>
-          <article data-model="chat code"><h3>GPT-OSS</h3><p>Reasoning, planning and conversation.</p></article>
-          <article data-model="image"><h3>Qwen Image</h3><p>Generation and editing with dedicated models.</p></article>
+          <article data-model="chat code"><h3><img src="assets/qwen.svg" alt="" width="20" height="20">Qwen3.5</h3><p>Chat and coding in several sizes.</p></article>
+          <article data-model="chat"><h3><img src="assets/deepseek.svg" alt="" width="20" height="20">DeepSeek-R1</h3><p>Local reasoning in several sizes.</p></article>
+          <article data-model="code"><h3><img src="assets/qwen.svg" alt="" width="20" height="20">Qwen3-Coder</h3><p>Coding for demanding projects.</p></article>
+          <article data-model="code"><h3><img src="assets/mistral.svg" alt="" width="20" height="20">Devstral Small 2</h3><p>A Mistral model for exploring and editing code.</p></article>
+          <article data-model="chat code"><h3><img class="mono-model-logo" src="assets/openai.svg" alt="" width="20" height="20">GPT-OSS</h3><p>Reasoning, planning and conversation.</p></article>
+          <article data-model="image"><h3><img src="assets/qwen.svg" alt="" width="20" height="20">Qwen Image</h3><p>Generation and editing with dedicated models.</p></article>
           <article data-model="image"><h3>Stable Diffusion</h3><p>Use with compatible ComfyUI checkpoints.</p></article>
           <article data-model="image"><h3>Stable Diffusion 1.5 INT8</h3><p>Image generation on supported Intel NPUs.</p></article>
           <article data-model="video"><h3>Wan 2.2</h3><p>Local video generation from text or an image.</p></article>
@@ -151,7 +165,7 @@
         <div>
           <h2 id="download-title">Install Kyro</h2>
           <p>Windows 10 / 11 · x64 · 7.2 MB</p>
-          <a class="button solid" href="downloads/Kyro_0.4.58_x64-setup.exe" download data-download>Download 0.4.58 <span aria-hidden="true">↓</span></a>
+          <a class="button solid" href="downloads/Kyro_0.4.59_x64-setup.exe" download data-download>Download 0.4.59 <span aria-hidden="true">↓</span></a>
         </div>
         <div class="requirements">
           <h3>Requirements</h3>
@@ -169,9 +183,9 @@
       <div class="section-heading"><h2 id="versions-title">Release history</h2><a class="plain-link" href="ROADMAP.md">Roadmap ↗</a></div>
       <div>
         <article class="latest-release">
-          <p class="release-meta">v0.4.58 · <time id="release-date" datetime="2026-12-01">Dec 1, 2026</time></p>
-          <h3>New Windows installer and updater</h3>
-          <ul id="release-notes"><li>The Windows wizard combines location and shortcut settings. Updates show both versions and retain the existing installation and user data.</li></ul>
+          <p class="release-meta">v0.4.59 · <time id="release-date" datetime="2026-12-01">Dec 1, 2026</time></p>
+          <h3>56 themes for Kyro</h3>
+          <ul id="release-notes"><li>40 new palettes for Kyro, with light themes, dark themes, and four high-contrast options.</li></ul>
         </article>
         <details class="older-releases"><summary>Previous releases</summary><ol id="older-releases"></ol></details>
       </div>

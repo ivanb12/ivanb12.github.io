@@ -45,10 +45,10 @@
         <h1 id="hero-title">IA en tu<br>ordenador.</h1>
         <p>Chatea, trabaja con tus carpetas y crea imágenes o vídeos. Tú eliges qué modelo se ejecuta en tu equipo.</p>
         <div class="hero-actions">
-          <a class="button solid" href="downloads/Kyro_0.4.58_x64-setup.exe" download data-download>Descargar para Windows <span aria-hidden="true">↓</span></a>
+          <a class="button solid" href="downloads/Kyro_0.4.59_x64-setup.exe" download data-download>Descargar para Windows <span aria-hidden="true">↓</span></a>
           <a class="plain-link" href="#explorar">Ver la app <span aria-hidden="true">↘</span></a>
         </div>
-        <p class="release-meta">Windows 10 / 11 · x64 · 7,2 MB · <a href="#versiones">v0.4.58</a></p>
+        <p class="release-meta">Windows 10 / 11 · x64 · 7,2 MB · <a href="#versiones">v0.4.59</a></p>
       </div>
       <figure class="hero-product">
         <div class="product-mat">
@@ -110,7 +110,20 @@
     <section class="container split-section" id="modelos" aria-labelledby="models-title">
       <div class="section-heading">
         <h2 id="models-title">Un modelo según tu tarea</h2>
+        <p>Kyro usa <a class="plain-link" href="https://ollama.com/">Ollama</a> para ejecutar los modelos de chat, código y análisis de imágenes en tu ordenador.</p>
         <p>Kyro detecta los componentes de tu PC y estima qué modelos encajan. Descarga los que quieras probar desde la biblioteca.</p>
+        <ul class="model-families" aria-label="Familias de modelos disponibles en Kyro">
+          <li><img src="assets/qwen.svg" alt="" width="20" height="20">Qwen</li>
+          <li><img src="assets/deepseek.svg" alt="" width="20" height="20">DeepSeek</li>
+          <li><img class="mono-model-logo" src="assets/openai.svg" alt="" width="20" height="20">OpenAI</li>
+          <li><img src="assets/gemma-color.svg" alt="" width="20" height="20">Google</li>
+          <li><img src="assets/mistral.svg" alt="" width="20" height="20">Mistral</li>
+          <li><img src="assets/meta-color.svg" alt="" width="20" height="20">Meta</li>
+          <li><img src="assets/microsoft-color.svg" alt="" width="20" height="20">Microsoft</li>
+          <li><img class="mono-model-logo" src="assets/ibm.svg" alt="" width="20" height="20">IBM</li>
+          <li><img src="assets/nvidia-color.svg" alt="" width="20" height="20">NVIDIA</li>
+          <li><img class="mono-model-logo" src="assets/xiaomi.svg" alt="" width="20" height="20">Xiaomi</li>
+        </ul>
       </div>
       <div>
         <div class="model-filters" role="group" aria-label="Filtrar modelos" hidden>
@@ -121,11 +134,12 @@
           <button type="button" data-filter="video" aria-pressed="false">Vídeo</button>
         </div>
         <div class="model-list">
-          <article data-model="chat code"><h3>Qwen3.5</h3><p>Conversación y código en varios tamaños.</p></article>
-          <article data-model="code"><h3>Qwen3-Coder</h3><p>Programación para proyectos más exigentes.</p></article>
-          <article data-model="code"><h3>Devstral Small 2</h3><p>Modelo de Mistral para explorar y editar código.</p></article>
-          <article data-model="chat code"><h3>GPT-OSS</h3><p>Razonamiento, planificación y conversación.</p></article>
-          <article data-model="image"><h3>Qwen Image</h3><p>Generación y edición con modelos especializados.</p></article>
+          <article data-model="chat code"><h3><img src="assets/qwen.svg" alt="" width="20" height="20">Qwen3.5</h3><p>Conversación y código en varios tamaños.</p></article>
+          <article data-model="chat"><h3><img src="assets/deepseek.svg" alt="" width="20" height="20">DeepSeek-R1</h3><p>Razonamiento local en varios tamaños.</p></article>
+          <article data-model="code"><h3><img src="assets/qwen.svg" alt="" width="20" height="20">Qwen3-Coder</h3><p>Programación para proyectos más exigentes.</p></article>
+          <article data-model="code"><h3><img src="assets/mistral.svg" alt="" width="20" height="20">Devstral Small 2</h3><p>Modelo de Mistral para explorar y editar código.</p></article>
+          <article data-model="chat code"><h3><img class="mono-model-logo" src="assets/openai.svg" alt="" width="20" height="20">GPT-OSS</h3><p>Razonamiento, planificación y conversación.</p></article>
+          <article data-model="image"><h3><img src="assets/qwen.svg" alt="" width="20" height="20">Qwen Image</h3><p>Generación y edición con modelos especializados.</p></article>
           <article data-model="image"><h3>Stable Diffusion</h3><p>Uso con checkpoints compatibles de ComfyUI.</p></article>
           <article data-model="image"><h3>Stable Diffusion 1.5 INT8</h3><p>Generación de imágenes con NPU Intel compatible.</p></article>
           <article data-model="video"><h3>Wan 2.2</h3><p>Vídeo local a partir de texto o imagen.</p></article>
@@ -151,7 +165,7 @@
         <div>
           <h2 id="download-title">Instala Kyro</h2>
           <p>Windows 10 / 11 · x64 · 7,2 MB</p>
-          <a class="button solid" href="downloads/Kyro_0.4.58_x64-setup.exe" download data-download>Descargar 0.4.58 <span aria-hidden="true">↓</span></a>
+          <a class="button solid" href="downloads/Kyro_0.4.59_x64-setup.exe" download data-download>Descargar 0.4.59 <span aria-hidden="true">↓</span></a>
         </div>
         <div class="requirements">
           <h3>Requisitos</h3>
@@ -169,9 +183,9 @@
       <div class="section-heading"><h2 id="versions-title">Historial de versiones</h2><a class="plain-link" href="ROADMAP.md">Hoja de ruta ↗</a></div>
       <div>
         <article class="latest-release">
-          <p class="release-meta">v0.4.58 · <time id="release-date" datetime="2026-12-01">1 dic 2026</time></p>
-          <h3>Nuevo asistente de instalación y actualización</h3>
-          <ul id="release-notes"><li>Nuevo asistente de Windows. Al instalar puedes elegir carpeta y acceso directo en la misma pantalla. Al actualizar, Kyro muestra ambas versiones y conserva tu instalación y tus datos.</li></ul>
+          <p class="release-meta">v0.4.59 · <time id="release-date" datetime="2026-12-01">1 dic 2026</time></p>
+          <h3>56 temas para Kyro</h3>
+          <ul id="release-notes"><li>40 paletas nuevas para Kyro, con temas claros, oscuros y cuatro opciones de alto contraste.</li></ul>
         </article>
         <details class="older-releases"><summary>Versiones anteriores</summary><ol id="older-releases"></ol></details>
       </div>

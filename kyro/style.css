@@ -98,7 +98,19 @@ p, h1, h2, h3, figure { margin: 0; }
 .model-filters button[aria-pressed='true'] { background: var(--action); color: var(--action-ink); border-color: var(--action); }
 .model-list { border-top: 1px solid var(--line); }
 .model-list article { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: 12px; padding-block: 13px; border-bottom: 1px solid var(--line); }
-.model-list h3 { font-size: 15px; }
+.model-list h3 { display: flex; align-items: center; gap: 8px; font-size: 15px; }
+.model-list h3 img, .model-families img { flex: none; object-fit: contain; }
+.model-families {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 16px;
+  list-style: none;
+  padding: 16px 0 0;
+  margin: 18px 0 0;
+  border-top: 1px solid var(--line);
+}
+.model-families li { display: flex; align-items: center; gap: 6px; font-size: .875rem; }
+html[data-color-scheme='dark'] .mono-model-logo { filter: invert(.92); }
 .model-list p { font-size: 14px; color: var(--muted); }
 
 .guide-list, .older-releases { border-top: 1px solid var(--line); }
