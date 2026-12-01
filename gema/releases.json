@@ -2,6 +2,35 @@
   "schema_version": 1,
   "releases": [
     {
+      "version": "0.4.61",
+      "title": "Imágenes y vídeos más fáciles de crear",
+      "notes": [
+        "Crea, edita o anima desde un cuadro de texto con ejemplos que puedes adaptar.",
+        "Elige modelo, formato, calidad, duración y fotogramas por segundo junto al texto. La memoria y la resolución manual quedan en Ajustes avanzados.",
+        "Conserva el borrador y las imágenes de origen de cada espacio al pasar de Imágenes a Vídeos."
+      ],
+      "translations": {
+        "en": {
+          "title": "An easier way to make images and videos",
+          "notes": [
+            "Create, edit or animate from a prompt box with examples you can adapt.",
+            "Pick your model, format, quality, duration and frame rate next to the prompt. Memory and custom dimensions are in Advanced settings.",
+            "Keep each draft and source image when switching between Images and Videos."
+          ]
+        }
+      },
+      "pub_date": "2026-12-01T21:46:06.063Z",
+      "platform": "windows-x86_64",
+      "bytes": 7219224,
+      "sha256": "cbde3e3db5f91fd208850054839457699358704cc5518dbd0a4ca251bf23f030",
+      "authenticode": {
+        "required": false,
+        "publisher": "Kyro",
+        "pending": true
+      },
+      "url": "https://ivanb12.github.io/gema/downloads/Gema_0.4.61_x64-setup.exe"
+    },
+    {
       "version": "0.4.60",
       "title": "Actualiza Ollama desde Kyro",
       "notes": [

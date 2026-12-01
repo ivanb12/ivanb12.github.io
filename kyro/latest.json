@@ -1,27 +1,29 @@
 {
-  "version": "0.4.60",
-  "title": "Actualiza Ollama desde Kyro",
+  "version": "0.4.61",
+  "title": "Imágenes y vídeos más fáciles de crear",
   "notes": [
-    "Comprueba la versión instalada de Ollama y la última versión publicada desde Ajustes → Acerca de.",
-    "Si hay una actualización para la instalación oficial de Windows, Kyro indica cuánto ocupa y verifica el instalador antes de ejecutarlo."
+    "Crea, edita o anima desde un cuadro de texto con ejemplos que puedes adaptar.",
+    "Elige modelo, formato, calidad, duración y fotogramas por segundo junto al texto. La memoria y la resolución manual quedan en Ajustes avanzados.",
+    "Conserva el borrador y las imágenes de origen de cada espacio al pasar de Imágenes a Vídeos."
   ],
   "translations": {
     "en": {
-      "title": "Update Ollama from Kyro",
+      "title": "An easier way to make images and videos",
       "notes": [
-        "View the installed and latest published versions of Ollama in Settings → About.",
-        "If your official Windows installation has an update, Kyro shows the download size and verifies the installer before running it."
+        "Create, edit or animate from a prompt box with examples you can adapt.",
+        "Pick your model, format, quality, duration and frame rate next to the prompt. Memory and custom dimensions are in Advanced settings.",
+        "Keep each draft and source image when switching between Images and Videos."
       ]
     }
   },
-  "pub_date": "2026-12-01T21:01:40.048Z",
+  "pub_date": "2026-12-01T21:46:06.063Z",
   "platform": "windows-x86_64",
-  "bytes": 7217807,
-  "sha256": "2b9968d80ff10fa4921760ab8c7dace8f3c47d4a77f6ff399f37fa571d9417de",
+  "bytes": 7219224,
+  "sha256": "cbde3e3db5f91fd208850054839457699358704cc5518dbd0a4ca251bf23f030",
   "authenticode": {
     "required": false,
     "publisher": "Kyro",
     "pending": true
   },
-  "url": "https://ivanb12.github.io/kyro/downloads/Kyro_0.4.60_x64-setup.exe"
+  "url": "https://ivanb12.github.io/kyro/downloads/Kyro_0.4.61_x64-setup.exe"
 }
