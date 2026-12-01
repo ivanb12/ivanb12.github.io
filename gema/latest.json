@@ -1,29 +1,25 @@
 {
-  "version": "0.4.61",
-  "title": "Imágenes y vídeos más fáciles de crear",
+  "version": "0.4.62",
+  "title": "Icono de Qwen en Imágenes",
   "notes": [
-    "Crea, edita o anima desde un cuadro de texto con ejemplos que puedes adaptar.",
-    "Elige modelo, formato, calidad, duración y fotogramas por segundo junto al texto. La memoria y la resolución manual quedan en Ajustes avanzados.",
-    "Conserva el borrador y las imágenes de origen de cada espacio al pasar de Imágenes a Vídeos."
+    "El logo de Qwen se muestra completo en los selectores de modelo y motor de Imágenes."
   ],
   "translations": {
     "en": {
-      "title": "An easier way to make images and videos",
+      "title": "Qwen icon in Images",
       "notes": [
-        "Create, edit or animate from a prompt box with examples you can adapt.",
-        "Pick your model, format, quality, duration and frame rate next to the prompt. Memory and custom dimensions are in Advanced settings.",
-        "Keep each draft and source image when switching between Images and Videos."
+        "The full Qwen logo is visible in the model and engine pickers in Images."
       ]
     }
   },
-  "pub_date": "2026-12-01T21:46:06.063Z",
+  "pub_date": "2026-12-01T22:01:36.715Z",
   "platform": "windows-x86_64",
-  "bytes": 7219224,
-  "sha256": "cbde3e3db5f91fd208850054839457699358704cc5518dbd0a4ca251bf23f030",
+  "bytes": 7220458,
+  "sha256": "f3ad480a25d7925a893044b90d7bd2a1bac4afa132679b782dbaf6497ab3c103",
   "authenticode": {
     "required": false,
     "publisher": "Kyro",
     "pending": true
   },
-  "url": "https://ivanb12.github.io/gema/downloads/Gema_0.4.61_x64-setup.exe"
+  "url": "https://ivanb12.github.io/gema/downloads/Gema_0.4.62_x64-setup.exe"
 }
