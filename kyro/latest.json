@@ -1,29 +1,27 @@
 {
-  "version": "0.4.59",
-  "title": "56 temas para Kyro",
+  "version": "0.4.60",
+  "title": "Actualiza Ollama desde Kyro",
   "notes": [
-    "40 paletas nuevas para Kyro, con temas claros, oscuros y cuatro opciones de alto contraste.",
-    "Encuentra temas por nombre o color en Ajustes → Apariencia y guarda tus preferidos con la estrella.",
-    "La web identifica Ollama como motor local de chat y muestra los logos de las familias de modelos."
+    "Comprueba la versión instalada de Ollama y la última versión publicada desde Ajustes → Acerca de.",
+    "Si hay una actualización para la instalación oficial de Windows, Kyro indica cuánto ocupa y verifica el instalador antes de ejecutarlo."
   ],
   "translations": {
     "en": {
-      "title": "56 themes for Kyro",
+      "title": "Update Ollama from Kyro",
       "notes": [
-        "40 new palettes for Kyro, with light themes, dark themes, and four high-contrast options.",
-        "Find themes by name or color in Settings → Appearance and save your favorites with the star.",
-        "The website identifies Ollama as the local chat engine and shows the model family logos."
+        "View the installed and latest published versions of Ollama in Settings → About.",
+        "If your official Windows installation has an update, Kyro shows the download size and verifies the installer before running it."
       ]
     }
   },
-  "pub_date": "2026-12-01T17:08:36.154Z",
+  "pub_date": "2026-12-01T21:01:40.048Z",
   "platform": "windows-x86_64",
-  "bytes": 7191779,
-  "sha256": "1e9a068e491c158af31d8a0d596b097ae63d100615d3127a713948d47afd1f4b",
+  "bytes": 7217807,
+  "sha256": "2b9968d80ff10fa4921760ab8c7dace8f3c47d4a77f6ff399f37fa571d9417de",
   "authenticode": {
     "required": false,
     "publisher": "Kyro",
     "pending": true
   },
-  "url": "https://ivanb12.github.io/kyro/downloads/Kyro_0.4.59_x64-setup.exe"
+  "url": "https://ivanb12.github.io/kyro/downloads/Kyro_0.4.60_x64-setup.exe"
 }
