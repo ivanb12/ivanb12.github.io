@@ -1,29 +1,27 @@
 {
-  "version": "0.4.64",
-  "title": "Chats con Ollama Cloud y más modelos locales",
+  "version": "0.4.65",
+  "title": "Crea tus propios temas en Kyro",
   "notes": [
-    "Conecta tu cuenta de Ollama una vez y usa DeepSeek V4.1 Flash o V4 Pro desde Kyro en chats de texto. Windows protege la clave guardada.",
-    "La biblioteca añade catorce variantes locales de chat, código y razonamiento.",
-    "Imágenes añade SDXL Base 1.0 y Stable Diffusion Turbo. Vídeos añade Wan 2.1 1.3B Q5 y Wan 2.2 5B Q5."
+    "Personaliza el fondo, la barra lateral, el cuadro de mensaje, el acento y la esfera de Kyro con vista previa en directo.",
+    "Guarda, edita y duplica paletas claras u oscuras desde Mis temas. Tus temas también se incluyen al guardar un paquete de configuración."
   ],
   "translations": {
     "en": {
-      "title": "Ollama Cloud chats and more local models",
+      "title": "Create your own Kyro themes",
       "notes": [
-        "Connect your Ollama account once and use DeepSeek V4.1 Flash or V4 Pro in text chats from Kyro. Windows protects the saved key.",
-        "The library adds fourteen local chat, code and reasoning variants.",
-        "Images adds SDXL Base 1.0 and Stable Diffusion Turbo. Videos adds Wan 2.1 1.3B Q5 and Wan 2.2 5B Q5."
+        "Customize the background, sidebar, composer, accent and Kyro orb with a live preview.",
+        "Save, edit and duplicate light or dark palettes in My themes. Your themes are included in exported settings packages."
       ]
     }
   },
-  "pub_date": "2026-12-02T08:05:45.690Z",
+  "pub_date": "2026-12-02T20:45:53.405Z",
   "platform": "windows-x86_64",
-  "bytes": 7244770,
-  "sha256": "3175b58f7ba237b988aa51ec108d5c4fcb8d3617ea2c4bddf2f85a96540b652b",
+  "bytes": 7242009,
+  "sha256": "c12cc65e8015b0052be80f62ff8ec74f6b8d1d0d40c9788b5d80cda8d5268178",
   "authenticode": {
     "required": false,
     "publisher": "Kyro",
     "pending": true
   },
-  "url": "https://ivanb12.github.io/kyro/downloads/Kyro_0.4.64_x64-setup.exe"
+  "url": "https://ivanb12.github.io/kyro/downloads/Kyro_0.4.65_x64-setup.exe"
 }

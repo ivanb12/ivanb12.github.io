@@ -1,6 +1,6 @@
 # Hoja de ruta de Kyro
 
-Estado de las 100 ideas originales en Kyro 0.4.64. **Disponible** indica que el flujo principal ya existe, **parcial** que queda trabajo o validación del criterio, y **pendiente** que todavía no se entrega.
+Estado de las 100 ideas originales en Kyro 0.4.65. **Disponible** indica que el flujo principal ya existe, **parcial** que queda trabajo o validación del criterio, y **pendiente** que todavía no se entrega.
 
 99 disponibles · 1 parcial · 0 pendientes.
 
@@ -124,7 +124,7 @@ Estado de las 100 ideas originales en Kyro 0.4.64. **Disponible** indica que el 
 ## Instalación, privacidad y fiabilidad
 
 - **#91 Base de datos local con migración** · Disponible · Migración de JSON a SQLite y búsqueda en el historial.
-- **#92 Actualizaciones firmadas** · Parcial · El empaquetado puede firmar con Authenticode. El actualizador verifica la firma con Windows y contrasta el certificado con una huella configurada al compilar. Windows aceptó una copia del instalador firmada con un certificado de pruebas y rechazó los bytes modificados. Falta el certificado público de Kyro y una publicación firmada de principio a fin. [Prueba de firma](https://github.com/ivanb12/ivanb12.github.io/actions/runs/46198390026).
+- **#92 Actualizaciones firmadas** · Parcial · El empaquetado puede firmar con Authenticode. La publicación firmada exige que Windows valide la firma, el certificado y el sello de tiempo del instalador que se distribuye. El actualizador contrasta la firma con la huella configurada al compilar. Windows aceptó un instalador firmado en pruebas y rechazó los bytes modificados. Falta un certificado de producción de Kyro y la primera publicación pública firmada. [Prueba de firma](https://github.com/ivanb12/ivanb12.github.io/actions/runs/46198390026).
 - **#93 Volver a la versión anterior** · Disponible · El instalador guarda la versión reemplazada compatible. Ajustes permite restaurar la aplicación y conservar el perfil. Las versiones previas al cifrado requieren un historial sin protección.
 - **#94 Canal estable y beta** · Disponible · Ajustes permite elegir el canal. Beta incluye la versión estable si no se ha publicado una beta más reciente.
 - **#95 Diagnóstico exportable** · Disponible · Exporta versión, hardware y estado de Ollama a JSON desde Datos y privacidad. El informe omite chats, ubicaciones y nombres de proyectos o modelos.
