@@ -1,27 +1,27 @@
 {
-  "version": "0.4.68",
-  "title": "La esfera entra en órbita",
+  "version": "0.4.69",
+  "title": "Nueva bienvenida y actualización más sencilla",
   "notes": [
-    "La esfera luminosa de Kyro parpadea, sigue el cursor y, de vez en cuando, se distrae jugando con sus satélites.",
-    "Los modos de trabajo y la carpeta pasan al borde superior del chat. El cuadro de mensaje adapta sus controles al espacio disponible."
+    "Cuando la actualización está lista, la pantalla muestra únicamente Reiniciar Kyro. Si la descarga falla, puedes volver a intentarlo.",
+    "Cada chat nuevo muestra un saludo bajo la esfera y deja más espacio antes del cuadro de mensaje."
   ],
   "translations": {
     "en": {
-      "title": "The Kyro orb takes flight",
+      "title": "A new welcome and a simpler update screen",
       "notes": [
-        "The glowing Kyro orb blinks, follows your cursor and occasionally gets distracted by its satellites.",
-        "Work modes and the folder now sit at the top of the chat composer. The controls adapt to the available space."
+        "When the update is ready, the screen offers Restart Kyro. If the download fails, you can retry it.",
+        "Each new chat shows a greeting beneath the orb and leaves more space above the composer."
       ]
     }
   },
-  "pub_date": "2026-12-02T21:25:51.740Z",
+  "pub_date": "2026-12-02T21:35:59.080Z",
   "platform": "windows-x86_64",
-  "bytes": 7252895,
-  "sha256": "09c895837d97370e517d7f7f4b63abd74956e42ea403b56ed338c10e93f0e175",
+  "bytes": 7255861,
+  "sha256": "2b42e6c3682cf010d86ecd6c613a6e8ea88daaa896ffa8fa1280c9307a979f79",
   "authenticode": {
     "required": false,
     "publisher": "Kyro",
     "pending": true
   },
-  "url": "https://ivanb12.github.io/kyro/downloads/Kyro_0.4.68_x64-setup.exe"
+  "url": "https://ivanb12.github.io/kyro/downloads/Kyro_0.4.69_x64-setup.exe"
 }
