@@ -2,6 +2,33 @@
   "schema_version": 1,
   "releases": [
     {
+      "version": "0.4.63",
+      "title": "Más DeepSeek y detección de modelos de Ollama",
+      "notes": [
+        "La biblioteca añade seis variantes locales de DeepSeek y muestra V4.1 Flash y V4 Pro como referencias de Ollama Cloud.",
+        "La sección Desde Ollama detecta los modelos adicionales ya instalados que puedes usar en chats sin carpeta."
+      ],
+      "translations": {
+        "en": {
+          "title": "More DeepSeek models and Ollama library discovery",
+          "notes": [
+            "The library adds six local DeepSeek variants and lists V4.1 Flash and V4 Pro as Ollama Cloud references.",
+            "The From Ollama tab discovers additional installed models for chats without a folder."
+          ]
+        }
+      },
+      "pub_date": "2026-12-02T07:25:04.487Z",
+      "platform": "windows-x86_64",
+      "bytes": 7228395,
+      "sha256": "15f3bc18d77a2239b327189069b76564784da560738cc1744eddbd328fb8a412",
+      "authenticode": {
+        "required": false,
+        "publisher": "Kyro",
+        "pending": true
+      },
+      "url": "https://ivanb12.github.io/gema/downloads/Gema_0.4.63_x64-setup.exe"
+    },
+    {
       "version": "0.4.62",
       "title": "Icono de Qwen en Imágenes",
       "notes": [
