@@ -2,6 +2,33 @@
   "schema_version": 1,
   "releases": [
     {
+      "version": "0.4.66",
+      "title": "Lleva tus temas de Kyro a otro equipo",
+      "notes": [
+        "Los paquetes de configuración incluyen ahora las paletas personalizadas, el tema activo y los favoritos al exportar e importar.",
+        "Apariencia permite personalizar el fondo, la barra lateral, el cuadro de mensaje, el acento y la esfera con vista previa en directo."
+      ],
+      "translations": {
+        "en": {
+          "title": "Take your Kyro themes to another computer",
+          "notes": [
+            "Settings packages now export and import custom palettes, the active theme and favorites.",
+            "Appearance lets you customize the background, sidebar, composer, accent and orb with a live preview."
+          ]
+        }
+      },
+      "pub_date": "2026-12-02T20:51:32.896Z",
+      "platform": "windows-x86_64",
+      "bytes": 7245814,
+      "sha256": "9c29267eeb245162f793695d8eea157f233ebd364ddc6992f31480760a691b5e",
+      "authenticode": {
+        "required": false,
+        "publisher": "Kyro",
+        "pending": true
+      },
+      "url": "https://ivanb12.github.io/kyro/downloads/Kyro_0.4.66_x64-setup.exe"
+    },
+    {
       "version": "0.4.65",
       "title": "Crea tus propios temas en Kyro",
       "notes": [

@@ -1,27 +1,27 @@
 {
-  "version": "0.4.65",
-  "title": "Crea tus propios temas en Kyro",
+  "version": "0.4.66",
+  "title": "Lleva tus temas de Kyro a otro equipo",
   "notes": [
-    "Personaliza el fondo, la barra lateral, el cuadro de mensaje, el acento y la esfera de Kyro con vista previa en directo.",
-    "Guarda, edita y duplica paletas claras u oscuras desde Mis temas. Tus temas también se incluyen al guardar un paquete de configuración."
+    "Los paquetes de configuración incluyen ahora las paletas personalizadas, el tema activo y los favoritos al exportar e importar.",
+    "Apariencia permite personalizar el fondo, la barra lateral, el cuadro de mensaje, el acento y la esfera con vista previa en directo."
   ],
   "translations": {
     "en": {
-      "title": "Create your own Kyro themes",
+      "title": "Take your Kyro themes to another computer",
       "notes": [
-        "Customize the background, sidebar, composer, accent and Kyro orb with a live preview.",
-        "Save, edit and duplicate light or dark palettes in My themes. Your themes are included in exported settings packages."
+        "Settings packages now export and import custom palettes, the active theme and favorites.",
+        "Appearance lets you customize the background, sidebar, composer, accent and orb with a live preview."
       ]
     }
   },
-  "pub_date": "2026-12-02T20:45:53.405Z",
+  "pub_date": "2026-12-02T20:51:32.896Z",
   "platform": "windows-x86_64",
-  "bytes": 7242009,
-  "sha256": "c12cc65e8015b0052be80f62ff8ec74f6b8d1d0d40c9788b5d80cda8d5268178",
+  "bytes": 7245814,
+  "sha256": "9c29267eeb245162f793695d8eea157f233ebd364ddc6992f31480760a691b5e",
   "authenticode": {
     "required": false,
     "publisher": "Kyro",
     "pending": true
   },
-  "url": "https://ivanb12.github.io/kyro/downloads/Kyro_0.4.65_x64-setup.exe"
+  "url": "https://ivanb12.github.io/kyro/downloads/Kyro_0.4.66_x64-setup.exe"
 }

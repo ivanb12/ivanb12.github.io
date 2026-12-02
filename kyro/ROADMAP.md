@@ -1,6 +1,6 @@
 # Hoja de ruta de Kyro
 
-Estado de las 100 ideas originales en Kyro 0.4.65. **Disponible** indica que el flujo principal ya existe, **parcial** que queda trabajo o validación del criterio, y **pendiente** que todavía no se entrega.
+Estado de las 100 ideas originales en Kyro 0.4.66. **Disponible** indica que el flujo principal ya existe, **parcial** que queda trabajo o validación del criterio, y **pendiente** que todavía no se entrega.
 
 99 disponibles · 1 parcial · 0 pendientes.
 
@@ -118,7 +118,7 @@ Estado de las 100 ideas originales en Kyro 0.4.65. **Disponible** indica que el 
 - **#86 Importar una incidencia** · Disponible · Importa una incidencia de GitHub como borrador de tarea editable.
 - **#87 Automatizaciones locales optativas** · Disponible · Activa, edita, pausa y desactiva horarios por rutina y proyecto con políticas para equipo cerrado/suspendido y solapamientos, manteniendo la autorización de comprobaciones.
 - **#88 Historial de ejecuciones programadas** · Disponible · Muestra la próxima fecha con zona horaria y guarda programación, estado ejecutado/omitido, duración, resultado y chat generado.
-- **#89 Paquetes de configuración** · Disponible · Guarda e importa un paquete JSON con apariencia, atajos, modelos por agente y plantillas personales.
+- **#89 Paquetes de configuración** · Disponible · Guarda e importa un paquete JSON con apariencia, temas personalizados y favoritos, atajos, modelos por agente y plantillas personales.
 - **#90 Visores para salidas habituales** · Disponible · Vista previa de PNG, JPEG y WebP con dimensiones. Markdown y JSON alternan entre vista previa y código numerado. El panel de pruebas mantiene sus resultados navegables.
 
 ## Instalación, privacidad y fiabilidad
