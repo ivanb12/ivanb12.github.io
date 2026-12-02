@@ -1,27 +1,29 @@
 {
-  "version": "0.4.63",
-  "title": "Más DeepSeek y detección de modelos de Ollama",
+  "version": "0.4.64",
+  "title": "Chats con Ollama Cloud y más modelos locales",
   "notes": [
-    "La biblioteca añade seis variantes locales de DeepSeek y muestra V4.1 Flash y V4 Pro como referencias de Ollama Cloud.",
-    "La sección Desde Ollama detecta los modelos adicionales ya instalados que puedes usar en chats sin carpeta."
+    "Conecta tu cuenta de Ollama una vez y usa DeepSeek V4.1 Flash o V4 Pro desde Kyro en chats de texto. Windows protege la clave guardada.",
+    "La biblioteca añade catorce variantes locales de chat, código y razonamiento.",
+    "Imágenes añade SDXL Base 1.0 y Stable Diffusion Turbo. Vídeos añade Wan 2.1 1.3B Q5 y Wan 2.2 5B Q5."
   ],
   "translations": {
     "en": {
-      "title": "More DeepSeek models and Ollama library discovery",
+      "title": "Ollama Cloud chats and more local models",
       "notes": [
-        "The library adds six local DeepSeek variants and lists V4.1 Flash and V4 Pro as Ollama Cloud references.",
-        "The From Ollama tab discovers additional installed models for chats without a folder."
+        "Connect your Ollama account once and use DeepSeek V4.1 Flash or V4 Pro in text chats from Kyro. Windows protects the saved key.",
+        "The library adds fourteen local chat, code and reasoning variants.",
+        "Images adds SDXL Base 1.0 and Stable Diffusion Turbo. Videos adds Wan 2.1 1.3B Q5 and Wan 2.2 5B Q5."
       ]
     }
   },
-  "pub_date": "2026-12-02T07:25:04.487Z",
+  "pub_date": "2026-12-02T08:05:45.690Z",
   "platform": "windows-x86_64",
-  "bytes": 7228395,
-  "sha256": "15f3bc18d77a2239b327189069b76564784da560738cc1744eddbd328fb8a412",
+  "bytes": 7244770,
+  "sha256": "3175b58f7ba237b988aa51ec108d5c4fcb8d3617ea2c4bddf2f85a96540b652b",
   "authenticode": {
     "required": false,
     "publisher": "Kyro",
     "pending": true
   },
-  "url": "https://ivanb12.github.io/gema/downloads/Gema_0.4.63_x64-setup.exe"
+  "url": "https://ivanb12.github.io/gema/downloads/Gema_0.4.64_x64-setup.exe"
 }
