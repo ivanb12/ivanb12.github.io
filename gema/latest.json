@@ -1,27 +1,29 @@
 {
-  "version": "0.4.69",
-  "title": "Nueva bienvenida y actualización más sencilla",
+  "version": "0.4.70",
+  "title": "Adjuntos, galería y cambios visibles en el chat",
   "notes": [
-    "Cuando la actualización está lista, la pantalla muestra únicamente Reiniciar Kyro. Si la descarga falla, puedes volver a intentarlo.",
-    "Cada chat nuevo muestra un saludo bajo la esfera y deja más espacio antes del cuadro de mensaje."
+    "Arrastra PDFs con texto, documentos e imágenes al chat local. Las citas de PDF abren la página correspondiente.",
+    "Cada respuesta reúne sus archivos y comprobaciones. Puedes revisar y deshacer sus cambios desde la misma tarjeta.",
+    "La galería local conserva imágenes, vídeos y sus ajustes. En Apariencia puedes elegir la personalidad de la bolita."
   ],
   "translations": {
     "en": {
-      "title": "A new welcome and a simpler update screen",
+      "title": "Attachments, a media gallery and changes in chat",
       "notes": [
-        "When the update is ready, the screen offers Restart Kyro. If the download fails, you can retry it.",
-        "Each new chat shows a greeting beneath the orb and leaves more space above the composer."
+        "Drop text PDFs, documents and images into local chats. PDF citations open the corresponding page.",
+        "Each reply groups its files and checks. Review and undo its changes directly from the card.",
+        "The local gallery keeps images, videos and generation settings. Choose the orb personality in Appearance."
       ]
     }
   },
-  "pub_date": "2026-12-02T21:35:59.080Z",
+  "pub_date": "2026-12-02T22:07:30.030Z",
   "platform": "windows-x86_64",
-  "bytes": 7255861,
-  "sha256": "2b42e6c3682cf010d86ecd6c613a6e8ea88daaa896ffa8fa1280c9307a979f79",
+  "bytes": 7727862,
+  "sha256": "1dfc047e3dd101215fa9596248c1702e45c8f1c6e95c4756ddf0da74c9af0e46",
   "authenticode": {
     "required": false,
     "publisher": "Kyro",
     "pending": true
   },
-  "url": "https://ivanb12.github.io/gema/downloads/Gema_0.4.69_x64-setup.exe"
+  "url": "https://ivanb12.github.io/gema/downloads/Gema_0.4.70_x64-setup.exe"
 }
