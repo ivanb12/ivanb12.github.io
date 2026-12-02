@@ -1,27 +1,27 @@
 {
-  "version": "0.4.67",
-  "title": "Nuevo arranque y actualizaciones de Kyro",
+  "version": "0.4.68",
+  "title": "La esfera entra en órbita",
   "notes": [
-    "La pantalla de inicio muestra la carga de la interfaz y del perfil. Kyro comprueba el canal de actualizaciones antes de abrir el chat.",
-    "Si existe una versión nueva, Kyro descarga y verifica el instalador con progreso visible. Pulsa Reiniciar Kyro para aplicarla y volver a abrir la aplicación."
+    "La esfera luminosa de Kyro parpadea, sigue el cursor y, de vez en cuando, se distrae jugando con sus satélites.",
+    "Los modos de trabajo y la carpeta pasan al borde superior del chat. El cuadro de mensaje adapta sus controles al espacio disponible."
   ],
   "translations": {
     "en": {
-      "title": "A new startup and update experience for Kyro",
+      "title": "The Kyro orb takes flight",
       "notes": [
-        "The startup screen shows interface and profile loading. Kyro checks the selected update channel before opening the chat.",
-        "If a new version is available, Kyro downloads and verifies the installer with visible progress. Select Restart Kyro to install it and reopen the app."
+        "The glowing Kyro orb blinks, follows your cursor and occasionally gets distracted by its satellites.",
+        "Work modes and the folder now sit at the top of the chat composer. The controls adapt to the available space."
       ]
     }
   },
-  "pub_date": "2026-12-02T21:03:55.073Z",
+  "pub_date": "2026-12-02T21:25:51.740Z",
   "platform": "windows-x86_64",
-  "bytes": 7249984,
-  "sha256": "f78196857fb5f17824156a69e4778470dbd179a20fbe79ff6589479306f9d535",
+  "bytes": 7252895,
+  "sha256": "09c895837d97370e517d7f7f4b63abd74956e42ea403b56ed338c10e93f0e175",
   "authenticode": {
     "required": false,
     "publisher": "Kyro",
     "pending": true
   },
-  "url": "https://ivanb12.github.io/gema/downloads/Gema_0.4.67_x64-setup.exe"
+  "url": "https://ivanb12.github.io/gema/downloads/Gema_0.4.68_x64-setup.exe"
 }

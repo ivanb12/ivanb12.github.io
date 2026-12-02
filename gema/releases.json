@@ -2,6 +2,33 @@
   "schema_version": 1,
   "releases": [
     {
+      "version": "0.4.68",
+      "title": "La esfera entra en órbita",
+      "notes": [
+        "La esfera luminosa de Kyro parpadea, sigue el cursor y, de vez en cuando, se distrae jugando con sus satélites.",
+        "Los modos de trabajo y la carpeta pasan al borde superior del chat. El cuadro de mensaje adapta sus controles al espacio disponible."
+      ],
+      "translations": {
+        "en": {
+          "title": "The Kyro orb takes flight",
+          "notes": [
+            "The glowing Kyro orb blinks, follows your cursor and occasionally gets distracted by its satellites.",
+            "Work modes and the folder now sit at the top of the chat composer. The controls adapt to the available space."
+          ]
+        }
+      },
+      "pub_date": "2026-12-02T21:25:51.740Z",
+      "platform": "windows-x86_64",
+      "bytes": 7252895,
+      "sha256": "09c895837d97370e517d7f7f4b63abd74956e42ea403b56ed338c10e93f0e175",
+      "authenticode": {
+        "required": false,
+        "publisher": "Kyro",
+        "pending": true
+      },
+      "url": "https://ivanb12.github.io/gema/downloads/Gema_0.4.68_x64-setup.exe"
+    },
+    {
       "version": "0.4.67",
       "title": "Nuevo arranque y actualizaciones de Kyro",
       "notes": [
