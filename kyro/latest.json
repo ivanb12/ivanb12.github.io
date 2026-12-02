@@ -1,27 +1,27 @@
 {
-  "version": "0.4.66",
-  "title": "Lleva tus temas de Kyro a otro equipo",
+  "version": "0.4.67",
+  "title": "Nuevo arranque y actualizaciones de Kyro",
   "notes": [
-    "Los paquetes de configuración incluyen ahora las paletas personalizadas, el tema activo y los favoritos al exportar e importar.",
-    "Apariencia permite personalizar el fondo, la barra lateral, el cuadro de mensaje, el acento y la esfera con vista previa en directo."
+    "La pantalla de inicio muestra la carga de la interfaz y del perfil. Kyro comprueba el canal de actualizaciones antes de abrir el chat.",
+    "Si existe una versión nueva, Kyro descarga y verifica el instalador con progreso visible. Pulsa Reiniciar Kyro para aplicarla y volver a abrir la aplicación."
   ],
   "translations": {
     "en": {
-      "title": "Take your Kyro themes to another computer",
+      "title": "A new startup and update experience for Kyro",
       "notes": [
-        "Settings packages now export and import custom palettes, the active theme and favorites.",
-        "Appearance lets you customize the background, sidebar, composer, accent and orb with a live preview."
+        "The startup screen shows interface and profile loading. Kyro checks the selected update channel before opening the chat.",
+        "If a new version is available, Kyro downloads and verifies the installer with visible progress. Select Restart Kyro to install it and reopen the app."
       ]
     }
   },
-  "pub_date": "2026-12-02T20:51:32.896Z",
+  "pub_date": "2026-12-02T21:03:55.073Z",
   "platform": "windows-x86_64",
-  "bytes": 7245814,
-  "sha256": "9c29267eeb245162f793695d8eea157f233ebd364ddc6992f31480760a691b5e",
+  "bytes": 7249984,
+  "sha256": "f78196857fb5f17824156a69e4778470dbd179a20fbe79ff6589479306f9d535",
   "authenticode": {
     "required": false,
     "publisher": "Kyro",
     "pending": true
   },
-  "url": "https://ivanb12.github.io/kyro/downloads/Kyro_0.4.66_x64-setup.exe"
+  "url": "https://ivanb12.github.io/kyro/downloads/Kyro_0.4.67_x64-setup.exe"
 }
