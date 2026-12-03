@@ -1,27 +1,25 @@
 {
-  "version": "0.4.73",
-  "title": "Archiva y elimina chats desde la barra lateral",
+  "version": "0.4.74",
+  "title": "Selector de carpetas junto a los modos de chat",
   "notes": [
-    "Marca las casillas junto a tus chats y usa los iconos de archivar o eliminar en la cabecera de la lista.",
-    "El historial conserva la selección por filtros y la opción de restaurar varios chats archivados."
+    "En un chat nuevo, Añadir carpeta queda más cerca de Programar, Revisar código y Planificar."
   ],
   "translations": {
     "en": {
-      "title": "Archive and delete chats from the sidebar",
+      "title": "Folder picker next to the chat modes",
       "notes": [
-        "Use the checkboxes next to your chats and the archive or delete icons in the list header.",
-        "History still supports selecting filtered chats and restoring multiple archived chats."
+        "In a new chat, Add folder sits closer to Code, Review code, and Plan."
       ]
     }
   },
-  "pub_date": "2026-12-03T19:34:30.729Z",
+  "pub_date": "2026-12-03T21:46:15.997Z",
   "platform": "windows-x86_64",
-  "bytes": 7757259,
-  "sha256": "55c22f9967835752407c82d0d5fc01b45ac702ec8d7bb5bc6797535bbeb82cfb",
+  "bytes": 7756554,
+  "sha256": "dad4d0301ceb25deaf440bd571cdfbd6e98e3ecb7eeea931d491a83d93de554a",
   "authenticode": {
     "required": false,
     "publisher": "Kyro",
     "pending": true
   },
-  "url": "https://ivanb12.github.io/kyro/downloads/Kyro_0.4.73_x64-setup.exe"
+  "url": "https://ivanb12.github.io/kyro/downloads/Kyro_0.4.74_x64-setup.exe"
 }
