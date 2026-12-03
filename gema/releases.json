@@ -2,6 +2,35 @@
   "schema_version": 1,
   "releases": [
     {
+      "version": "0.4.71",
+      "title": "Visión para tus chats y búsqueda web automática",
+      "notes": [
+        "Adjunta imágenes sin cambiar de modelo. Kyro usa un modelo con visión instalado para preparar las observaciones cuando hace falta.",
+        "La búsqueda web consulta automáticamente enlaces públicos y preguntas de actualidad en chats sin carpeta. Usa la clave de Ollama y muestra las fuentes.",
+        "Sin conexión, Kyro avisa y el chat local sigue funcionando. En los chats en la nube puedes autorizar el envío de la descripción de una imagen."
+      ],
+      "translations": {
+        "en": {
+          "title": "Chat vision and automatic web search",
+          "notes": [
+            "Attach images without changing models. Kyro uses an installed vision model to prepare observations when needed.",
+            "Automatic web search checks public links and timely questions in chats without a folder. It uses your Ollama key and shows the sources.",
+            "Kyro shows an offline notice and local chats keep working. In cloud chats, you can choose to share an image description."
+          ]
+        }
+      },
+      "pub_date": "2026-12-03T11:25:55.131Z",
+      "platform": "windows-x86_64",
+      "bytes": 7751772,
+      "sha256": "1429fe08e760194fa6f261343f04744ebb06f70961e26da3ee118beab9ea323d",
+      "authenticode": {
+        "required": false,
+        "publisher": "Kyro",
+        "pending": true
+      },
+      "url": "https://ivanb12.github.io/gema/downloads/Gema_0.4.71_x64-setup.exe"
+    },
+    {
       "version": "0.4.70",
       "title": "Adjuntos, galería y cambios visibles en el chat",
       "notes": [
