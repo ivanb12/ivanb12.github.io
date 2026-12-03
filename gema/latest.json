@@ -1,25 +1,25 @@
 {
-  "version": "0.4.77",
-  "title": "Historial en el área de chat",
+  "version": "0.4.78",
+  "title": "Tema Obsidiana violeta",
   "notes": [
-    "Abre el historial de conversaciones desde la esquina superior derecha del chat, igual que la galería de imágenes y vídeos."
+    "Obsidiana violeta es el tema predeterminado para las instalaciones nuevas. Puedes elegirlo desde Ajustes → Apariencia."
   ],
   "translations": {
     "en": {
-      "title": "History in the chat area",
+      "title": "Violet Obsidian theme",
       "notes": [
-        "Open conversation history in the upper-right corner of chat, just like the image and video galleries."
+        "Violet Obsidian is the default theme for new installations. You can select it under Settings → Appearance."
       ]
     }
   },
-  "pub_date": "2026-12-03T22:10:30.400Z",
+  "pub_date": "2026-12-03T23:22:40.697Z",
   "platform": "windows-x86_64",
-  "bytes": 7759516,
-  "sha256": "acc31a8a72ba6ee43d9a596e466f23e519f42e81649e058f7fd7042c5274f853",
+  "bytes": 7760519,
+  "sha256": "19aa09dcf2326c969b87a00ccf2982b19cdc0283f1f578be8d5cd26a1d8fbfd4",
   "authenticode": {
     "required": false,
     "publisher": "Kyro",
     "pending": true
   },
-  "url": "https://ivanb12.github.io/gema/downloads/Gema_0.4.77_x64-setup.exe"
+  "url": "https://ivanb12.github.io/gema/downloads/Gema_0.4.78_x64-setup.exe"
 }

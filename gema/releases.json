@@ -2,6 +2,31 @@
   "schema_version": 1,
   "releases": [
     {
+      "version": "0.4.78",
+      "title": "Tema Obsidiana violeta",
+      "notes": [
+        "Obsidiana violeta es el tema predeterminado para las instalaciones nuevas. Puedes elegirlo desde Ajustes → Apariencia."
+      ],
+      "translations": {
+        "en": {
+          "title": "Violet Obsidian theme",
+          "notes": [
+            "Violet Obsidian is the default theme for new installations. You can select it under Settings → Appearance."
+          ]
+        }
+      },
+      "pub_date": "2026-12-03T23:22:40.697Z",
+      "platform": "windows-x86_64",
+      "bytes": 7760519,
+      "sha256": "19aa09dcf2326c969b87a00ccf2982b19cdc0283f1f578be8d5cd26a1d8fbfd4",
+      "authenticode": {
+        "required": false,
+        "publisher": "Kyro",
+        "pending": true
+      },
+      "url": "https://ivanb12.github.io/gema/downloads/Gema_0.4.78_x64-setup.exe"
+    },
+    {
       "version": "0.4.77",
       "title": "Historial en el área de chat",
       "notes": [
