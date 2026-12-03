@@ -1,29 +1,27 @@
 {
-  "version": "0.4.71",
-  "title": "Visión para tus chats y búsqueda web automática",
+  "version": "0.4.72",
+  "title": "Selección múltiple de chats",
   "notes": [
-    "Adjunta imágenes sin cambiar de modelo. Kyro usa un modelo con visión instalado para preparar las observaciones cuando hace falta.",
-    "La búsqueda web consulta automáticamente enlaces públicos y preguntas de actualidad en chats sin carpeta. Usa la clave de Ollama y muestra las fuentes.",
-    "Sin conexión, Kyro avisa y el chat local sigue funcionando. En los chats en la nube puedes autorizar el envío de la descripción de una imagen."
+    "Desde la barra lateral, selecciona varios chats para archivarlos, restaurarlos o eliminarlos de una vez.",
+    "Puedes seleccionar todos los chats visibles tras filtrar el historial. Kyro te pide confirmar antes de eliminarlos."
   ],
   "translations": {
     "en": {
-      "title": "Chat vision and automatic web search",
+      "title": "Select multiple chats",
       "notes": [
-        "Attach images without changing models. Kyro uses an installed vision model to prepare observations when needed.",
-        "Automatic web search checks public links and timely questions in chats without a folder. It uses your Ollama key and shows the sources.",
-        "Kyro shows an offline notice and local chats keep working. In cloud chats, you can choose to share an image description."
+        "Select multiple chats from the sidebar to archive, restore, or delete them together.",
+        "You can select all visible chats after filtering your history. Kyro asks you to confirm before deleting them."
       ]
     }
   },
-  "pub_date": "2026-12-03T11:25:55.131Z",
+  "pub_date": "2026-12-03T19:23:18.408Z",
   "platform": "windows-x86_64",
-  "bytes": 7751772,
-  "sha256": "1429fe08e760194fa6f261343f04744ebb06f70961e26da3ee118beab9ea323d",
+  "bytes": 7758281,
+  "sha256": "b921332ab2a5489bd77fe299c56983070b3bfd57a0e1b88d10bee4e2aecbb8e5",
   "authenticode": {
     "required": false,
     "publisher": "Kyro",
     "pending": true
   },
-  "url": "https://ivanb12.github.io/gema/downloads/Gema_0.4.71_x64-setup.exe"
+  "url": "https://ivanb12.github.io/gema/downloads/Gema_0.4.72_x64-setup.exe"
 }
