@@ -1,25 +1,25 @@
 {
-  "version": "0.4.76",
-  "title": "Botón Añadir carpeta centrado en Proyectos",
+  "version": "0.4.77",
+  "title": "Historial en el área de chat",
   "notes": [
-    "El icono y el texto de Añadir carpeta se centran juntos en la tarjeta de Proyectos de la barra lateral."
+    "Abre el historial de conversaciones desde la esquina superior derecha del chat, igual que la galería de imágenes y vídeos."
   ],
   "translations": {
     "en": {
-      "title": "Centered Add folder button in Projects",
+      "title": "History in the chat area",
       "notes": [
-        "The Add folder icon and label are centered together in the sidebar’s Projects card."
+        "Open conversation history in the upper-right corner of chat, just like the image and video galleries."
       ]
     }
   },
-  "pub_date": "2026-12-03T21:59:58.103Z",
+  "pub_date": "2026-12-03T22:10:30.400Z",
   "platform": "windows-x86_64",
-  "bytes": 7753512,
-  "sha256": "8108d2ab74a51717e1454beaa9256bdd96e7e6419e7ff43aa4a533032f700696",
+  "bytes": 7759516,
+  "sha256": "acc31a8a72ba6ee43d9a596e466f23e519f42e81649e058f7fd7042c5274f853",
   "authenticode": {
     "required": false,
     "publisher": "Kyro",
     "pending": true
   },
-  "url": "https://ivanb12.github.io/kyro/downloads/Kyro_0.4.76_x64-setup.exe"
+  "url": "https://ivanb12.github.io/kyro/downloads/Kyro_0.4.77_x64-setup.exe"
 }

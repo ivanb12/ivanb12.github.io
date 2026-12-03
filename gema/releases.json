@@ -2,6 +2,31 @@
   "schema_version": 1,
   "releases": [
     {
+      "version": "0.4.77",
+      "title": "Historial en el área de chat",
+      "notes": [
+        "Abre el historial de conversaciones desde la esquina superior derecha del chat, igual que la galería de imágenes y vídeos."
+      ],
+      "translations": {
+        "en": {
+          "title": "History in the chat area",
+          "notes": [
+            "Open conversation history in the upper-right corner of chat, just like the image and video galleries."
+          ]
+        }
+      },
+      "pub_date": "2026-12-03T22:10:30.400Z",
+      "platform": "windows-x86_64",
+      "bytes": 7759516,
+      "sha256": "acc31a8a72ba6ee43d9a596e466f23e519f42e81649e058f7fd7042c5274f853",
+      "authenticode": {
+        "required": false,
+        "publisher": "Kyro",
+        "pending": true
+      },
+      "url": "https://ivanb12.github.io/gema/downloads/Gema_0.4.77_x64-setup.exe"
+    },
+    {
       "version": "0.4.76",
       "title": "Botón Añadir carpeta centrado en Proyectos",
       "notes": [
