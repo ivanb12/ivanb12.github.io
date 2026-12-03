@@ -5,6 +5,44 @@ const dateFormatter = new Intl.DateTimeFormat(language, {
   dateStyle: 'medium',
   timeZone: 'Europe/Madrid',
 });
+
+async function loadDownloadCount() {
+  const counter = document.querySelector('[data-download-count]');
+  if (!counter) return;
+
+  const repository = 'ivanb12/ivanb12.github.io';
+  const installers = new Map();
+  for (let page = 1; ; page++) {
+    const response = await fetch(`https://api.github.com/repos/${repository}/releases?per_page=100&page=${page}`);
+    if (!response.ok) return;
+    const published = await response.json();
+    for (const release of published) {
+      if (release.draft || release.prerelease) continue;
+      for (const asset of release.assets) {
+        if (!/^Kyro_\d+\.\d+\.\d+_x64-setup\.exe$/.test(asset.name) ||
+            !Number.isSafeInteger(asset.download_count) || asset.download_count < 0) continue;
+        const url = `https://github.com/${repository}/releases/download/${encodeURIComponent(release.tag_name)}/${asset.name}`;
+        if (url !== asset.browser_download_url) continue;
+        installers.set(asset.id, { count: asset.download_count, name: asset.name, url });
+      }
+    }
+    if (!response.headers.get('Link')?.includes('rel="next"')) break;
+  }
+
+  if (!installers.size) return;
+  const counts = [...installers.values()];
+  const total = counts.reduce((sum, { count }) => sum + count, 0);
+  counter.textContent = `${counter.dataset.label} · ${new Intl.NumberFormat(language).format(total)}`;
+  const current = counts.find(({ name }) => name === `Kyro_${latest?.version}_x64-setup.exe`);
+  if (current) {
+    for (const link of document.querySelectorAll('a[data-download]')) {
+      link.href = current.url;
+      link.removeAttribute('download');
+    }
+  }
+}
+
+void loadDownloadCount().catch(() => {});
 const writeNotes = (list, notes) => {
   list.replaceChildren(
     ...notes.map((note) => {

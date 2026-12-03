@@ -150,6 +150,7 @@ details .plain-link { display: inline-block; margin-top: 8px; }
 .requirements ul { padding-left: 20px; margin-block: 9px 12px; color: #dfd8ea; }
 .requirements li + li { margin-top: 5px; }
 .download-tools { display: flex; gap: 14px; flex-wrap: wrap; font-size: 13px; }
+.download-count { color: var(--muted); font-size: 12px; font-variant-numeric: tabular-nums; }
 .latest-release { padding: 18px; border: 1px solid var(--line); margin-bottom: 14px; border-radius: 5px; }
 .latest-release h3 { margin-top: 4px; font-size: 21px; }
 .latest-release ul, #older-releases ul { padding-left: 21px; margin-bottom: 0; }
