@@ -2,6 +2,31 @@
   "schema_version": 1,
   "releases": [
     {
+      "version": "0.4.75",
+      "title": "Posición anterior del selector de carpetas",
+      "notes": [
+        "Añadir carpeta vuelve a la derecha del cuadro de mensaje en un chat nuevo."
+      ],
+      "translations": {
+        "en": {
+          "title": "Restored folder picker position",
+          "notes": [
+            "In a new chat, Add folder is back on the right side of the message box."
+          ]
+        }
+      },
+      "pub_date": "2026-12-03T21:51:10.015Z",
+      "platform": "windows-x86_64",
+      "bytes": 7753335,
+      "sha256": "7ffe91af4b433b8bea42fed80434006b953a806530f4e3a9458849feee35b2d4",
+      "authenticode": {
+        "required": false,
+        "publisher": "Kyro",
+        "pending": true
+      },
+      "url": "https://ivanb12.github.io/kyro/downloads/Kyro_0.4.75_x64-setup.exe"
+    },
+    {
       "version": "0.4.74",
       "title": "Selector de carpetas junto a los modos de chat",
       "notes": [
