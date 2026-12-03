@@ -1,27 +1,27 @@
 {
-  "version": "0.4.72",
-  "title": "Selección múltiple de chats",
+  "version": "0.4.73",
+  "title": "Archiva y elimina chats desde la barra lateral",
   "notes": [
-    "Desde la barra lateral, selecciona varios chats para archivarlos, restaurarlos o eliminarlos de una vez.",
-    "Puedes seleccionar todos los chats visibles tras filtrar el historial. Kyro te pide confirmar antes de eliminarlos."
+    "Marca las casillas junto a tus chats y usa los iconos de archivar o eliminar en la cabecera de la lista.",
+    "El historial conserva la selección por filtros y la opción de restaurar varios chats archivados."
   ],
   "translations": {
     "en": {
-      "title": "Select multiple chats",
+      "title": "Archive and delete chats from the sidebar",
       "notes": [
-        "Select multiple chats from the sidebar to archive, restore, or delete them together.",
-        "You can select all visible chats after filtering your history. Kyro asks you to confirm before deleting them."
+        "Use the checkboxes next to your chats and the archive or delete icons in the list header.",
+        "History still supports selecting filtered chats and restoring multiple archived chats."
       ]
     }
   },
-  "pub_date": "2026-12-03T19:23:18.408Z",
+  "pub_date": "2026-12-03T19:34:30.729Z",
   "platform": "windows-x86_64",
-  "bytes": 7758281,
-  "sha256": "b921332ab2a5489bd77fe299c56983070b3bfd57a0e1b88d10bee4e2aecbb8e5",
+  "bytes": 7757259,
+  "sha256": "55c22f9967835752407c82d0d5fc01b45ac702ec8d7bb5bc6797535bbeb82cfb",
   "authenticode": {
     "required": false,
     "publisher": "Kyro",
     "pending": true
   },
-  "url": "https://ivanb12.github.io/gema/downloads/Gema_0.4.72_x64-setup.exe"
+  "url": "https://ivanb12.github.io/gema/downloads/Gema_0.4.73_x64-setup.exe"
 }

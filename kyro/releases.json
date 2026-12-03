@@ -2,6 +2,33 @@
   "schema_version": 1,
   "releases": [
     {
+      "version": "0.4.73",
+      "title": "Archiva y elimina chats desde la barra lateral",
+      "notes": [
+        "Marca las casillas junto a tus chats y usa los iconos de archivar o eliminar en la cabecera de la lista.",
+        "El historial conserva la selección por filtros y la opción de restaurar varios chats archivados."
+      ],
+      "translations": {
+        "en": {
+          "title": "Archive and delete chats from the sidebar",
+          "notes": [
+            "Use the checkboxes next to your chats and the archive or delete icons in the list header.",
+            "History still supports selecting filtered chats and restoring multiple archived chats."
+          ]
+        }
+      },
+      "pub_date": "2026-12-03T19:34:30.729Z",
+      "platform": "windows-x86_64",
+      "bytes": 7757259,
+      "sha256": "55c22f9967835752407c82d0d5fc01b45ac702ec8d7bb5bc6797535bbeb82cfb",
+      "authenticode": {
+        "required": false,
+        "publisher": "Kyro",
+        "pending": true
+      },
+      "url": "https://ivanb12.github.io/kyro/downloads/Kyro_0.4.73_x64-setup.exe"
+    },
+    {
       "version": "0.4.72",
       "title": "Selección múltiple de chats",
       "notes": [
