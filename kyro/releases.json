@@ -2,6 +2,31 @@
   "schema_version": 1,
   "releases": [
     {
+      "version": "0.4.76",
+      "title": "Botón Añadir carpeta centrado en Proyectos",
+      "notes": [
+        "El icono y el texto de Añadir carpeta se centran juntos en la tarjeta de Proyectos de la barra lateral."
+      ],
+      "translations": {
+        "en": {
+          "title": "Centered Add folder button in Projects",
+          "notes": [
+            "The Add folder icon and label are centered together in the sidebar’s Projects card."
+          ]
+        }
+      },
+      "pub_date": "2026-12-03T21:59:58.103Z",
+      "platform": "windows-x86_64",
+      "bytes": 7753512,
+      "sha256": "8108d2ab74a51717e1454beaa9256bdd96e7e6419e7ff43aa4a533032f700696",
+      "authenticode": {
+        "required": false,
+        "publisher": "Kyro",
+        "pending": true
+      },
+      "url": "https://ivanb12.github.io/kyro/downloads/Kyro_0.4.76_x64-setup.exe"
+    },
+    {
       "version": "0.4.75",
       "title": "Posición anterior del selector de carpetas",
       "notes": [
