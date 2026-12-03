@@ -29,7 +29,7 @@
   applyTheme();
   scheme.addEventListener('change', applyTheme);
 
-  if (root.lang === 'es' && read('kyro-site-language') === 'en') {
+  if (!root.hasAttribute('data-legal-page') && root.lang === 'es' && read('kyro-site-language') === 'en') {
     location.replace('en.html' + location.hash);
     return;
   }
