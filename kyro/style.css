@@ -61,8 +61,9 @@ p, h1, h2, h3, figure { margin: 0; }
 .button { display: inline-flex; align-items: center; gap: 13px; min-height: 46px; padding: 8px 14px; border-radius: 4px; text-decoration: none; font-weight: 650; font-size: 14px; }
 .solid { background: var(--action); color: var(--action-ink); }
 .solid:hover { filter: brightness(1.13); }
-.store-button { border: 1px solid var(--line); }
-.store-button:hover { background: var(--surface); }
+.store-badge { display: inline-flex; border-radius: 4px; }
+.store-badge img { display: block; }
+.store-badge:hover { box-shadow: 0 0 0 2px var(--line); }
 .plain-link { color: inherit; font-weight: 650; font-size: 14px; }
 .hero .release-meta { margin-top: 15px; }
 .release-meta { font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
@@ -177,7 +178,8 @@ details .plain-link { display: inline-block; margin-top: 8px; }
   letter-spacing: -.042em;
 }
 .store-copy p { margin-top: 12px; max-width: 37ch; color: #e0d7ef; }
-.store-copy .solid { margin-top: 20px; background: #ddccff; color: #271a3a; }
+.store-copy .store-badge { margin-top: 20px; }
+.store-copy .store-badge:hover { box-shadow: 0 0 0 2px #6a587f; }
 .store-art {
   position: absolute;
   inset: 0 0 0 auto;
