@@ -11,8 +11,7 @@
   <link rel="alternate" hreflang="en" href="https://ivanb12.github.io/kyro/en.html">
   <link rel="icon" href="assets/kyro-icon.png">
   <script src="site-preferences.js"></script>
-  <link rel="stylesheet" href="style-08c566236ca1625c.css">
-  <script src="release-data.js" defer></script>
+  <link rel="stylesheet" href="style-2314ecb33763b393.css">
   <script src="site.js" defer></script>
 </head>
 <body>
@@ -45,11 +44,10 @@
         <h1 id="hero-title">AI on your<br>computer.</h1>
         <p>Chat, work with your folders and make images or video. You choose which model runs on your computer.</p>
         <div class="hero-actions">
-          <a class="button solid" href="downloads/Kyro_0.4.78_x64-setup.exe" download data-download>Download for Windows <span aria-hidden="true">↓</span></a>
           <a class="store-badge" href="https://apps.microsoft.com/detail/9NJVHTP5L8DH"><img src="assets/microsoft-store-en.svg" width="161" height="44" alt="Available on Microsoft Store"></a>
           <a class="plain-link" href="#explorar">See the app <span aria-hidden="true">↘</span></a>
         </div>
-        <p class="release-meta">Windows 10 / 11 · x64 · 7.8 MB · <a href="#versiones">v0.4.78</a></p>
+        <p class="release-meta">Windows 10 / 11 · x64 · <a href="#versiones">v0.1.0</a></p>
       </div>
       <figure class="hero-product">
         <div class="product-mat">
@@ -158,35 +156,13 @@
           <details id="guia-proyecto"><summary>Open a working folder</summary><p>In Development, add a folder. Browse its files in the panel and set its permissions before requesting edits.</p></details>
           <details id="guia-imagenes"><summary>What do I need to generate images?</summary><p>Choose local Qwen, Intel NPU or ComfyUI from Images. Kyro shows what your choice requires.</p><a class="plain-link" href="https://docs.comfy.org/installation/desktop/windows">ComfyUI guide for Windows</a></details>
           <details id="guia-video"><summary>Generate a local video</summary><p>Open Video, download the Wan model and try a short clip. Advanced controls show FPS, resolution and duration.</p></details>
-          <details id="guia-datos"><summary>Update while keeping your data</summary><p>Open About in Settings and check for updates. The installer updates the app and preserves your local profile.</p></details>
+          <details id="guia-datos"><summary>Update Kyro Local</summary><p>Open Microsoft Store to check for and install Kyro Local updates.</p></details>
         </div>
       </div>
     </section>
 
-    <section class="container" id="descargar" aria-labelledby="download-title">
-      <div class="download-band">
-        <div>
-          <h2 id="download-title">Install Kyro</h2>
-          <p>Windows 10 / 11 · x64 · 7.8 MB</p>
-          <a class="button solid" href="downloads/Kyro_0.4.78_x64-setup.exe" download data-download>Download 0.4.78 <span aria-hidden="true">↓</span></a>
-        </div>
-        <div class="requirements">
-          <h3>Requirements</h3>
-          <ul>
-            <li>64-bit Windows. The installer sets up WebView2 if needed.</li>
-            <li>As a guide, 8 GB of RAM for small models. Video and images may need more memory and a supported GPU.</li>
-            <li>Internet access to download the installer, engines and models you choose.</li>
-          </ul>
-          <div class="download-tools"><a href="downloads/SHA256SUMS.txt">Verify SHA-256</a><a href="downloads/kyro-selection.vsix" download>VS Code extension</a></div>
-          <p class="download-count" data-download-count data-label="Downloads recorded on GitHub">
-            Downloads recorded on GitHub · No data yet
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <section class="container" id="microsoft-store" aria-labelledby="store-title">
-      <div class="store-panel">
+    <section class="container" id="descargar" aria-labelledby="store-title">
+      <div class="store-panel" id="microsoft-store">
         <div class="store-copy">
           <img class="store-mark" src="assets/kyro-icon.png" width="48" height="48" alt="">
           <h2 id="store-title">Kyro Local on Microsoft Store</h2>
@@ -195,18 +171,23 @@
         </div>
         <img class="store-art" src="assets/kyro-store-orb.webp" width="1280" height="720" loading="lazy" decoding="async" alt="">
       </div>
+      <div class="requirements">
+        <h3>Requirements</h3>
+        <ul>
+          <li>64-bit Windows 10 or 11.</li>
+          <li>As a guide, 8 GB of RAM for small models. Video and images may need more memory and a supported GPU.</li>
+          <li>Internet access to install Kyro and download the engines and models you choose.</li>
+        </ul>
+        <a class="plain-link" href="downloads/kyro-selection.vsix" download>VS Code extension</a>
+      </div>
     </section>
 
     <section class="container split-section" id="versiones" aria-labelledby="versions-title">
-      <div class="section-heading"><h2 id="versions-title">Release history</h2><a class="plain-link" href="ROADMAP.md">Roadmap ↗</a></div>
-      <div>
-        <article class="latest-release">
-          <p class="release-meta">v0.4.78 · <time id="release-date" datetime="2026-12-03">Dec 4, 2026</time></p>
-          <h3>Violet Obsidian theme</h3>
-          <ul id="release-notes"><li>Violet Obsidian is the default theme for new installations. You can select it under Settings → Appearance.</li></ul>
-        </article>
-        <details class="older-releases"><summary>Previous releases</summary><ol id="older-releases"></ol></details>
-      </div>
+      <div class="section-heading"><h2 id="versions-title">Releases</h2></div>
+      <article class="latest-release">
+        <h3>Kyro Local 0.1.0</h3>
+        <p>First release on Microsoft Store.</p>
+      </article>
     </section>
 
     <section class="container split-section" id="ayuda" aria-labelledby="help-title">
@@ -220,7 +201,7 @@
     <section class="container" id="discord" aria-labelledby="discord-title">
       <div class="discord-band">
         <div><h2 id="discord-title">Kyro on Discord</h2><p>Ask questions, share what you make and follow Kyro updates.</p></div>
-        <p class="community-status">Invite coming soon</p>
+        <a class="discord-join" href="https://discord.gg/KQ49TPnUsz">Join Discord <span aria-hidden="true">↗</span></a>
       </div>
     </section>
   </main>

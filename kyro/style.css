@@ -6,7 +6,6 @@
   --line: #d6d1df;
   --surface: #edebf1;
   --stage: #e0d6ee;
-  --download-surface: #302739;
   --action: #31233e;
   --action-ink: #fbf8ff;
   --highlight: #d7c6fa;
@@ -22,7 +21,6 @@ html[data-color-scheme='dark'] {
   --line: #44424a;
   --surface: #202122;
   --stage: #29282b;
-  --download-surface: #1d1d1e;
   --action: var(--highlight);
   --action-ink: #261d36;
 }
@@ -58,9 +56,6 @@ p, h1, h2, h3, figure { margin: 0; }
 .hero h1 { font-size: clamp(38px, 6vw, 88px); line-height: .97; letter-spacing: -.06em; font-weight: 680; }
 .hero-copy > p:not(.release-meta) { color: var(--muted); font-size: clamp(16px, 1.5vw, 19px); max-width: 32ch; margin-top: 26px; }
 .hero-actions { margin-top: 25px; display: flex; align-items: center; flex-wrap: wrap; gap: 12px 18px; }
-.button { display: inline-flex; align-items: center; gap: 13px; min-height: 46px; padding: 8px 14px; border-radius: 4px; text-decoration: none; font-weight: 650; font-size: 14px; }
-.solid { background: var(--action); color: var(--action-ink); }
-.solid:hover { filter: brightness(1.13); }
 .store-badge { display: inline-flex; border-radius: 4px; }
 .store-badge img { display: block; }
 .store-badge:hover { box-shadow: 0 0 0 2px var(--line); }
@@ -79,7 +74,7 @@ p, h1, h2, h3, figure { margin: 0; }
 
 .product-section, .guide-band { padding-block: clamp(40px, 6vw, 78px); background: var(--surface); border-block: 1px solid var(--line); }
 .section-heading { min-width: 0; }
-.section-heading h2, .download-band h2, .discord-band h2 { font-size: clamp(31px, 4.2vw, 58px); line-height: 1.03; letter-spacing: -.052em; font-weight: 650; }
+.section-heading h2, .discord-band h2 { font-size: clamp(31px, 4.2vw, 58px); line-height: 1.03; letter-spacing: -.052em; font-weight: 650; }
 .section-heading p { margin-top: 12px; max-width: 36ch; color: var(--muted); }
 .section-heading .plain-link { display: inline-block; margin-top: 14px; }
 .tour { margin-top: 24px; }
@@ -141,19 +136,15 @@ p, h1, h2, h3, figure { margin: 0; }
 html[data-color-scheme='dark'] .mono-model-logo { filter: invert(.92); }
 .model-list p { font-size: .875rem; line-height: 1.45; color: var(--muted); }
 
-.guide-list, .older-releases { border-top: 1px solid var(--line); }
+.guide-list { border-top: 1px solid var(--line); }
 details { border-bottom: 1px solid var(--line); padding-block: 14px; }
 details summary { cursor: pointer; font-weight: 630; }
 details p { margin: 10px 0 0; color: var(--muted); max-width: 64ch; }
 details .plain-link { display: inline-block; margin-top: 8px; }
-.download-band, .discord-band { display: grid; grid-template-columns: minmax(0, .83fr) minmax(0, 1.17fr); gap: clamp(24px, 6vw, 100px); margin-block: clamp(36px, 6vw, 85px) 0; padding: clamp(25px, 5vw, 65px); background: var(--download-surface); color: #f7f2ff; border-radius: 5px; }
-.download-band .solid { margin-top: 16px; color: #261d36; background: var(--highlight); }
-.download-band p, .discord-band p { margin-top: 9px; color: #dfd8ea; }
+.requirements { margin-top: 14px; padding: 20px 24px; border: 1px solid var(--line); border-radius: 8px; }
 .requirements h3 { font-size: 19px; }
-.requirements ul { padding-left: 20px; margin-block: 9px 12px; color: #dfd8ea; }
+.requirements ul { padding-left: 20px; margin-block: 9px 12px; color: var(--muted); }
 .requirements li + li { margin-top: 5px; }
-.download-tools { display: flex; gap: 14px; flex-wrap: wrap; font-size: 13px; }
-.download-count { color: var(--muted); font-size: 12px; font-variant-numeric: tabular-nums; }
 .store-panel {
   position: relative;
   isolation: isolate;
@@ -161,7 +152,7 @@ details .plain-link { display: inline-block; margin-top: 8px; }
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   align-items: center;
-  margin-top: 20px;
+  margin-top: clamp(32px, 5vw, 72px);
   border: 1px solid #534666;
   border-radius: 8px;
   background: #1d1827;
@@ -189,14 +180,25 @@ details .plain-link { display: inline-block; margin-top: 8px; }
   mask-image: linear-gradient(90deg, transparent, #000 32%);
 }
 .latest-release { padding: 18px; border: 1px solid var(--line); margin-bottom: 14px; border-radius: 5px; }
-.latest-release h3 { margin-top: 4px; font-size: 21px; }
-.latest-release ul, #older-releases ul { padding-left: 21px; margin-bottom: 0; }
-#older-releases { list-style: none; padding: 0; margin: 10px 0 0; }
-#older-releases a { display: inline-block; margin-top: 6px; }
+.latest-release h3 { font-size: 21px; }
+.latest-release p { margin-top: 4px; color: var(--muted); }
 #ayuda { padding-top: 0; }
-.discord-band { grid-template-columns: minmax(0, 1fr) auto; align-items: center; margin: 0; background: var(--stage); color: var(--ink); }
-.discord-band p { color: var(--muted); }
-.discord-band .community-status { margin: 0; padding: 8px 12px; border: 1px solid var(--line); font-size: 13px; font-weight: 650; border-radius: 4px; }
+.discord-band { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: clamp(24px, 6vw, 100px); padding: clamp(25px, 5vw, 65px); border-radius: 5px; background: var(--stage); }
+.discord-band p { margin-top: 9px; color: var(--muted); }
+.discord-join {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 44px;
+  padding: 8px 15px;
+  border-radius: 4px;
+  background: var(--action);
+  color: var(--action-ink);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 650;
+}
+.discord-join:hover { filter: brightness(1.13); }
 .footer { display: flex; justify-content: space-between; align-items: center; gap: 15px; margin-top: 38px; padding-block: 18px; border-top: 1px solid var(--line); }
 .footer nav { gap: 13px; flex-wrap: wrap; font-size: 14px; }
 
@@ -252,7 +254,7 @@ details .plain-link { display: inline-block; margin-top: 8px; }
 }
 @media (max-width: 680px) {
   .container { width: calc(100% - 32px); }
-  .hero, .tour-panel, .split-section, .download-band, .discord-band { grid-template-columns: minmax(0, 1fr); }
+  .hero, .tour-panel, .split-section, .discord-band { grid-template-columns: minmax(0, 1fr); }
   .hero { padding-block: 37px 29px; }
   .hero h1 { font-size: clamp(38px, 10vw, 68px); }
   .hero-copy > p:not(.release-meta) { margin-top: 17px; }
@@ -267,7 +269,7 @@ details .plain-link { display: inline-block; margin-top: 8px; }
   }
   .tour-tabs button { padding-inline: 9px; }
   .tour-panel { gap: 9px; }
-  .discord-band .community-status { justify-self: start; }
+  .discord-join { justify-self: start; }
   .model-list article { grid-template-columns: 1fr; gap: 4px; }
   .model-list p { padding-inline-start: 30px; }
   .footer { align-items: start; }
