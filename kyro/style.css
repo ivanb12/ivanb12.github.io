@@ -61,6 +61,8 @@ p, h1, h2, h3, figure { margin: 0; }
 .button { display: inline-flex; align-items: center; gap: 13px; min-height: 46px; padding: 8px 14px; border-radius: 4px; text-decoration: none; font-weight: 650; font-size: 14px; }
 .solid { background: var(--action); color: var(--action-ink); }
 .solid:hover { filter: brightness(1.13); }
+.store-button { border: 1px solid var(--line); }
+.store-button:hover { background: var(--surface); }
 .plain-link { color: inherit; font-weight: 650; font-size: 14px; }
 .hero .release-meta { margin-top: 15px; }
 .release-meta { font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
@@ -151,6 +153,39 @@ details .plain-link { display: inline-block; margin-top: 8px; }
 .requirements li + li { margin-top: 5px; }
 .download-tools { display: flex; gap: 14px; flex-wrap: wrap; font-size: 13px; }
 .download-count { color: var(--muted); font-size: 12px; font-variant-numeric: tabular-nums; }
+.store-panel {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  margin-top: 20px;
+  border: 1px solid #534666;
+  border-radius: 8px;
+  background: #1d1827;
+  color: #f7f2ff;
+}
+.store-copy { position: relative; z-index: 1; padding: clamp(24px, 4vw, 52px); }
+.store-mark { display: block; margin: 0 0 12px -4px; }
+.store-copy h2 {
+  max-width: 20ch;
+  text-wrap: balance;
+  font-size: clamp(27px, 3.2vw, 45px);
+  line-height: 1.07;
+  font-weight: 650;
+  letter-spacing: -.042em;
+}
+.store-copy p { margin-top: 12px; max-width: 37ch; color: #e0d7ef; }
+.store-copy .solid { margin-top: 20px; background: #ddccff; color: #271a3a; }
+.store-art {
+  position: absolute;
+  inset: 0 0 0 auto;
+  width: 64%;
+  height: 100%;
+  object-fit: cover;
+  mask-image: linear-gradient(90deg, transparent, #000 32%);
+}
 .latest-release { padding: 18px; border: 1px solid var(--line); margin-bottom: 14px; border-radius: 5px; }
 .latest-release h3 { margin-top: 4px; font-size: 21px; }
 .latest-release ul, #older-releases ul { padding-left: 21px; margin-bottom: 0; }
@@ -220,6 +255,14 @@ details .plain-link { display: inline-block; margin-top: 8px; }
   .hero h1 { font-size: clamp(38px, 10vw, 68px); }
   .hero-copy > p:not(.release-meta) { margin-top: 17px; }
   .hero-actions { margin-top: 17px; }
+  .store-panel { grid-template-columns: minmax(0, 1fr); }
+  .store-art {
+    position: static;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 2 / 1;
+    mask-image: linear-gradient(180deg, transparent, #000 32%);
+  }
   .tour-tabs button { padding-inline: 9px; }
   .tour-panel { gap: 9px; }
   .discord-band .community-status { justify-self: start; }
