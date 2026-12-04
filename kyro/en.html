@@ -11,7 +11,7 @@
   <link rel="alternate" hreflang="en" href="https://ivanb12.github.io/kyro/en.html">
   <link rel="icon" href="assets/kyro-icon.png">
   <script src="site-preferences.js"></script>
-  <link rel="stylesheet" href="style-2314ecb33763b393.css">
+  <link rel="stylesheet" href="style-7106600e1531098b.css">
   <script src="site.js" defer></script>
 </head>
 <body>
@@ -45,6 +45,7 @@
         <p>Chat, work with your folders and make images or video. You choose which model runs on your computer.</p>
         <div class="hero-actions">
           <a class="store-badge" href="https://apps.microsoft.com/detail/9NJVHTP5L8DH"><img src="assets/microsoft-store-en.svg" width="161" height="44" alt="Available on Microsoft Store"></a>
+          <a class="direct-download" href="downloads/Kyro_0.1.0_x64-setup.exe" download>Download installer <span aria-hidden="true">↓</span></a>
           <a class="plain-link" href="#explorar">See the app <span aria-hidden="true">↘</span></a>
         </div>
         <p class="release-meta">Windows 10 / 11 · x64 · <a href="#versiones">v0.1.0</a></p>
@@ -156,7 +157,7 @@
           <details id="guia-proyecto"><summary>Open a working folder</summary><p>In Development, add a folder. Browse its files in the panel and set its permissions before requesting edits.</p></details>
           <details id="guia-imagenes"><summary>What do I need to generate images?</summary><p>Choose local Qwen, Intel NPU or ComfyUI from Images. Kyro shows what your choice requires.</p><a class="plain-link" href="https://docs.comfy.org/installation/desktop/windows">ComfyUI guide for Windows</a></details>
           <details id="guia-video"><summary>Generate a local video</summary><p>Open Video, download the Wan model and try a short clip. Advanced controls show FPS, resolution and duration.</p></details>
-          <details id="guia-datos"><summary>Update Kyro Local</summary><p>Open Microsoft Store to check for and install Kyro Local updates.</p></details>
+          <details id="guia-datos"><summary>Update Kyro Local</summary><p>If you installed Kyro from Microsoft Store, check for updates there. If you used the direct installer, go to Settings → About.</p></details>
         </div>
       </div>
     </section>
@@ -172,13 +173,22 @@
         <img class="store-art" src="assets/kyro-store-orb.webp" width="1280" height="720" loading="lazy" decoding="async" alt="">
       </div>
       <div class="requirements">
-        <h3>Requirements</h3>
-        <ul>
-          <li>64-bit Windows 10 or 11.</li>
-          <li>As a guide, 8 GB of RAM for small models. Video and images may need more memory and a supported GPU.</li>
-          <li>Internet access to install Kyro and download the engines and models you choose.</li>
-        </ul>
-        <a class="plain-link" href="downloads/kyro-selection.vsix" download>VS Code extension</a>
+        <div class="direct-install">
+          <div>
+            <h3>Direct installer</h3>
+            <p>Kyro 0.1.0 · Windows x64</p>
+          </div>
+          <a class="direct-download" href="downloads/Kyro_0.1.0_x64-setup.exe" download>Download installer <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="system-requirements">
+          <h3>Requirements</h3>
+          <ul>
+            <li>64-bit Windows 10 or 11.</li>
+            <li>As a guide, 8 GB of RAM for small models. Video and images may need more memory and a supported GPU.</li>
+            <li>Internet access to install Kyro and download the engines and models you choose.</li>
+          </ul>
+          <a class="plain-link" href="downloads/kyro-selection.vsix" download>VS Code extension</a>
+        </div>
       </div>
     </section>
 
@@ -186,7 +196,7 @@
       <div class="section-heading"><h2 id="versions-title">Releases</h2></div>
       <article class="latest-release">
         <h3>Kyro Local 0.1.0</h3>
-        <p>First release on Microsoft Store.</p>
+        <p>Fixed some performance issues</p>
       </article>
     </section>
 

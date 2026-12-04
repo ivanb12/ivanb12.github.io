@@ -11,7 +11,7 @@
   <link rel="alternate" hreflang="en" href="https://ivanb12.github.io/kyro/en.html">
   <link rel="icon" href="assets/kyro-icon.png">
   <script src="site-preferences.js"></script>
-  <link rel="stylesheet" href="style-2314ecb33763b393.css">
+  <link rel="stylesheet" href="style-7106600e1531098b.css">
   <script src="site.js" defer></script>
 </head>
 <body>
@@ -45,6 +45,7 @@
         <p>Chatea, trabaja con tus carpetas y crea imágenes o vídeos. Tú eliges qué modelo se ejecuta en tu equipo.</p>
         <div class="hero-actions">
           <a class="store-badge" href="https://apps.microsoft.com/detail/9NJVHTP5L8DH"><img src="assets/microsoft-store-es.svg" width="161" height="44" alt="Disponible en Microsoft Store"></a>
+          <a class="direct-download" href="downloads/Kyro_0.1.0_x64-setup.exe" download>Descargar instalador <span aria-hidden="true">↓</span></a>
           <a class="plain-link" href="#explorar">Ver la app <span aria-hidden="true">↘</span></a>
         </div>
         <p class="release-meta">Windows 10 / 11 · x64 · <a href="#versiones">v0.1.0</a></p>
@@ -156,7 +157,7 @@
           <details id="guia-proyecto"><summary>Abre una carpeta de trabajo</summary><p>En Desarrollo, añade una carpeta. Explora sus archivos en el panel y configura sus permisos antes de pedir cambios.</p></details>
           <details id="guia-imagenes"><summary>¿Qué necesito para crear imágenes?</summary><p>Elige Qwen local, Intel NPU o ComfyUI desde Imágenes. Kyro indica qué requiere la opción elegida.</p><a class="plain-link" href="https://docs.comfy.org/installation/desktop/windows">Guía de ComfyUI para Windows</a></details>
           <details id="guia-video"><summary>Genera un vídeo local</summary><p>Abre Vídeos, descarga el modelo Wan y prueba con un clip corto. Los ajustes avanzados muestran FPS, resolución y duración.</p></details>
-          <details id="guia-datos"><summary>Actualiza Kyro Local</summary><p>Abre Microsoft Store para consultar e instalar las actualizaciones de Kyro Local.</p></details>
+          <details id="guia-datos"><summary>Actualiza Kyro Local</summary><p>Si instalaste Kyro desde Microsoft Store, comprueba las actualizaciones allí. Si usaste el instalador directo, búscalas en Ajustes → Acerca de.</p></details>
         </div>
       </div>
     </section>
@@ -172,13 +173,22 @@
         <img class="store-art" src="assets/kyro-store-orb.webp" width="1280" height="720" loading="lazy" decoding="async" alt="">
       </div>
       <div class="requirements">
-        <h3>Requisitos</h3>
-        <ul>
-          <li>Windows 10 u 11 de 64 bits.</li>
-          <li>Como referencia, 8 GB de RAM para modelos pequeños. El vídeo y las imágenes pueden necesitar más memoria y una GPU compatible.</li>
-          <li>Internet para instalar Kyro y descargar los motores y modelos que elijas.</li>
-        </ul>
-        <a class="plain-link" href="downloads/kyro-selection.vsix" download>Extensión de VS Code</a>
+        <div class="direct-install">
+          <div>
+            <h3>Instalador directo</h3>
+            <p>Kyro 0.1.0 · Windows x64</p>
+          </div>
+          <a class="direct-download" href="downloads/Kyro_0.1.0_x64-setup.exe" download>Descargar instalador <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="system-requirements">
+          <h3>Requisitos</h3>
+          <ul>
+            <li>Windows 10 u 11 de 64 bits.</li>
+            <li>Como referencia, 8 GB de RAM para modelos pequeños. El vídeo y las imágenes pueden necesitar más memoria y una GPU compatible.</li>
+            <li>Internet para instalar Kyro y descargar los motores y modelos que elijas.</li>
+          </ul>
+          <a class="plain-link" href="downloads/kyro-selection.vsix" download>Extensión de VS Code</a>
+        </div>
       </div>
     </section>
 
@@ -186,7 +196,7 @@
       <div class="section-heading"><h2 id="versions-title">Versiones</h2></div>
       <article class="latest-release">
         <h3>Kyro Local 0.1.0</h3>
-        <p>Primer lanzamiento en Microsoft Store.</p>
+        <p>Se han solucionado algunos errores de rendimiento</p>
       </article>
     </section>
 

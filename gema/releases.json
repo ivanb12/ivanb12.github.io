@@ -2,6 +2,32 @@
   "schema_version": 1,
   "releases": [
     {
+      "version": "0.4.79",
+      "display_version": "0.1.0",
+      "title": "Kyro Local 0.1.0",
+      "notes": [
+        "Se han solucionado algunos errores de rendimiento"
+      ],
+      "translations": {
+        "en": {
+          "title": "Kyro Local 0.1.0",
+          "notes": [
+            "Fixed some performance issues"
+          ]
+        }
+      },
+      "pub_date": "2026-12-04T11:56:56.845Z",
+      "platform": "windows-x86_64",
+      "bytes": 7760710,
+      "sha256": "bed25ba4163c7a7475b0d1f3092752cf5192b63daaa4de8f33dde6327fb2cd4a",
+      "authenticode": {
+        "required": false,
+        "publisher": "Kyro",
+        "pending": true
+      },
+      "url": "https://ivanb12.github.io/gema/downloads/Gema_0.4.79_x64-setup.exe"
+    },
+    {
       "version": "0.4.78",
       "title": "Tema Obsidiana violeta",
       "notes": [

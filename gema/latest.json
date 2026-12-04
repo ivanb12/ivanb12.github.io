@@ -1,25 +1,26 @@
 {
-  "version": "0.4.78",
-  "title": "Tema Obsidiana violeta",
+  "version": "0.4.79",
+  "display_version": "0.1.0",
+  "title": "Kyro Local 0.1.0",
   "notes": [
-    "Obsidiana violeta es el tema predeterminado para las instalaciones nuevas. Puedes elegirlo desde Ajustes → Apariencia."
+    "Se han solucionado algunos errores de rendimiento"
   ],
   "translations": {
     "en": {
-      "title": "Violet Obsidian theme",
+      "title": "Kyro Local 0.1.0",
       "notes": [
-        "Violet Obsidian is the default theme for new installations. You can select it under Settings → Appearance."
+        "Fixed some performance issues"
       ]
     }
   },
-  "pub_date": "2026-12-03T23:22:40.697Z",
+  "pub_date": "2026-12-04T11:56:56.845Z",
   "platform": "windows-x86_64",
-  "bytes": 7760519,
-  "sha256": "19aa09dcf2326c969b87a00ccf2982b19cdc0283f1f578be8d5cd26a1d8fbfd4",
+  "bytes": 7760710,
+  "sha256": "bed25ba4163c7a7475b0d1f3092752cf5192b63daaa4de8f33dde6327fb2cd4a",
   "authenticode": {
     "required": false,
     "publisher": "Kyro",
     "pending": true
   },
-  "url": "https://ivanb12.github.io/gema/downloads/Gema_0.4.78_x64-setup.exe"
+  "url": "https://ivanb12.github.io/gema/downloads/Gema_0.4.79_x64-setup.exe"
 }

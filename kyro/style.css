@@ -59,6 +59,19 @@ p, h1, h2, h3, figure { margin: 0; }
 .store-badge { display: inline-flex; border-radius: 4px; }
 .store-badge img { display: block; }
 .store-badge:hover { box-shadow: 0 0 0 2px var(--line); }
+.direct-download {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 44px;
+  padding: 8px 13px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 650;
+  text-decoration: none;
+}
+.direct-download:hover { background: var(--surface); }
 .plain-link { color: inherit; font-weight: 650; font-size: 14px; }
 .hero .release-meta { margin-top: 15px; }
 .release-meta { font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
@@ -141,7 +154,10 @@ details { border-bottom: 1px solid var(--line); padding-block: 14px; }
 details summary { cursor: pointer; font-weight: 630; }
 details p { margin: 10px 0 0; color: var(--muted); max-width: 64ch; }
 details .plain-link { display: inline-block; margin-top: 8px; }
-.requirements { margin-top: 14px; padding: 20px 24px; border: 1px solid var(--line); border-radius: 8px; }
+.requirements { margin-top: 14px; border: 1px solid var(--line); border-radius: 8px; }
+.direct-install, .system-requirements { padding: 20px 24px; }
+.direct-install { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; border-bottom: 1px solid var(--line); }
+.direct-install p { color: var(--muted); font-size: 13px; }
 .requirements h3 { font-size: 19px; }
 .requirements ul { padding-left: 20px; margin-block: 9px 12px; color: var(--muted); }
 .requirements li + li { margin-top: 5px; }
