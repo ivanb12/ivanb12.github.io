@@ -1,0 +1,40 @@
+---
+layout: null
+permalink: /404.html
+---
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Página no encontrada</title>
+  <style>
+    body { margin: 3rem auto; max-width: 34rem; padding: 0 1.25rem; font: 1rem/1.6 system-ui, sans-serif; color-scheme: light dark; }
+    a { color: LinkText; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1 id="title">Página no encontrada</h1>
+    <p id="message">Comprueba la dirección o vuelve a la página principal.</p>
+    <p id="archive" hidden><a id="download">Descargar el instalador</a></p>
+    <p><a href="/">Página principal</a></p>
+  </main>
+  <script>
+    const archivedPaths = {{ site.exclude | jsonify }};
+    const path = location.pathname.slice(1);
+    if (path.startsWith('gema/downloads/') && archivedPaths.includes(path)) {
+      // Pin the original binaries so the download survives changes to the main branch.
+      const archive = 'https://raw.githubusercontent.com/ivanb12/ivanb12.github.io/2f42ba34ee9e44bbee1b49dfb24cb5e5da72d976/';
+      const target = new URL(path, archive).href;
+      document.title = 'Instalador archivado de Gema';
+      document.getElementById('title').textContent = document.title;
+      document.getElementById('message').textContent = 'La descarga se abre desde el archivo de versiones en GitHub.';
+      document.getElementById('download').href = target;
+      document.getElementById('archive').hidden = false;
+      location.replace(target);
+    }
+  </script>
+</body>
+</html>
