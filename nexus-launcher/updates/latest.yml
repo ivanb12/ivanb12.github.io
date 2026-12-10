@@ -1,0 +1,8 @@
+version: 1.0.1
+files:
+  - url: https://github.com/ivanb12/ivanb12.github.io/releases/download/nexus-v1.0.1/Nexus-Launcher-1.0.1-Setup.exe
+    sha512: 48KdRA1JU/++yICPGkOzCxqCgDnk0giG1ulaib5FP0B9akYh9wOGG/Ajh2ejaQzYmbq/BirimewGJKTSGJhCWQ==
+    size: 106255454
+path: https://github.com/ivanb12/ivanb12.github.io/releases/download/nexus-v1.0.1/Nexus-Launcher-1.0.1-Setup.exe
+sha512: 48KdRA1JU/++yICPGkOzCxqCgDnk0giG1ulaib5FP0B9akYh9wOGG/Ajh2ejaQzYmbq/BirimewGJKTSGJhCWQ==
+releaseDate: '2026-12-10T20:34:15.037Z'

@@ -1,0 +1,15 @@
+{
+  "version": "1.0.1",
+  "assets": {
+    "setup": {
+      "name": "Nexus-Launcher-1.0.1-Setup.exe",
+      "bytes": 106255454,
+      "sha256": "f9566e55e8b8b5dc77e22928a4dcde6cec61efdc2f2c19c2d04805cb44ef7e78"
+    },
+    "portable": {
+      "name": "Nexus-Launcher-1.0.1-portable.exe",
+      "bytes": 97711088,
+      "sha256": "2127fcc6a3d64d15d5dddf85a6b12d405dc3a542e9e5e94e16994eb743430f21"
+    }
+  }
+}
